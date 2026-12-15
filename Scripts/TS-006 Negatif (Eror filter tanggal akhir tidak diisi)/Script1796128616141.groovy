@@ -32,14 +32,16 @@ WebUI.setText(findTestObject('TANGGAL/Page_Andima MID/input_'), GlobalVariable.P
 
 WebUI.click(findTestObject('TANGGAL/Page_Andima MID/button_MASUK'))
 
+WebUI.verifyElementPresent(findTestObject('MERGER/Page_Login  ANDIMA HRMS/Login berhasil'), GlobalVariable.Wait5detik)
+
 WebUI.waitForElementClickable(findTestObject('TANGGAL/Page_Andima MID/div_MIDManagement Information DashboardAnalisis'), 
     GlobalVariable.Wait15detik)
 
 WebUI.click(findTestObject('TANGGAL/Page_Andima MID/div_MIDManagement Information DashboardAnalisis'))
 
-WebUI.waitForElementClickable(findTestObject('TANGGAL/Page_Andima MID/a_Papan Issue'), GlobalVariable.Wait10detik)
+WebUI.waitForElementClickable(findTestObject('MERGER/Page_ANDIMA HRMS/a_Papan Issue'), GlobalVariable.Wait10detik)
 
-WebUI.click(findTestObject('TANGGAL/Page_Andima MID/a_Papan Issue'))
+WebUI.click(findTestObject('MERGER/Page_ANDIMA HRMS/a_Papan Issue'))
 
 WebUI.waitForElementClickable(findTestObject('TANGGAL/Page_Andima MID/button_issue-start-date'), GlobalVariable.Wait10detik)
 
@@ -62,6 +64,8 @@ WebUI.setText(findTestObject('TANGGAL/Page_Andima MID/input_issue-start-date-yea
 WebUI.waitForElementClickable(findTestObject('TANGGAL/Page_Andima MID/button_issue-start-date-day-2026-10-01'), GlobalVariable.Wait10detik)
 
 WebUI.click(findTestObject('TANGGAL/Page_Andima MID/button_issue-start-date-day-2026-10-01'))
+
+WebUI.verifyElementPresent(findTestObject('MERGER/Page_ANDIMA HRMS/Lengkapi tanggal mulai dan tanggal akhir'), GlobalVariable.Wait5detik)
 
 WebUI.delay(GlobalVariable.Wait2detik)
 

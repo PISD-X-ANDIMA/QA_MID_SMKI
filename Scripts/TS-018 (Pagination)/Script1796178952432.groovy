@@ -30,11 +30,11 @@ WebUI.setText(findTestObject('Tampilan Issue Board/Page_Andima MID/input_'), Glo
 
 WebUI.click(findTestObject('Tampilan Issue Board/Page_Andima MID/button_MASUK'))
 
-WebUI.verifyElementPresent(findTestObject('Tampilan Issue Board/Page_Andima MID/Page_Andima MID/Login verify'), GlobalVariable.Wait5detik)
+WebUI.verifyElementPresent(findTestObject('MERGER/Page_Login  ANDIMA HRMS/Login berhasil'), GlobalVariable.Wait5detik)
 
 WebUI.click(findTestObject('Tampilan Issue Board/Page_Andima MID/div_MIDManagement Information DashboardAnalisis'))
 
-WebUI.click(findTestObject('Tampilan Issue Board/Page_Andima MID/a_Papan Issue'))
+WebUI.click(findTestObject('MERGER/Page_ANDIMA HRMS/a_Papan Issue'))
 
 WebUI.click(findTestObject('Tampilan Issue Board/Page_Andima MID/Record_Tabel_Issue/Record/button_Lihat tabel'))
 

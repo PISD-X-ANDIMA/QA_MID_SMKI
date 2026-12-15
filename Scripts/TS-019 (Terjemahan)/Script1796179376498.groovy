@@ -1,13 +1,21 @@
-
 import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
-
 import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
 import internal.GlobalVariable as GlobalVariable
-
-
-// =============================================
-// 1. MEMBUKA BROWSER
-// =============================================
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser(null)
 
@@ -15,129 +23,50 @@ WebUI.maximizeWindow()
 
 WebUI.navigateToUrl(GlobalVariable.HalamanURL)
 
+WebUI.waitForElementVisible(findTestObject('Tampilan Issue Board/Page_Andima MID/input_nameandima.co.id'), GlobalVariable.Wait10detik)
 
-// =============================================
-// 2. LOGIN KE APLIKASI
-// =============================================
+WebUI.setText(findTestObject('Tampilan Issue Board/Page_Andima MID/input_nameandima.co.id'), GlobalVariable.Email)
 
-WebUI.waitForElementVisible(
-	findTestObject('Tampilan Issue Board/Page_Andima MID/input_nameandima.co.id'),
-	GlobalVariable.Wait10detik
-)
+WebUI.setText(findTestObject('Tampilan Issue Board/Page_Andima MID/input_'), GlobalVariable.Password)
 
-WebUI.setText(
-	findTestObject('Tampilan Issue Board/Page_Andima MID/input_nameandima.co.id'),
-	GlobalVariable.Email
-)
+WebUI.click(findTestObject('Tampilan Issue Board/Page_Andima MID/button_MASUK'))
 
-WebUI.setText(
-	findTestObject('Tampilan Issue Board/Page_Andima MID/input_'),
-	GlobalVariable.Password
-)
+WebUI.waitForElementVisible(findTestObject('MERGER/Page_Login  ANDIMA HRMS/Login berhasil'), GlobalVariable.Wait10detik)
 
-WebUI.click(
-	findTestObject('Tampilan Issue Board/Page_Andima MID/button_MASUK')
-)
-
-
-// =============================================
-// 3. VERIFIKASI LOGIN
-// =============================================
-
-WebUI.waitForElementVisible(
-	findTestObject('Tampilan Issue Board/Page_Andima MID/Page_Andima MID/Login verify'),
-	GlobalVariable.Wait10detik
-)
-
-WebUI.verifyElementPresent(
-	findTestObject('Tampilan Issue Board/Page_Andima MID/Page_Andima MID/Login verify'),
-	GlobalVariable.Wait10detik
-)
+WebUI.verifyElementPresent(findTestObject('MERGER/Page_Login  ANDIMA HRMS/Login berhasil'), GlobalVariable.Wait10detik)
 
 WebUI.delay(GlobalVariable.Wait2detik)
 
+WebUI.click(findTestObject('Tampilan Issue Board/Page_Andima MID/div_MIDManagement Information DashboardAnalisis'))
 
-// =============================================
-// 4. MASUK KE HALAMAN PAPAN ISSUE
-// =============================================
+WebUI.click(findTestObject('MERGER/Page_ANDIMA HRMS/a_Papan Issue'))
 
-WebUI.click(
-	findTestObject('Tampilan Issue Board/Page_Andima MID/div_MIDManagement Information DashboardAnalisis')
-)
-
-WebUI.click(
-	findTestObject('Tampilan Issue Board/Page_Andima MID/a_Papan Issue')
-)
-
-
-// =============================================
-// 5. MEMBUKA TAMPILAN TABEL
-// =============================================
-
-WebUI.click(
-	findTestObject('Tampilan Issue Board/Page_Andima MID/Record_Tabel_Issue/Record/button_Lihat tabel')
-)
+WebUI.click(findTestObject('Tampilan Issue Board/Page_Andima MID/Record_Tabel_Issue/Record/button_Lihat tabel'))
 
 WebUI.delay(GlobalVariable.Wait3detik)
 
+WebUI.waitForElementClickable(findTestObject('Tampilan Issue Board/Page_Andima MID/Record_Tabel_Issue/Record/button_EN'), 
+    GlobalVariable.Wait10detik)
 
-// =============================================
-// 6. MENGUBAH BAHASA KE INGGRIS
-// =============================================
-
-WebUI.waitForElementClickable(
-	findTestObject('Tampilan Issue Board/Page_Andima MID/Record_Tabel_Issue/Record/button_EN'),
-	GlobalVariable.Wait10detik
-)
-
-WebUI.click(
-	findTestObject('Tampilan Issue Board/Page_Andima MID/Record_Tabel_Issue/Record/button_EN')
-)
+WebUI.click(findTestObject('Tampilan Issue Board/Page_Andima MID/Record_Tabel_Issue/Record/button_EN'))
 
 WebUI.delay(GlobalVariable.Wait3detik)
 
+WebUI.waitForElementClickable(findTestObject('Tampilan Issue Board/Page_Andima MID/Record_Tabel_Issue/Record/button_ID'), 
+    GlobalVariable.Wait10detik)
 
-// =============================================
-// 7. MENGUBAH BAHASA KE INDONESIA
-// =============================================
-
-WebUI.waitForElementClickable(
-	findTestObject('Tampilan Issue Board/Page_Andima MID/Record_Tabel_Issue/Record/button_ID'),
-	GlobalVariable.Wait10detik
-)
-
-WebUI.click(
-	findTestObject('Tampilan Issue Board/Page_Andima MID/Record_Tabel_Issue/Record/button_ID')
-)
+WebUI.click(findTestObject('Tampilan Issue Board/Page_Andima MID/Record_Tabel_Issue/Record/button_ID'))
 
 WebUI.delay(GlobalVariable.Wait3detik)
 
+WebUI.waitForElementClickable(findTestObject('Tampilan Issue Board/Page_Andima MID/Record_Tabel_Issue/Record/button_Toggle navigation'), 
+    GlobalVariable.Wait10detik)
 
-// =============================================
-// 8. TOGGLE NAVIGATION
-// =============================================
-
-WebUI.waitForElementClickable(
-	findTestObject('Tampilan Issue Board/Page_Andima MID/Record_Tabel_Issue/Record/button_Toggle navigation'),
-	GlobalVariable.Wait10detik
-)
-
-WebUI.click(
-	findTestObject('Tampilan Issue Board/Page_Andima MID/Record_Tabel_Issue/Record/button_Toggle navigation')
-)
+WebUI.click(findTestObject('Tampilan Issue Board/Page_Andima MID/Record_Tabel_Issue/Record/button_Toggle navigation'))
 
 WebUI.delay(GlobalVariable.Wait2detik)
-
-
-// =============================================
-// 9. SCREENSHOT
-// =============================================
 
 WebUI.takeScreenshot()
 
-
-// =============================================
-// 10. MENUTUP BROWSER
-// =============================================
-
 WebUI.closeBrowser()
+
