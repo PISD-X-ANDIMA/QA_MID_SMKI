@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_012</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>93622fc3-997f-4dff-b37f-c0c4a945fb99</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>633f31a2-ea16-46a7-808e-f0a12a4b5455</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>f4a43b96-1580-4a87-834a-a4d088a1bc05</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'name@gmail.com'</defaultValue>
+      <description></description>
+      <id>633f31a2-ea16-46a7-808e-f0a12a4b5455</id>
+      <masked>false</masked>
+      <name>var_invalidemail</name>
+   </variable>
+   <variable>
+      <defaultValue>'griselda@andima.co.id'</defaultValue>
+      <description></description>
+      <id>f4a43b96-1580-4a87-834a-a4d088a1bc05</id>
+      <masked>false</masked>
+      <name>var_emailvalid</name>
+   </variable>
+</TestCaseEntity>

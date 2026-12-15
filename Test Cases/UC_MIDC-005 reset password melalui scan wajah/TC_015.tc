@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_015</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Hansen Purba</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>4a0753d2-e1eb-4138-8288-75e609c1dcf3</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d750fce1-7666-4d3d-989a-a0bbf26201b8</testCaseGuid>
+</TestCaseEntity>
