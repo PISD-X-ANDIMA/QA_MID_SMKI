@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_text-sm rounded-lg h-10 bg-slate-50 font-s</name>
+   <tag></tag>
+   <elementGuidId>3be05847-5f45-4341-a72f-ba68e082745b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[type=&quot;month&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@type = 'month']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>9370ec3a-66f7-40e4-a5ba-667c29132ea6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>text-sm rounded-lg h-10 bg-slate-50 font-semibold text-slate-700 border border-[#D9E2EC] px-3 focus:outline-none shadow-2xs cursor-pointer</value>
+      <webElementGuid>4174f35c-b46a-4e78-9a0c-79b227c81e72</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>month</value>
+      <webElementGuid>3bd87ebf-7d29-4915-8af5-2228461547e1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>value</name>
+      <type>Main</type>
+      <value>2026-05</value>
+      <webElementGuid>3d9edc54-365f-41e5-894f-7aca1aea642a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-e10960f1106ea066b921f744beefbbda</value>
+      <webElementGuid>b79db28f-a28a-4416-a4a9-20f890e4aeca</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@type = 'month']</value>
+      <webElementGuid>042fe01b-4a05-40d9-ab42-99c1505823ee</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@type = 'month']</value>
+      <webElementGuid>683f597b-2225-440d-a7de-e823eccd0e3f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'month']</value>
+      <webElementGuid>beca8fa1-6c3f-464b-b619-c8215ecb0067</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

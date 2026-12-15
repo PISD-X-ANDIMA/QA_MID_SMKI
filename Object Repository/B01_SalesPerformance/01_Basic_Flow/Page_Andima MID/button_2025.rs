@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_2025</name>
+   <tag></tag>
+   <elementGuidId>16bcddc6-880b-4163-9770-e32368510185</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'button' and (text() = '2025' or . = '2025')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.border-b.whitespace-nowrap.block.text-inherit.outline-none.text-left.font-medium[role=&quot;option&quot;]:nth-child(2)</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' border-b ') and contains(concat(' ', normalize-space(@class), ' '), ' whitespace-nowrap ') and contains(concat(' ', normalize-space(@class), ' '), ' block ') and contains(concat(' ', normalize-space(@class), ' '), ' text-inherit ') and contains(concat(' ', normalize-space(@class), ' '), ' outline-none ') and contains(concat(' ', normalize-space(@class), ' '), ' text-left ') and contains(concat(' ', normalize-space(@class), ' '), ' font-medium ') and (@role = 'option') and (position() = 2)]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>ed6c1faf-b0a8-4c5d-ae9d-d2f896045926</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>c952e4ec-0cd9-4a21-a454-7f0e53864f49</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>option</value>
+      <webElementGuid>9275062a-5543-452b-90d2-3487aa3c8ecc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-selected</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>4b09996c-e640-47d8-93cd-ad8ddc48cf06</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>block w-full cursor-pointer whitespace-nowrap border-b border-slate-100 px-3.5 py-2 text-left text-inherit outline-none transition-colors last:border-b-0 hover:bg-[#D9E2EC] focus:bg-[#D9E2EC] active:bg-[#D9E2EC] font-medium text-slate-700</value>
+      <webElementGuid>a6a67266-2578-4012-a8fe-17a63bc3975c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>2025</value>
+      <webElementGuid>8b236820-6156-4f9d-a505-6b56aa29c3a7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-6f74c70da5f632b2ce30601d02bef4fb</value>
+      <webElementGuid>5c2e4950-abee-418b-9a77-ad95b12fee5e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' border-b ') and contains(concat(' ', normalize-space(@class), ' '), ' whitespace-nowrap ') and contains(concat(' ', normalize-space(@class), ' '), ' block ') and contains(concat(' ', normalize-space(@class), ' '), ' text-inherit ') and contains(concat(' ', normalize-space(@class), ' '), ' outline-none ') and contains(concat(' ', normalize-space(@class), ' '), ' text-left ') and contains(concat(' ', normalize-space(@class), ' '), ' font-medium ') and (@role = 'option') and (position() = 2)]</value>
+      <webElementGuid>9fe94515-adb6-4257-ba73-b6fb899a4076</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' border-b ') and contains(concat(' ', normalize-space(@class), ' '), ' whitespace-nowrap ') and contains(concat(' ', normalize-space(@class), ' '), ' block ') and contains(concat(' ', normalize-space(@class), ' '), ' text-inherit ') and contains(concat(' ', normalize-space(@class), ' '), ' outline-none ') and contains(concat(' ', normalize-space(@class), ' '), ' text-left ') and contains(concat(' ', normalize-space(@class), ' '), ' font-medium ') and (@role = 'option') and (position() = 2)]</value>
+      <webElementGuid>f4b4188b-c672-4e6c-8701-5dd5ea6b5b85</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = '2025' or . = '2025')]</value>
+      <webElementGuid>b7e7bb89-0ef8-4547-ad8e-e71dffb78637</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_3</name>
+   <tag></tag>
+   <elementGuidId>eecbdd88-a2f7-4fa5-9331-8fc509e73bf9</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'button' and (text() = '3' or . = '3')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.rounded-full.transition-all.place-items-center.grid.font-medium:nth-child(4)</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-full ') and contains(concat(' ', normalize-space(@class), ' '), ' transition-all ') and contains(concat(' ', normalize-space(@class), ' '), ' place-items-center ') and contains(concat(' ', normalize-space(@class), ' '), ' grid ') and contains(concat(' ', normalize-space(@class), ' '), ' font-medium ') and (position() = 4)]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>458ba426-716c-426f-b3cc-5cdc20ac3d8f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>2474574d-5c3b-47f9-b2a9-9adc10141b40</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>grid size-6 place-items-center rounded-full text-[12px] transition-all cursor-pointer text-slate-600 hover:text-[#1565d8] hover:bg-slate-50 font-medium</value>
+      <webElementGuid>c0362d04-0824-47c4-a791-01f4208a7b69</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>3</value>
+      <webElementGuid>2b7cd06a-b123-4dca-adf9-412eca2fe388</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-c79adc777b78c896da0af50142f4345d</value>
+      <webElementGuid>251c21d2-9e3b-49ae-9e87-3105d10b4128</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-full ') and contains(concat(' ', normalize-space(@class), ' '), ' transition-all ') and contains(concat(' ', normalize-space(@class), ' '), ' place-items-center ') and contains(concat(' ', normalize-space(@class), ' '), ' grid ') and contains(concat(' ', normalize-space(@class), ' '), ' font-medium ') and (position() = 4)]</value>
+      <webElementGuid>6be517e8-92de-423a-b897-3c9634d3f5d6</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-full ') and contains(concat(' ', normalize-space(@class), ' '), ' transition-all ') and contains(concat(' ', normalize-space(@class), ' '), ' place-items-center ') and contains(concat(' ', normalize-space(@class), ' '), ' grid ') and contains(concat(' ', normalize-space(@class), ' '), ' font-medium ') and (position() = 4)]</value>
+      <webElementGuid>884896f6-7ddc-495c-898f-e22a30f916d0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = '3' or . = '3')]</value>
+      <webElementGuid>1c3bdf3b-b8f1-49fb-ad11-326d94e05ba6</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

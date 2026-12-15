@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>B02_TS018_TC18_HapusKataKunci</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1caa5656-2c8a-4da3-8a1d-32aca325de75</testCaseGuid>
+</TestCaseEntity>

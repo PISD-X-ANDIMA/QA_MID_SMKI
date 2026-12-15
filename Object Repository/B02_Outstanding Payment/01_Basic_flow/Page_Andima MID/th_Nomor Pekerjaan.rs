@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>th_Nomor Pekerjaan</name>
+   <tag></tag>
+   <elementGuidId>63cc870b-2a4e-40ed-ab83-9596f49b2d47</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@aria-sort = 'none']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[aria-sort=&quot;none&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>th</value>
+      <webElementGuid>9cb09488-e350-4d0b-8020-3141443f29ac</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>scope</name>
+      <type>Main</type>
+      <value>col</value>
+      <webElementGuid>caa9d755-8e80-4687-b9ac-370707483f7c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-sort</name>
+      <type>Main</type>
+      <value>none</value>
+      <webElementGuid>9694b533-026c-4bbb-b2ae-b69cf59ebb63</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>py-3.5 px-4 font-semibold </value>
+      <webElementGuid>9bcd9658-9cb3-4f47-8356-18e93b98b539</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Nomor Pekerjaan</value>
+      <webElementGuid>63bd61a1-26cb-4cfd-b96a-1bb36cc91192</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-870815f8dce5c11c7e824260bc297cb5</value>
+      <webElementGuid>ebe19064-87ff-402a-af6c-7fdac48160d5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@aria-sort = 'none']</value>
+      <webElementGuid>ce7fa5e0-1c04-44da-b7d3-ca404252ecff</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@aria-sort = 'none']</value>
+      <webElementGuid>a4192919-75a3-497b-8e6d-049183ffb4d6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//th[(text() = 'Nomor Pekerjaan' or . = 'Nomor Pekerjaan')]</value>
+      <webElementGuid>7c0e8186-539f-4ad9-af2a-b4685efef851</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

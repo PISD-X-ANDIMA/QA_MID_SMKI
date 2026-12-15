@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>th_Status_Sumber</name>
+   <tag></tag>
+   <elementGuidId>1b5f1cd0-c514-4ac4-8b78-9cbe037a938f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[(@scope = 'col') and (position() = 6)]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[scope=&quot;col&quot;]:nth-child(6)</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>th</value>
+      <webElementGuid>dba6f1d3-f148-4c4b-ab3c-b63288d80f0e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>scope</name>
+      <type>Main</type>
+      <value>col</value>
+      <webElementGuid>78c34d28-b59e-4ae5-87e5-b564b60f9517</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>py-3.5 px-4 font-semibold </value>
+      <webElementGuid>55e7ea50-29bf-4674-8fa4-f3016b273355</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Status/Sumber</value>
+      <webElementGuid>49154389-716a-490a-8701-6a555f5bd853</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-d67eb66012f42719fc21d2eb1e04a0f4</value>
+      <webElementGuid>df1040ad-91a4-4abe-85b6-8be7a9038643</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[(@scope = 'col') and (position() = 6)]</value>
+      <webElementGuid>c976a6b1-eb02-486f-b0fc-e00623105ca7</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[(@scope = 'col') and (position() = 6)]</value>
+      <webElementGuid>1d4e8f49-3d1b-4655-bc2b-1561511bb8a3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//th[(text() = 'Status/Sumber' or . = 'Status/Sumber')]</value>
+      <webElementGuid>c2e44f75-2563-452b-aa7e-901bfa38e493</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

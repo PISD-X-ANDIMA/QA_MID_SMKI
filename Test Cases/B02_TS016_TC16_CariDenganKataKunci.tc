@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>B02_TS016_TC16_CariDenganKataKunci</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f91eb360-8483-43b8-aeed-08bc696fa87b</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>h2_sales-title</name>
+   <tag></tag>
+   <elementGuidId>bfcfe82a-7daa-400c-8a3f-1680f827d7f7</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#sales-title</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'sales-title']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>h2</value>
+      <webElementGuid>b0e86c78-7490-4d7d-9fd1-49754c7f2d59</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>sales-title</value>
+      <webElementGuid>136fd71f-7ef0-4d41-9982-0a046580c649</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>text-base font-bold text-slate-800</value>
+      <webElementGuid>f553da2b-50c8-4e30-bcdd-e032bbbc029f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Tren Kinerja Penjualan</value>
+      <webElementGuid>c129c861-d8d0-4f54-a34c-bf457d1e22a4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-101909497e657564d3f6ce422481973e</value>
+      <webElementGuid>dc9fee73-c157-403f-9646-d2504d53c767</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'sales-title']</value>
+      <webElementGuid>1e8fb385-2803-4c75-b6bc-8d031049ff5f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'sales-title']</value>
+      <webElementGuid>728eef33-a0e5-442c-8cac-32bab087be34</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//h2[@id = 'sales-title' and (text() = 'Tren Kinerja Penjualan' or . = 'Tren Kinerja Penjualan')]</value>
+      <webElementGuid>5e9a5581-4088-4cc4-8046-5dc774be4ed3</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_131</name>
+   <tag></tag>
+   <elementGuidId>e8e8d8a4-5a6f-4f78-b430-2051f895d867</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@placeholder = '1–31' and @title = 'Type a page number (1–31)' and @type = 'text']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[aria-label=&quot;Type\ a\ page\ number\ \(1–31\)&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@aria-label = 'Type a page number (1–31)']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>56fce70a-7de9-4fb8-a206-d6f47d5fd0fe</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>inputmode</name>
+      <type>Main</type>
+      <value>numeric</value>
+      <webElementGuid>b05f59b5-98f9-4a70-9c56-fc54b88dae40</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>1–31</value>
+      <webElementGuid>56b3c267-8829-44e6-a372-bc7bf45891cf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Type a page number (1–31)</value>
+      <webElementGuid>6293af54-a110-465f-8ab1-f6976ed2deec</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-label</name>
+      <type>Main</type>
+      <value>Type a page number (1–31)</value>
+      <webElementGuid>36b12c78-3908-460e-b19d-988c7f1139fb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>h-6 w-12 rounded-md border border-blue-400 bg-white px-1.5 text-center text-[12px] font-medium text-slate-800 outline-none focus:ring-1 focus:ring-blue-500</value>
+      <webElementGuid>62f28730-c494-4451-9899-9b2f1bba971f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>d7270223-edbd-4845-9a5b-4efa4ca05c3d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-3863251b05882dedfb8f94639505fda2</value>
+      <webElementGuid>ff265374-cf79-4652-bf5c-cb3b0f2aa46c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@aria-label = 'Type a page number (1–31)']</value>
+      <webElementGuid>58d9bca5-fa40-4090-b527-106c4d488b83</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@aria-label = 'Type a page number (1–31)']</value>
+      <webElementGuid>b4a9ed20-5b68-46f6-b461-71d42838b85d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@placeholder = '1–31' and @title = 'Type a page number (1–31)' and @type = 'text']</value>
+      <webElementGuid>3ef50b3f-bba3-4197-be2a-a59881da3d9c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

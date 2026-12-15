@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>B02_TS009_TC09_BerpindahHalaman</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>61f88947-9eec-4434-b4c1-b58da6658986</testCaseGuid>
+</TestCaseEntity>

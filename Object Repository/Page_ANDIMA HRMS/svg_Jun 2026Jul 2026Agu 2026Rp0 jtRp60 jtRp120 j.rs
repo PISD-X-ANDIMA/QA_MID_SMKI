@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j</name>
+   <tag></tag>
+   <elementGuidId>ef92174b-7f18-4876-8c85-61aaf11bfa05</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.recharts-surface</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[(text() = 'Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 jtRp180 jtRp240 jt' or . = 'Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 jtRp180 jtRp240 jt')]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' recharts-surface ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>svg</value>
+      <webElementGuid>2c8e7732-4404-410b-be88-5c815ed377ee</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>application</value>
+      <webElementGuid>aab548d1-9337-4a95-9743-9e09824500ce</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>7be352cc-7bf9-468a-90e9-11da6b0510b3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>recharts-surface</value>
+      <webElementGuid>39c61c53-d5d2-48aa-889f-9b18b65f8af2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>width</name>
+      <type>Main</type>
+      <value>689</value>
+      <webElementGuid>6002ed75-b10a-49ae-ac69-60ac3392ddd9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>height</name>
+      <type>Main</type>
+      <value>190</value>
+      <webElementGuid>5a307a77-c929-4e15-94e5-bd95ff1605e5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>viewBox</name>
+      <type>Main</type>
+      <value>0 0 689 190</value>
+      <webElementGuid>1204ae4d-8e4c-4646-882d-f8438ed7ce9c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 jtRp180 jtRp240 jt</value>
+      <webElementGuid>f01c679f-4973-40dc-a8b3-a5b41141458d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-a275ac3c0756f11b5755a2c0526a156e</value>
+      <webElementGuid>86e487fb-d8c5-46af-9773-9b0571c3832d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' recharts-surface ')]</value>
+      <webElementGuid>1258ae41-0f13-456c-bd54-a23e23f7c5e2</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' recharts-surface ')]</value>
+      <webElementGuid>bda38f5f-5660-45ab-b783-ef8eecbfdff9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//svg[(text() = 'Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 jtRp180 jtRp240 jt' or . = 'Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 jtRp180 jtRp240 jt')]</value>
+      <webElementGuid>b9fff2c0-b73d-4b4c-b88d-8ad3e23ad393</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

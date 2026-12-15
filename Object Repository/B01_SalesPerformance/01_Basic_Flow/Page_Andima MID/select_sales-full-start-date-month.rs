@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_sales-full-start-date-month</name>
+   <tag></tag>
+   <elementGuidId>1b1dc742-c9c4-4bed-b532-186b7d4cf8dd</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@id = 'sales-full-start-date-month' and (text() = 'JanFebMarAprMeiJunJulAguSepOktNovDes' or . = 'JanFebMarAprMeiJunJulAguSepOktNovDes')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#sales-full-start-date-month</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'sales-full-start-date-month']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>d442a68f-f699-4fa1-bf42-d13073778a4a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>sales-full-start-date-month</value>
+      <webElementGuid>b7325412-72f9-470d-b888-8a1e9013956b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-label</name>
+      <type>Main</type>
+      <value>Bulan</value>
+      <webElementGuid>26ccac33-159b-4512-9df7-728342c31dfe</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-24 rounded border border-slate-200 p-1 text-xs</value>
+      <webElementGuid>23551115-7600-458d-85fd-e784bb29485b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>JanFebMarAprMeiJunJulAguSepOktNovDes</value>
+      <webElementGuid>706a3c6a-f073-48af-821b-fd424aaa33a4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-7b2e0fc5557dfbf6ff83f8baae985dbe</value>
+      <webElementGuid>1ccbd5d4-6096-4431-a4f5-7e421338e0b3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'sales-full-start-date-month']</value>
+      <webElementGuid>ac0143a0-464b-46a1-a7c3-ed411b65069b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'sales-full-start-date-month']</value>
+      <webElementGuid>30273b6c-1ad6-4b20-81d4-4cde03f88fa6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'sales-full-start-date-month' and (text() = 'JanFebMarAprMeiJunJulAguSepOktNovDes' or . = 'JanFebMarAprMeiJunJulAguSepOktNovDes')]</value>
+      <webElementGuid>cb408aaa-f78c-4669-b857-eb578524dbd8</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

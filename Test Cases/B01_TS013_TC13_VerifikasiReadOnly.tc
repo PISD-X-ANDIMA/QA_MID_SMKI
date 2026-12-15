@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>B01_TS013_TC13_VerifikasiReadOnly</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7ee2d571-c7bc-42cd-9839-c635d4eec482</testCaseGuid>
+</TestCaseEntity>

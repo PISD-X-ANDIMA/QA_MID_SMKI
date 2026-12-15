@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>B02_TS017_TC17_CariTanpaHasil</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ac994fb0-f03b-4d52-94d3-f92b8666b7b7</testCaseGuid>
+</TestCaseEntity>

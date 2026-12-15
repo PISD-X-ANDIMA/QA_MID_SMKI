@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>B01_TS007_TC07_UbahRentangLast6Month</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a94b9e96-a024-42b4-8f00-bcf7fac5268a</testCaseGuid>
+</TestCaseEntity>

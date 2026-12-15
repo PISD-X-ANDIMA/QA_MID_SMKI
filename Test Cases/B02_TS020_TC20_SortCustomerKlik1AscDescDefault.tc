@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>B02_TS020_TC20_SortCustomerKlik1AscDescDefault</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>83376e4b-a6a3-4788-bb2a-3e206ea312d1</testCaseGuid>
+</TestCaseEntity>
