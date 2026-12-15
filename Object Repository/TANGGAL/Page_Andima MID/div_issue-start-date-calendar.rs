@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_issue-start-date-calendar</name>
+   <tag></tag>
+   <elementGuidId>afc5cb02-14a2-47c8-9af6-df46c77e86ad</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#issue-start-date-calendar</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'issue-start-date-calendar']</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@id = 'issue-start-date-calendar' and (text() = 'DesMiSeSlRaKaJuSa12345678910111213141516171819202122232425262728293031Hapus tanggal' or . = 'DesMiSeSlRaKaJuSa12345678910111213141516171819202122232425262728293031Hapus tanggal')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>4f0120e4-92f6-4b3b-ac26-63ddc26025f0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>issue-start-date-calendar</value>
+      <webElementGuid>881fc904-3071-4a61-948c-2f56c3b5e460</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>dialog</value>
+      <webElementGuid>594e02d0-8286-4508-95fa-0ba69ce0185f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-label</name>
+      <type>Main</type>
+      <value>Tanggal mulai issue diterima</value>
+      <webElementGuid>8c4b1e68-30ae-4abd-a43e-001c72e0c081</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>absolute right-0 top-full z-50 mt-2 w-72 rounded-xl border border-slate-200 bg-white p-3 text-sm text-slate-700 shadow-lg</value>
+      <webElementGuid>aeb3a1fb-0cb0-414e-8bb6-c0017cf6be86</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>DesMiSeSlRaKaJuSa12345678910111213141516171819202122232425262728293031Hapus tanggal</value>
+      <webElementGuid>45f15016-ce02-4559-9494-5cfe02f81c8c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-d217811a4eb7a97703415f2b5909955c</value>
+      <webElementGuid>68f84704-517d-4d91-8d08-26eaacef9c11</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'issue-start-date-calendar']</value>
+      <webElementGuid>ed86fe9f-a2dc-4f18-8e6c-134b75a27886</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'issue-start-date-calendar']</value>
+      <webElementGuid>fe96ca33-ee2c-4a6e-86b2-21028e333044</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[@id = 'issue-start-date-calendar' and (text() = 'DesMiSeSlRaKaJuSa12345678910111213141516171819202122232425262728293031Hapus tanggal' or . = 'DesMiSeSlRaKaJuSa12345678910111213141516171819202122232425262728293031Hapus tanggal')]</value>
+      <webElementGuid>20fc1bcb-50c1-490f-82f0-3a5b081f35b1</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

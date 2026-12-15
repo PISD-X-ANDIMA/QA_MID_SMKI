@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Tinggi</name>
+   <tag></tag>
+   <elementGuidId>40be1aa4-00e1-41db-977a-327db46e683f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='Issue per Prioritas'])[1]/following::li[1]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>li</value>
+      <webElementGuid>1c1bf265-f47a-4e9b-96a2-d865772b6607</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>grid grid-cols-[112px_minmax(0,1fr)_32px] items-center gap-3 text-sm</value>
+      <webElementGuid>b04308ba-3858-46a1-b6e5-a8bdd02c7db9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Tinggi0</value>
+      <webElementGuid>04f2d911-18c7-48bd-9849-f02063803a8c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;poppins_d881fd50-module__9OsCwW__variable inter_1ec0685a-module__ODW2ua__variable&quot;]/body[@class=&quot;font-sans antialiased&quot;]/main[@class=&quot;relative flex h-dvh w-full overflow-hidden bg-black m-0 p-0 box-border&quot;]/section[@class=&quot;flex h-dvh min-w-0 flex-1 flex-col overflow-hidden bg-white box-border&quot;]/div[@class=&quot;min-h-0 flex-1 bg-[#f1f3fc] box-border mid-viewport-main overflow-y-auto overflow-x-hidden p-3&quot;]/div[@class=&quot;mid-viewport-page space-y-3&quot;]/div[@class=&quot;mid-issue-overview space-y-3&quot;]/div[@class=&quot;mid-issue-charts grid gap-3 lg:grid-cols-2&quot;]/section[@class=&quot;flex min-w-0 flex-col rounded-2xl border border-slate-200/80 bg-white p-3 shadow-xs&quot;]/div[@class=&quot;mid-priority-chart flex flex-1 flex-col justify-center py-2&quot;]/ul[@class=&quot;space-y-3&quot;]/li[@class=&quot;grid grid-cols-[112px_minmax(0,1fr)_32px] items-center gap-3 text-sm&quot;]</value>
+      <webElementGuid>36ed3d6d-a825-4d90-ba34-2467585474dd</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Issue per Prioritas'])[1]/following::li[1]</value>
+      <webElementGuid>8c81b891-8b85-4166-9bee-eb459111be01</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='HRMS'])[2]/following::li[1]</value>
+      <webElementGuid>c4182b33-1c69-441e-afff-7f7e6c8bc3f1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Sedang'])[1]/preceding::li[1]</value>
+      <webElementGuid>11d91210-ba06-41d4-aeba-19acd7085039</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//section[2]/div/ul/li</value>
+      <webElementGuid>e0145b65-ad29-4294-8b4f-5b687815768e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//li[(text() = 'Tinggi0' or . = 'Tinggi0')]</value>
+      <webElementGuid>e89c811d-ffe2-4435-b5e9-7c424a04a492</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

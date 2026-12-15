@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS-001 (Tampilan Issue Board)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e12448c2-7861-447d-b347-7d2d54cc9c6d</testCaseGuid>
+</TestCaseEntity>

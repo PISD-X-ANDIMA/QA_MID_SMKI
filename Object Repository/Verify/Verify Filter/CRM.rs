@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>CRM</name>
+   <tag></tag>
+   <elementGuidId>2d1c0a21-a331-48c8-949f-1f0cff56c08c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='Lihat tabel'])[1]/following::div[1]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.mid-department-chart.flex.flex-1.flex-wrap.items-center.justify-center.gap-4.py-2</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>8eac6397-ee86-49fa-b6ae-cf9a254580fa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mid-department-chart flex flex-1 flex-wrap items-center justify-center gap-4 py-2</value>
+      <webElementGuid>a82beb4b-1f65-4c7f-988c-aa39c7af6e8a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>10isuCCR00%CRM10100%HRMS00%</value>
+      <webElementGuid>332400d1-f743-4d0d-9d78-cb173ef1695d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;poppins_d881fd50-module__9OsCwW__variable inter_1ec0685a-module__ODW2ua__variable&quot;]/body[@class=&quot;font-sans antialiased&quot;]/main[@class=&quot;relative flex h-dvh w-full overflow-hidden bg-black m-0 p-0 box-border&quot;]/section[@class=&quot;flex h-dvh min-w-0 flex-1 flex-col overflow-hidden bg-white box-border&quot;]/div[@class=&quot;min-h-0 flex-1 bg-[#f1f3fc] box-border mid-viewport-main overflow-y-auto overflow-x-hidden p-3&quot;]/div[@class=&quot;mid-viewport-page space-y-3&quot;]/div[@class=&quot;mid-issue-overview space-y-3&quot;]/div[@class=&quot;mid-issue-charts grid gap-3 lg:grid-cols-2&quot;]/section[@class=&quot;flex min-w-0 flex-col rounded-2xl border border-slate-200/80 bg-white p-3 shadow-xs&quot;]/div[@class=&quot;mid-department-chart flex flex-1 flex-wrap items-center justify-center gap-4 py-2&quot;]</value>
+      <webElementGuid>9852eb46-3d57-49e2-8a70-c060dcd2dd05</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Lihat tabel'])[1]/following::div[1]</value>
+      <webElementGuid>754a0ddb-2cf4-4173-8d04-e260145eb840</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Issue per Departemen'])[1]/following::div[1]</value>
+      <webElementGuid>9bd7a532-b8fa-4e66-906a-df2ba0ed476e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div/div/div/div/section/div[2]</value>
+      <webElementGuid>a99fcb1f-12c7-4585-a2b9-b828b2885b6b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = '10isuCCR00%CRM10100%HRMS00%' or . = '10isuCCR00%CRM10100%HRMS00%')]</value>
+      <webElementGuid>210b9c02-c550-4af7-a5f9-099e7d592f4c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

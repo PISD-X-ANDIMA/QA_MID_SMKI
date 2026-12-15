@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>svg_Semua Status</name>
+   <tag></tag>
+   <elementGuidId>9c42184c-a193-48b9-a588-2f60890faec1</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='Semua Status'])[1]/following::*[name()='svg'][1]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>svg</value>
+      <webElementGuid>78750b20-aa3e-4a6a-a305-5a96b54975df</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-hidden</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>2fc0e35e-4d8b-4791-b6ea-70cc3c9ea74c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>viewBox</name>
+      <type>Main</type>
+      <value>0 0 24 24</value>
+      <webElementGuid>00657c1c-8b02-410c-afdc-b58d034de19e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>h-3.5 w-3.5 shrink-0 fill-none stroke-current stroke-2 transition-transform rotate-180</value>
+      <webElementGuid>6f170eb5-06e5-4d4c-a86d-dbe49170c165</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>stroke-linecap</name>
+      <type>Main</type>
+      <value>round</value>
+      <webElementGuid>93f6a27c-603c-491d-9374-709ef3cd1ece</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>stroke-linejoin</name>
+      <type>Main</type>
+      <value>round</value>
+      <webElementGuid>acbd3b7d-cabb-4732-a582-6c2c8cceeb7f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;poppins_d881fd50-module__9OsCwW__variable inter_1ec0685a-module__ODW2ua__variable&quot;]/body[@class=&quot;font-sans antialiased&quot;]/main[@class=&quot;relative flex h-dvh w-screen overflow-hidden bg-black m-0 p-0 box-border&quot;]/section[@class=&quot;flex h-dvh min-w-0 flex-1 flex-col overflow-hidden bg-white box-border&quot;]/main[@class=&quot;min-h-0 flex-1 bg-[#f1f3fc] box-border mid-viewport-main overflow-y-auto p-3&quot;]/div[@class=&quot;mid-viewport-page space-y-3&quot;]/div[@class=&quot;mid-issue-overview space-y-3&quot;]/section[@class=&quot;mid-issue-filters flex flex-wrap items-end gap-3 rounded-2xl border border-slate-200/80 bg-white p-3 shadow-xs&quot;]/div[@class=&quot;font-[family-name:var(--font-poppins)] text-xs font-semibold text-slate-500&quot;]/div[@class=&quot;relative min-w-0 mt-1.5 w-36 font-[family-name:var(--font-inter)] text-sm&quot;]/button[@class=&quot;flex cursor-pointer items-center justify-between gap-2 outline-none transition-colors hover:bg-[#D9E2EC] focus-visible:ring-2 focus-visible:ring-slate-300 h-10 cursor-pointer rounded-lg border border-slate-200 bg-white px-3 font-sans text-sm font-medium text-slate-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-400 w-full&quot;]/svg[@class=&quot;h-3.5 w-3.5 shrink-0 fill-none stroke-current stroke-2 transition-transform rotate-180&quot;]</value>
+      <webElementGuid>29360411-7567-4bf6-8895-988adc2ee8fa</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Semua Status'])[1]/following::*[name()='svg'][1]</value>
+      <webElementGuid>c67c7363-4cd9-4cfe-8ced-26bbdbcbcf02</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Semua Status'])[2]/preceding::*[name()='svg'][1]</value>
+      <webElementGuid>81d7f1a1-296c-4a26-92b8-e88ece423b38</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Baru'])[2]/preceding::*[name()='svg'][1]</value>
+      <webElementGuid>1a07728a-c1a8-4b6a-b092-ca80e6472130</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

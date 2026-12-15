@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_issue-start-date-next-month</name>
+   <tag></tag>
+   <elementGuidId>62536ebc-6435-479b-b9b6-917fac5f6fd2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#issue-start-date-next-month</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'issue-start-date-next-month']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>cff0b084-e782-4a7a-b3bb-e3c72c0ec9c3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>issue-start-date-next-month</value>
+      <webElementGuid>c86e9faf-8759-40ac-b191-595a9d89071b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>8ec98c71-4d55-41e5-a80e-c57947667faa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-label</name>
+      <type>Main</type>
+      <value>Bulan berikutnya</value>
+      <webElementGuid>d1227d02-2a6f-4beb-ae2f-8b49cf75914e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>rounded-lg p-2 hover:bg-slate-100</value>
+      <webElementGuid>7a1a317c-7e0f-46e7-ad71-1ed0e03bcb07</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-de6e6fe5a2c6e6bfc7a3b518f2fbb1e5</value>
+      <webElementGuid>40e146e3-3024-49d2-88cc-4c7f5106c23c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'issue-start-date-next-month']</value>
+      <webElementGuid>9783b53f-b13c-430b-85d4-8ccdba21a40d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'issue-start-date-next-month']</value>
+      <webElementGuid>08293827-4e5e-49ec-afee-f6d7f614210d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@id = 'issue-start-date-next-month' and @type = 'button']</value>
+      <webElementGuid>29dc6ac2-2c5b-41fa-9502-62e1e8fd8611</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS-017 (Filter Per Halaman)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>bc90c952-09e8-4a52-8941-97c6488b1b14</testCaseGuid>
+</TestCaseEntity>

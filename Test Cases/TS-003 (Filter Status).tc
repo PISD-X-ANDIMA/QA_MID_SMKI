@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS-003 (Filter Status)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>dc32f87a-312e-4de3-85b4-9cdd69a80fbd</testCaseGuid>
+</TestCaseEntity>

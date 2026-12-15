@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS-004 (Filter Priority)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>925063ff-b4bc-4a1d-abc8-ce419a027c8f</testCaseGuid>
+</TestCaseEntity>

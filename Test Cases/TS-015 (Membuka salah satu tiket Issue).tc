@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS-015 (Membuka salah satu tiket Issue)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>36a0245f-8e3f-475d-8fe5-20ec338429d6</testCaseGuid>
+</TestCaseEntity>

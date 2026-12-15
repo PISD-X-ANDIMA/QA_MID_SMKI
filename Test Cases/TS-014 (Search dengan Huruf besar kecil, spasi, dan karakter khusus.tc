@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS-014 (Search dengan Huruf besar kecil, spasi, dan karakter khusus</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c85f5c29-7e31-4be9-a6e4-92965be75784</testCaseGuid>
+</TestCaseEntity>

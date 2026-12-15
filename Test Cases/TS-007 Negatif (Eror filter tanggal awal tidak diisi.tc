@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS-007 Negatif (Eror filter tanggal awal tidak diisi</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a033105d-b657-448c-8b8c-feba2f9234a1</testCaseGuid>
+</TestCaseEntity>

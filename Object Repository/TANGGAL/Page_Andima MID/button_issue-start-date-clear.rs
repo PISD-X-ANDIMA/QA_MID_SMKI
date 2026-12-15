@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_issue-start-date-clear</name>
+   <tag></tag>
+   <elementGuidId>408a9c08-6ebb-47b1-8f08-4e17115e4571</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#issue-start-date-clear</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'issue-start-date-clear']</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@id = 'issue-start-date-clear' and @type = 'button' and (text() = 'Hapus tanggal' or . = 'Hapus tanggal')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>1a44009b-1422-4eab-aaec-0c08be4804a4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>issue-start-date-clear</value>
+      <webElementGuid>ed1cd499-861c-40d4-9dff-f75af1fa7b87</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>9e036eb5-d7e9-4f2e-aa39-a1f459c153c0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mt-2 rounded px-2 py-1 text-xs hover:bg-slate-100</value>
+      <webElementGuid>141aa949-386b-4fe3-9088-b47616a44a68</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Hapus tanggal</value>
+      <webElementGuid>049f4d81-bf49-4f94-8f62-e3ac9213cd22</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-92132469eabd7af88fbae722be5531e0</value>
+      <webElementGuid>b8369e22-b744-46e8-a0d5-9a4ddd5d38dd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'issue-start-date-clear']</value>
+      <webElementGuid>0a7f442a-be79-480d-a19d-a33fc1ffce84</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'issue-start-date-clear']</value>
+      <webElementGuid>4eb79907-410a-45f0-8258-96d7b7cf6c9f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@id = 'issue-start-date-clear' and @type = 'button' and (text() = 'Hapus tanggal' or . = 'Hapus tanggal')]</value>
+      <webElementGuid>b6095a27-3470-4c9b-856f-f7d71e513d2a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

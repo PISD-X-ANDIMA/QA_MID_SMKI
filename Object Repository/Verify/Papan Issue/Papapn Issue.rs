@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Papapn Issue</name>
+   <tag></tag>
+   <elementGuidId>804963ca-9b92-4e1b-84be-01c4edda701e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//section[@id='issue-table']/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>d053b377-65ce-4eba-b528-464a666c690e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-xs</value>
+      <webElementGuid>0f023b67-4917-47b6-8c8e-78b92b022e43</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>PAPAN ISSUEKode ReferensiDepartemen / SumberIssuePENANGGUNG JAWABTanggal &amp; Waktu DiterimaPrioritasJatuh TempoStatusTKT-7A688A724CHRMSUji jam 24 jam BUG-D3-009Nick Nelson24 Nov 2026, 08.15 WIBSedang25 Nov 2026TerlambatTertundaTKT-7A688A724CHRMSUji jam 24 jam BUG-D3-009Nick Nelson24 Nov 2026, 08.15 WIBSedang25 Nov 2026TerlambatTertundaTKT-AD9D0096FEHRMS97979797979-24 Nov 2026, 00.30 WIBSedang24 Nov 2026TerlambatBelum DikerjakanTKT-236B7D55F8HRMSjnjn-17 Nov 2026, 20.59 WIBSedang-TertundaTKT-FF6E61D257HRMSkjeeee-16 Nov 2026, 09.36 WIBSedang-TertundaTKT-6BC73C65D5HRMSookokokokook-15 Nov 2026, 21.00 WIBSedang25 Nov 2026TerlambatBelum DikerjakanTKT-9C9A178862HRMSkaryawan kantor sebelah ributReynard Albert Gracia10 Nov 2026, 10.17 WIBSedang11 Nov 2026TerlambatTertundaTKT-9C9A178862HRMSkaryawan kantor sebelah ributReynard Albert Gracia10 Nov 2026, 10.17 WIBSedang11 Nov 2026TerlambatTertundaTKT-9C9A178862HRMSkaryawan kantor sebelah ributReynard Albert Gracia10 Nov 2026, 10.17 WIBSedang11 Nov 2026TerlambatTertundaTKT-0C26C30674HRMSMeaporkan si A itu kinerjanya jelek di kantor ketika jam operasiona; l-19 Okt 2026, 20.15 WIBSedang15 Okt 2026TerlambatSedang Dikerjakan</value>
+      <webElementGuid>81687497-6997-4cfc-8eb5-16c8dca42014</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;issue-table&quot;)/div[@class=&quot;overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-xs&quot;]</value>
+      <webElementGuid>fa2bf9e5-3d07-4701-b4c0-38d3dde1c191</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//section[@id='issue-table']/div</value>
+      <webElementGuid>82d93048-25b5-4c79-a014-7c41ce976696</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Terlambat'])[1]/following::div[1]</value>
+      <webElementGuid>cc56b8af-9291-4834-976a-0d2c552e00fa</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Segera Jatuh Tempo'])[1]/following::div[2]</value>
+      <webElementGuid>5787c2d2-55ee-4818-b0e1-7315ea065a1c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div/section/div</value>
+      <webElementGuid>7a00f7cd-39e1-47cb-b319-3d5e5ffe9d45</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'PAPAN ISSUEKode ReferensiDepartemen / SumberIssuePENANGGUNG JAWABTanggal &amp; Waktu DiterimaPrioritasJatuh TempoStatusTKT-7A688A724CHRMSUji jam 24 jam BUG-D3-009Nick Nelson24 Nov 2026, 08.15 WIBSedang25 Nov 2026TerlambatTertundaTKT-7A688A724CHRMSUji jam 24 jam BUG-D3-009Nick Nelson24 Nov 2026, 08.15 WIBSedang25 Nov 2026TerlambatTertundaTKT-AD9D0096FEHRMS97979797979-24 Nov 2026, 00.30 WIBSedang24 Nov 2026TerlambatBelum DikerjakanTKT-236B7D55F8HRMSjnjn-17 Nov 2026, 20.59 WIBSedang-TertundaTKT-FF6E61D257HRMSkjeeee-16 Nov 2026, 09.36 WIBSedang-TertundaTKT-6BC73C65D5HRMSookokokokook-15 Nov 2026, 21.00 WIBSedang25 Nov 2026TerlambatBelum DikerjakanTKT-9C9A178862HRMSkaryawan kantor sebelah ributReynard Albert Gracia10 Nov 2026, 10.17 WIBSedang11 Nov 2026TerlambatTertundaTKT-9C9A178862HRMSkaryawan kantor sebelah ributReynard Albert Gracia10 Nov 2026, 10.17 WIBSedang11 Nov 2026TerlambatTertundaTKT-9C9A178862HRMSkaryawan kantor sebelah ributReynard Albert Gracia10 Nov 2026, 10.17 WIBSedang11 Nov 2026TerlambatTertundaTKT-0C26C30674HRMSMeaporkan si A itu kinerjanya jelek di kantor ketika jam operasiona; l-19 Okt 2026, 20.15 WIBSedang15 Okt 2026TerlambatSedang Dikerjakan' or . = 'PAPAN ISSUEKode ReferensiDepartemen / SumberIssuePENANGGUNG JAWABTanggal &amp; Waktu DiterimaPrioritasJatuh TempoStatusTKT-7A688A724CHRMSUji jam 24 jam BUG-D3-009Nick Nelson24 Nov 2026, 08.15 WIBSedang25 Nov 2026TerlambatTertundaTKT-7A688A724CHRMSUji jam 24 jam BUG-D3-009Nick Nelson24 Nov 2026, 08.15 WIBSedang25 Nov 2026TerlambatTertundaTKT-AD9D0096FEHRMS97979797979-24 Nov 2026, 00.30 WIBSedang24 Nov 2026TerlambatBelum DikerjakanTKT-236B7D55F8HRMSjnjn-17 Nov 2026, 20.59 WIBSedang-TertundaTKT-FF6E61D257HRMSkjeeee-16 Nov 2026, 09.36 WIBSedang-TertundaTKT-6BC73C65D5HRMSookokokokook-15 Nov 2026, 21.00 WIBSedang25 Nov 2026TerlambatBelum DikerjakanTKT-9C9A178862HRMSkaryawan kantor sebelah ributReynard Albert Gracia10 Nov 2026, 10.17 WIBSedang11 Nov 2026TerlambatTertundaTKT-9C9A178862HRMSkaryawan kantor sebelah ributReynard Albert Gracia10 Nov 2026, 10.17 WIBSedang11 Nov 2026TerlambatTertundaTKT-9C9A178862HRMSkaryawan kantor sebelah ributReynard Albert Gracia10 Nov 2026, 10.17 WIBSedang11 Nov 2026TerlambatTertundaTKT-0C26C30674HRMSMeaporkan si A itu kinerjanya jelek di kantor ketika jam operasiona; l-19 Okt 2026, 20.15 WIBSedang15 Okt 2026TerlambatSedang Dikerjakan')]</value>
+      <webElementGuid>4142df37-498f-4f57-9d6d-a7d6016fe315</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

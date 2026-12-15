@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>th_TKT-7A688A724C_1</name>
+   <tag></tag>
+   <elementGuidId>96ef1b3c-7afd-4ad2-aa52-1a9732b59cd3</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>tr.cursor-pointer:nth-child(2) [scope=&quot;row&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' cursor-pointer ') and (name() = 'tr') and (position() = 2)]//*[@scope = 'row']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>th</value>
+      <webElementGuid>e6616978-50d0-49cc-a801-c1dceaf14b7e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>scope</name>
+      <type>Main</type>
+      <value>row</value>
+      <webElementGuid>fb292e18-afb6-4204-8b1e-e801e52e5165</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>whitespace-nowrap px-3 py-3 font-semibold text-blue-700</value>
+      <webElementGuid>493be017-b354-4c23-af85-0d57a814881a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>TKT-7A688A724C</value>
+      <webElementGuid>020ea015-0563-4901-bcae-5e31715f0ee9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-acabb87a8da43851498666e91f5714e9</value>
+      <webElementGuid>b23553dd-e74a-496b-a181-8154fbdc4db5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' cursor-pointer ') and (name() = 'tr') and (position() = 2)]//*[@scope = 'row']</value>
+      <webElementGuid>f182a912-378c-4320-b78f-dadb3fceed08</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' cursor-pointer ') and (name() = 'tr') and (position() = 2)]//*[@scope = 'row']</value>
+      <webElementGuid>878efa36-eff4-46f2-84f3-c2a5f5b0201d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//th[(text() = 'TKT-7A688A724C' or . = 'TKT-7A688A724C')]</value>
+      <webElementGuid>66ce0dbc-d3b7-4368-81ac-f4f19680a10d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
