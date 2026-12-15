@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2026-12-07T09:15:03.520Z</date>
+  <millis>1796634903520</millis>
+  <nanos>0</nanos>
+  <sequence>0</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startSuite</method>
+  <thread>1</thread>
+  <message>Start Test Suite : Test Suites/01_Basic Flow B01</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="name">01_Basic Flow B01</property>
+  <property name="description"></property>
+  <property name="id">Test Suites/01_Basic Flow B01</property>
+</record>
+
+<record>
+  <date>2026-12-07T09:15:03.520Z</date>
+  <millis>1796634903520</millis>
+  <nanos>0</nanos>
+  <sequence>999997</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/TS-B01-001</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin">WEB_RECORDER</property>
+  <property name="name">Test Cases/TS-B01-001</property>
+  <property name="description">Line chart tampil, sumbu X dan Y benar, Description tampil</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/TS-B01-001</property>
+  <property name="source">C:\Users\LENOVO LEGION\Katalon Studio\TC_B01_B02\Test Cases\TS-B01-001.tc</property>
+  <property name="tag"></property>
+  <property name="uuid">318b770d-17c1-447f-8ed7-1226e4c16eee</property>
+  <property name="currentRetryCount">0</property>
+  <property name="isOptional">false</property>
+</record>
+
+<record>
+  <date>2026-12-07T09:15:03.520Z</date>
+  <millis>1796634903520</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-12-07T09:15:03.520Z</date>
+  <millis>1796634903520</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/TS-B01-001</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-12-07T09:15:03.520Z</date>
+  <millis>1796634903520</millis>
+  <nanos>0</nanos>
+  <sequence>999997</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/TS-B01-013</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin">WEB_RECORDER</property>
+  <property name="name">Test Cases/TS-B01-013</property>
+  <property name="description"></property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/TS-B01-013</property>
+  <property name="source">C:\Users\LENOVO LEGION\Katalon Studio\TC_B01_B02\Test Cases\TS-B01-013.tc</property>
+  <property name="tag"></property>
+  <property name="uuid">7e09067b-84c7-45cc-91ed-d8647c6245bf</property>
+  <property name="currentRetryCount">0</property>
+  <property name="isOptional">false</property>
+</record>
+
+<record>
+  <date>2026-12-07T09:15:03.520Z</date>
+  <millis>1796634903520</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-12-07T09:15:03.520Z</date>
+  <millis>1796634903520</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/TS-B01-013</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-12-07T09:15:03.520Z</date>
+  <millis>1796634903520</millis>
+  <nanos>0</nanos>
+  <sequence>999999</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endSuite</method>
+  <thread>1</thread>
+  <message>End Test Suite : Test Suites/01_Basic Flow B01</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+</log>

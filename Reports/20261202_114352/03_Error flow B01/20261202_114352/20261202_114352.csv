@@ -1,0 +1,17 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+03_Error flow B01,Chrome 158.0.8127.89,,,02-12-2026 11:43:55,02-12-2026 11:44:11,15.894s,PASSED
+,,,,,,,
+Test Cases/TS-B01-009,Chrome 158.0.8127.89,,,02-12-2026 11:43:56,02-12-2026 11:44:11,15.419s,PASSED
+openBrowser(null),Chrome 158.0.8127.89,,,02-12-2026 11:43:56,02-12-2026 11:43:58,1.615s,PASSED
+"navigateToUrl(""https://pisd-b.vercel.app/dashboard/login"")",Chrome 158.0.8127.89,,,02-12-2026 11:43:58,02-12-2026 11:43:59,1.590s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/03_Error Flow/Page_Andima MID/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.89,,,02-12-2026 11:43:59,02-12-2026 11:44:00,0.697s,PASSED
+"setEncryptedText(findTestObject(""B01_SalesPerformance/03_Error Flow/Page_Andima MID/input_""), ""3yh95Wqd+N9fUaEC9LLOsA=="")",Chrome 158.0.8127.89,,,02-12-2026 11:44:00,02-12-2026 11:44:00,0.328s,PASSED
+"click(findTestObject(""B01_SalesPerformance/03_Error Flow/Page_Andima MID/button_MASUK""))",Chrome 158.0.8127.89,,,02-12-2026 11:44:00,02-12-2026 11:44:00,0.296s,PASSED
+"click(findTestObject(""B01_SalesPerformance/03_Error Flow/Page_Andima MID/div_MIDManagement Information DashboardAnalisis""))",Chrome 158.0.8127.89,,,02-12-2026 11:44:00,02-12-2026 11:44:05,4.253s,PASSED
+"click(findTestObject(""B01_SalesPerformance/03_Error Flow/Page_Andima MID/span_Kinerja Penjualan""))",Chrome 158.0.8127.89,,,02-12-2026 11:44:05,02-12-2026 11:44:08,3.082s,PASSED
+"click(findTestObject(""B01_SalesPerformance/03_Error Flow/Page_Andima MID/button_Per 3 Bulan""))",Chrome 158.0.8127.89,,,02-12-2026 11:44:08,02-12-2026 11:44:09,0.796s,PASSED
+"click(findTestObject(""B01_SalesPerformance/03_Error Flow/Page_Andima MID/button_Rentang Tanggal""))",Chrome 158.0.8127.89,,,02-12-2026 11:44:09,02-12-2026 11:44:09,0.488s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/03_Error Flow/Page_Andima MID/input_Tanggal mulai grafik""), ""2026-12-04"")",Chrome 158.0.8127.89,,,02-12-2026 11:44:09,02-12-2026 11:44:10,0.783s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/03_Error Flow/Page_Andima MID/input_Tanggal akhir grafik""), ""2026-12-04"")",Chrome 158.0.8127.89,,,02-12-2026 11:44:10,02-12-2026 11:44:10,0.549s,PASSED
+"click(findTestObject(""B01_SalesPerformance/03_Error Flow/Page_Andima MID/p_Belum ada data grafik pada periode ini""))",Chrome 158.0.8127.89,,,02-12-2026 11:44:10,02-12-2026 11:44:11,0.279s,PASSED
+"doubleClick(findTestObject(""B01_SalesPerformance/03_Error Flow/Page_Andima MID/div_Tren Kinerja PenjualanTotal laba laporan pen""))",Chrome 158.0.8127.89,,,02-12-2026 11:44:11,02-12-2026 11:44:11,0.373s,PASSED

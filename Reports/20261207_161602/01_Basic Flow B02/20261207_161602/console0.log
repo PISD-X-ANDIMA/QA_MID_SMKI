@@ -1,0 +1,294 @@
+2026-12-07 16:16:05.409 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\LENOVO LEGION\.katalon\packages\KS-11.5.0\configuration\org.eclipse.osgi\165\0\.cp\resources\logback\logback-execution.xml
+2026-12-07 16:16:05.412 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\Users\LENOVO LEGION\Katalon Studio\TC_B01_B02\Include\config\log.properties
+2026-12-07 16:16:06.047 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/01_Basic Flow B02
+2026-12-07 16:16:06.123 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Hendra Pradipas
+2026-12-07 16:16:06.124 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = TC_B01_B02
+2026-12-07 16:16:06.124 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = LENOVO LEGION - 192.168.0.188
+2026-12-07 16:16:06.124 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-07 16:16:06.128 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.0.188
+2026-12-07 16:16:06.129 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.5.0
+2026-12-07 16:16:06.286 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-07 16:16:06.286 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/TS-B02-001
+2026-12-07 16:16:06.123 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Hendra Pradipas
+2026-12-07 16:16:06.124 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = TC_B01_B02
+2026-12-07 16:16:06.124 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = LENOVO LEGION - 192.168.0.188
+2026-12-07 16:16:06.124 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-07 16:16:06.128 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.0.188
+2026-12-07 16:16:06.129 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.5.0
+2026-12-07 16:16:06.286 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-07 16:16:06.286 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/TS-B02-001
+2026-12-07 16:16:06.600 DEBUG testcase.TS-B02-001                      - 1: openBrowser(null)
+2026-12-07 16:16:06.907 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-07 16:16:06.946 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-07 16:16:08.743 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 787d7a9b70fc14f04e375c9d23d7d834
+2026-12-07 16:16:08.746 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-07 16:16:08.746 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-07 16:16:08.747 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-07 16:16:08.756 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-07 16:16:08.806 DEBUG testcase.TS-B02-001                      - 2: navigateToUrl("https://pisd-b.vercel.app/dashboard/login")
+2026-12-07 16:16:10.178 DEBUG testcase.TS-B02-001                      - 3: setText(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-07 16:16:11.212 DEBUG testcase.TS-B02-001                      - 4: setText(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/input_"), "louisaw1234!1")
+2026-12-07 16:16:11.937 DEBUG testcase.TS-B02-001                      - 5: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/button_MASUK"))
+2026-12-07 16:16:12.308 DEBUG testcase.TS-B02-001                      - 6: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/h3_Management Information Dashboard"))
+2026-12-07 16:16:16.848 DEBUG testcase.TS-B02-001                      - 7: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/span_Kinerja Penjualan"))
+2026-12-07 16:16:18.658 DEBUG testcase.TS-B02-001                      - 8: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/button_Lihat tabel outstanding"))
+2026-12-07 16:16:20.935 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/TS-B02-001
+2026-12-07 16:16:20.954 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-07 16:16:20.954 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/TS-B02-006
+2026-12-07 16:16:21.040 DEBUG testcase.TS-B02-006                      - 1: openBrowser(null)
+2026-12-07 16:16:21.045 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-07 16:16:21.262 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-07 16:16:21.265 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-07 16:16:22.027 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = bd515009bbf7aea8dd28862b6a33e776
+2026-12-07 16:16:22.028 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-07 16:16:22.028 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-07 16:16:22.029 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-07 16:16:22.029 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-07 16:16:22.054 DEBUG testcase.TS-B02-006                      - 2: navigateToUrl("https://pisd-b.vercel.app/dashboard/login")
+2026-12-07 16:16:23.412 DEBUG testcase.TS-B02-006                      - 3: setText(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-07 16:16:24.415 DEBUG testcase.TS-B02-006                      - 4: setText(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/input_"), "louisaw1234!1")
+2026-12-07 16:16:25.027 DEBUG testcase.TS-B02-006                      - 5: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/button_MASUK"))
+2026-12-07 16:16:25.340 DEBUG testcase.TS-B02-006                      - 6: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/div_MIDManagement Information DashboardAnalisis"))
+2026-12-07 16:16:29.995 DEBUG testcase.TS-B02-006                      - 7: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/a_Kinerja Penjualan"))
+2026-12-07 16:16:31.373 DEBUG testcase.TS-B02-006                      - 8: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/button_Lihat tabel outstanding"))
+2026-12-07 16:16:34.144 DEBUG testcase.TS-B02-006                      - 9: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/div_KategoriPelangganNomor PekerjaanNominalJatuh"))
+2026-12-07 16:16:34.695 DEBUG testcase.TS-B02-006                      - 10: setText(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo"), "aaaa")
+2026-12-07 16:16:35.311 DEBUG testcase.TS-B02-006                      - 11: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/td_Tidak ada outstanding payment yang cocok deng"))
+2026-12-07 16:16:35.643 DEBUG testcase.TS-B02-006                      - 12: doubleClick(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/td_Tidak ada outstanding payment yang cocok deng"))
+2026-12-07 16:16:36.070 DEBUG testcase.TS-B02-006                      - 13: doubleClick(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/td_Tidak ada outstanding payment yang cocok deng"))
+2026-12-07 16:16:36.447 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/TS-B02-006
+2026-12-07 16:16:36.458 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-07 16:16:36.458 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/TS-B02-013
+2026-12-07 16:16:36.524 DEBUG testcase.TS-B02-013                      - 1: openBrowser(null)
+2026-12-07 16:16:36.527 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-07 16:16:36.719 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-07 16:16:36.721 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-07 16:16:37.509 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a7d35b63438bcc548b8469729e9ac2b3
+2026-12-07 16:16:37.510 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-07 16:16:37.510 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-07 16:16:37.511 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-07 16:16:37.511 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-07 16:16:37.533 DEBUG testcase.TS-B02-013                      - 2: navigateToUrl("https://pisd-b.vercel.app/dashboard/login")
+2026-12-07 16:16:38.777 DEBUG testcase.TS-B02-013                      - 3: setText(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-07 16:16:39.752 DEBUG testcase.TS-B02-013                      - 4: setText(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/input_"), "louisaw1234!1")
+2026-12-07 16:16:40.373 DEBUG testcase.TS-B02-013                      - 5: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/button_MASUK"))
+2026-12-07 16:16:40.692 DEBUG testcase.TS-B02-013                      - 6: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/div_MIDManagement Information DashboardAnalisis"))
+2026-12-07 16:16:45.214 DEBUG testcase.TS-B02-013                      - 7: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/span_Kinerja Penjualan"))
+2026-12-07 16:16:46.797 DEBUG testcase.TS-B02-013                      - 8: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/button_Lihat tabel outstanding"))
+2026-12-07 16:16:49.209 DEBUG testcase.TS-B02-013                      - 9: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/button_Jumlah baris per halaman"))
+2026-12-07 16:16:59.519 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Unable to click on object 'Object Repository/B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/button_Jumlah baris per halaman' (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/button_Jumlah baris per halaman'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at TS-B02-013.run(TS-B02-013:37)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)
+	at S1207_5.run(S1207_5.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/button_Jumlah baris per halaman' located by 'By.xpath: //*[@aria-label = 'Jumlah baris per halaman']' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:199)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:97)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:80)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:75)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:49)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:112)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at Script1796185246841.run(Script1796185246841.groovy:37)
+	... 13 more
+)
+2026-12-07 16:16:59.524 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/TS-B02-013 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/button_Jumlah baris per halaman'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at TS-B02-013.run(TS-B02-013:37)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)
+	at S1207_5.run(S1207_5.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/button_Jumlah baris per halaman' located by 'By.xpath: //*[@aria-label = 'Jumlah baris per halaman']' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:199)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:97)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:80)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:75)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:49)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:112)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 19 more
+
+2026-12-07 16:16:59.527 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/TS-B02-013
+2026-12-07 16:16:59.538 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-07 16:16:59.538 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/TS-B02-014
+2026-12-07 16:16:59.597 DEBUG testcase.TS-B02-014                      - 1: openBrowser(null)
+2026-12-07 16:16:59.600 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-07 16:16:59.772 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-07 16:16:59.778 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-07 16:17:00.608 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 1e86028b47b2369fc1ab962df615cf22
+2026-12-07 16:17:00.609 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-07 16:17:00.611 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-07 16:17:00.611 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-07 16:17:00.612 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-07 16:17:00.634 DEBUG testcase.TS-B02-014                      - 2: navigateToUrl("https://pisd-b.vercel.app/dashboard/login")
+2026-12-07 16:17:01.127 DEBUG testcase.TS-B02-014                      - 3: setText(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-07 16:17:02.068 DEBUG testcase.TS-B02-014                      - 4: setText(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/input_"), "louisaw1234!1")
+2026-12-07 16:17:02.644 DEBUG testcase.TS-B02-014                      - 5: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/button_MASUK"))
+2026-12-07 16:17:02.970 DEBUG testcase.TS-B02-014                      - 6: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/h3_Management Information Dashboard"))
+2026-12-07 16:17:07.851 DEBUG testcase.TS-B02-014                      - 7: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/a_Kinerja Penjualan"))
+2026-12-07 16:17:09.111 DEBUG testcase.TS-B02-014                      - 8: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/button_Lihat tabel outstanding"))
+2026-12-07 16:17:11.884 DEBUG testcase.TS-B02-014                      - 9: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/td_Tagihan Belum Lunas"))
+2026-12-07 16:17:22.148 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Unable to click on object 'Object Repository/B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/td_Tagihan Belum Lunas' (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/td_Tagihan Belum Lunas'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at TS-B02-014.run(TS-B02-014:37)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)
+	at S1207_5.run(S1207_5.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/td_Tagihan Belum Lunas' located by 'By.xpath: //*[@class and contains(concat(' ', normalize-space(@class), ' '), ' transition-colors ') and (name() = 'tr') and (position() = 10)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' align-middle ') and (position() = 1)]' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:199)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:97)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:80)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:75)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:49)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:112)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at Script1796185314566.run(Script1796185314566.groovy:37)
+	... 13 more
+)
+2026-12-07 16:17:22.150 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/TS-B02-014 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/td_Tagihan Belum Lunas'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at TS-B02-014.run(TS-B02-014:37)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)
+	at S1207_5.run(S1207_5.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/td_Tagihan Belum Lunas' located by 'By.xpath: //*[@class and contains(concat(' ', normalize-space(@class), ' '), ' transition-colors ') and (name() = 'tr') and (position() = 10)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' align-middle ') and (position() = 1)]' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:199)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:97)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:80)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:75)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:49)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:112)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 19 more
+
+2026-12-07 16:17:22.151 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/TS-B02-014
+2026-12-07 16:17:22.388 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-07 16:17:22.388 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/01_Basic Flow B02
+2026-12-07 16:17:22.388 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

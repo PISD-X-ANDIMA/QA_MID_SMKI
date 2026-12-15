@@ -1,0 +1,10 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+03_Error flow B01,Chrome 158.0.8127.89,,,02-12-2026 11:43:41,02-12-2026 11:43:55,14.173s,FAILED
+,,,,,,,
+Test Cases/TS-B01-009,Chrome 158.0.8127.89,,,02-12-2026 11:43:41,02-12-2026 11:43:55,14.003s,FAILED
+openBrowser(null),Chrome 158.0.8127.89,,,02-12-2026 11:43:41,02-12-2026 11:43:43,1.643s,PASSED
+"navigateToUrl(""https://pisd-b.vercel.app/dashboard/login"")",Chrome 158.0.8127.89,,,02-12-2026 11:43:43,02-12-2026 11:43:43,0.522s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/03_Error Flow/Page_Andima MID/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.89,,,02-12-2026 11:43:43,02-12-2026 11:43:44,0.894s,PASSED
+"setEncryptedText(findTestObject(""B01_SalesPerformance/03_Error Flow/Page_Andima MID/input_""), ""3yh95Wqd+N9fUaEC9LLOsA=="")",Chrome 158.0.8127.89,,,02-12-2026 11:43:44,02-12-2026 11:43:44,0.322s,PASSED
+"click(findTestObject(""B01_SalesPerformance/03_Error Flow/Page_Andima MID/button_MASUK""))",Chrome 158.0.8127.89,,,02-12-2026 11:43:44,02-12-2026 11:43:45,0.306s,PASSED
+"click(findTestObject(""B01_SalesPerformance/03_Error Flow/Page_Andima MID/div_MIDManagement Information DashboardAnalisis""))",Chrome 158.0.8127.89,,,02-12-2026 11:43:45,02-12-2026 11:43:55,10.040s,FAILED

@@ -1,0 +1,10 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+02_Alternatif Flow B02,Chrome 158.0.8127.89,,,02-12-2026 15:02:10,02-12-2026 15:02:27,16.868s,FAILED
+,,,,,,,
+Test Cases/TS-B02-016,Chrome 158.0.8127.89,,,02-12-2026 15:02:10,02-12-2026 15:02:26,16.467s,FAILED
+openBrowser(null),Chrome 158.0.8127.89,,,02-12-2026 15:02:10,02-12-2026 15:02:13,2.993s,PASSED
+"navigateToUrl(""https://pisd-b.vercel.app/dashboard/login"")",Chrome 158.0.8127.89,,,02-12-2026 15:02:13,02-12-2026 15:02:14,0.467s,PASSED
+"setText(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.89,,,02-12-2026 15:02:14,02-12-2026 15:02:15,1.233s,PASSED
+"setText(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/input_""), ""louisaw1234!1"")",Chrome 158.0.8127.89,,,02-12-2026 15:02:15,02-12-2026 15:02:16,0.754s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/button_MASUK""))",Chrome 158.0.8127.89,,,02-12-2026 15:02:16,02-12-2026 15:02:16,0.433s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/h3_Management Information Dashboard""))",Chrome 158.0.8127.89,,,02-12-2026 15:02:16,02-12-2026 15:02:26,10.087s,FAILED

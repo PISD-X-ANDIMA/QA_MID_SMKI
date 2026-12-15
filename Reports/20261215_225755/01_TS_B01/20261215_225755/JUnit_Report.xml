@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="01_TS_B01" time="50.006" tests="3" passed="3" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="01_TS_B01" tests="3" passed="3" failures="0" errors="0" incompleted="0" skipped="0" time="50.006" timestamp="2026-12-15T15:57:59.284Z" hostname="LENOVO LEGION - 192.168.0.188" id="Test Suites/01_TS_B01" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261215_225755\\01_TS_B01\\20261215_225755"/>
+         <property name="logFiles" value="C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261215_225755\\01_TS_B01\\20261215_225755\\console0.log, C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261215_225755\\01_TS_B01\\20261215_225755\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="LENOVO LEGION - 192.168.0.188"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.5.0"/>
+         <property name="browser" value="Chrome 158.0.8127.108"/>
+         <property name="userFullName" value="Hendra Pradipas"/>
+         <property name="hostAddress" value="192.168.0.188"/>
+         <property name="sessionId" value="93ecd9e35754dfac99f6ef67f24228b8"/>
+         <property name="projectName" value="TC_B01_B02"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/B01_TS001_TC01_TampilTrenProfitDeskripsi" time="12.992" classname="Test Cases/B01_TS001_TC01_TampilTrenProfitDeskripsi" status="PASSED">
+         <system-out><![CDATA[15-12-2026T22:57:59 - [TEST_CASE][PASSED] - Test Cases/B01_TS001_TC01_TampilTrenProfitDeskripsi: Test Cases/B01_TS001_TC01_TampilTrenProfitDeskripsi
+
+15-12-2026T22:57:59 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+15-12-2026T22:57:59 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+15-12-2026T22:57:59 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+15-12-2026T22:58:02 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+15-12-2026T22:58:02 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-andima.vercel.app/"): Navigate to 'https://pisd-andima.vercel.app/' successfully
+
+15-12-2026T22:58:02 - [MESSAGE][PASSED] - Navigate to 'https://pisd-andima.vercel.app/' successfully
+
+15-12-2026T22:58:02 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Login  ANDIMA HRMS/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_nameandima.co.id'
+
+15-12-2026T22:58:03 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_nameandima.co.id'
+
+15-12-2026T22:58:03 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Login  ANDIMA HRMS/input_"), password): Text 'louisaw123!' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_'
+
+15-12-2026T22:58:04 - [MESSAGE][PASSED] - Text 'louisaw123!' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_'
+
+15-12-2026T22:58:04 - [TEST_STEP][PASSED] - click(findTestObject("Page_Login  ANDIMA HRMS/button_LOGIN")): Object: 'Object Repository/Page_Login  ANDIMA HRMS/button_LOGIN' is clicked on
+
+15-12-2026T22:58:04 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login  ANDIMA HRMS/button_LOGIN' is clicked on
+
+15-12-2026T22:58:04 - [TEST_STEP][PASSED] - click(findTestObject("Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4")): Object: 'Object Repository/Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+15-12-2026T22:58:07 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+15-12-2026T22:58:07 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/span_Kinerja Penjualan")): Object: 'Object Repository/Page_ANDIMA HRMS/span_Kinerja Penjualan' is clicked on
+
+15-12-2026T22:58:08 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/span_Kinerja Penjualan' is clicked on
+
+15-12-2026T22:58:08 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/Page_ANDIMA HRMS/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+15-12-2026T22:58:09 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+15-12-2026T22:58:09 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+15-12-2026T22:58:12 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/B01_TS007_TC07_UbahRentangLast6Month" time="21.168" classname="Test Cases/B01_TS007_TC07_UbahRentangLast6Month" status="PASSED">
+         <system-out><![CDATA[15-12-2026T22:58:12 - [TEST_CASE][PASSED] - Test Cases/B01_TS007_TC07_UbahRentangLast6Month: Test Cases/B01_TS007_TC07_UbahRentangLast6Month
+
+15-12-2026T22:58:12 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+15-12-2026T22:58:12 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+15-12-2026T22:58:12 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+15-12-2026T22:58:12 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+15-12-2026T22:58:13 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+15-12-2026T22:58:13 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-andima.vercel.app/"): Navigate to 'https://pisd-andima.vercel.app/' successfully
+
+15-12-2026T22:58:13 - [MESSAGE][PASSED] - Navigate to 'https://pisd-andima.vercel.app/' successfully
+
+15-12-2026T22:58:13 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Login  ANDIMA HRMS/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_nameandima.co.id'
+
+15-12-2026T22:58:14 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_nameandima.co.id'
+
+15-12-2026T22:58:14 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Login  ANDIMA HRMS/input_"), password): Text 'louisaw123!' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_'
+
+15-12-2026T22:58:15 - [MESSAGE][PASSED] - Text 'louisaw123!' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_'
+
+15-12-2026T22:58:15 - [TEST_STEP][PASSED] - click(findTestObject("Page_Login  ANDIMA HRMS/button_LOGIN")): Object: 'Object Repository/Page_Login  ANDIMA HRMS/button_LOGIN' is clicked on
+
+15-12-2026T22:58:15 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login  ANDIMA HRMS/button_LOGIN' is clicked on
+
+15-12-2026T22:58:15 - [TEST_STEP][PASSED] - click(findTestObject("Page_Pilih Modul/div_flex h-8 w-8 items-center justify-center rou")): Object: 'Object Repository/Page_Pilih Modul/div_flex h-8 w-8 items-center justify-center rou' is clicked on
+
+15-12-2026T22:58:18 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Pilih Modul/div_flex h-8 w-8 items-center justify-center rou' is clicked on
+
+15-12-2026T22:58:18 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/span_Kinerja Penjualan")): Object: 'Object Repository/Page_ANDIMA HRMS/span_Kinerja Penjualan' is clicked on
+
+15-12-2026T22:58:19 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/span_Kinerja Penjualan' is clicked on
+
+15-12-2026T22:58:19 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_Per 3 Bulan")): Object: 'Object Repository/Page_ANDIMA HRMS/button_Per 3 Bulan' is clicked on
+
+15-12-2026T22:58:20 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_Per 3 Bulan' is clicked on
+
+15-12-2026T22:58:20 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_Per 6 Bulan")): Object: 'Object Repository/Page_ANDIMA HRMS/button_Per 6 Bulan' is clicked on
+
+15-12-2026T22:58:20 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_Per 6 Bulan' is clicked on
+
+15-12-2026T22:58:20 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_Per 3 Bulan")): Object: 'Object Repository/Page_ANDIMA HRMS/button_Per 3 Bulan' is clicked on
+
+15-12-2026T22:58:21 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_Per 3 Bulan' is clicked on
+
+15-12-2026T22:58:21 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_Per Tahun")): Object: 'Object Repository/Page_ANDIMA HRMS/button_Per Tahun' is clicked on
+
+15-12-2026T22:58:21 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_Per Tahun' is clicked on
+
+15-12-2026T22:58:21 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/span_2026")): Object: 'Object Repository/Page_ANDIMA HRMS/span_2026' is clicked on
+
+15-12-2026T22:58:22 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/span_2026' is clicked on
+
+15-12-2026T22:58:22 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_2025")): Object: 'Object Repository/Page_ANDIMA HRMS/button_2025' is clicked on
+
+15-12-2026T22:58:22 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_2025' is clicked on
+
+15-12-2026T22:58:22 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/svg_h-3.5 w-3.5 shrink-0 fill-none stroke-curren")): Object: 'Object Repository/Page_ANDIMA HRMS/svg_h-3.5 w-3.5 shrink-0 fill-none stroke-curren' is clicked on
+
+15-12-2026T22:58:23 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/svg_h-3.5 w-3.5 shrink-0 fill-none stroke-curren' is clicked on
+
+15-12-2026T22:58:23 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_2024")): Object: 'Object Repository/Page_ANDIMA HRMS/button_2024' is clicked on
+
+15-12-2026T22:58:23 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_2024' is clicked on
+
+15-12-2026T22:58:23 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/span_")): Object: 'Object Repository/Page_ANDIMA HRMS/span_' is clicked on
+
+15-12-2026T22:58:24 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/span_' is clicked on
+
+15-12-2026T22:58:24 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_Per Bulan")): Object: 'Object Repository/Page_ANDIMA HRMS/button_Per Bulan' is clicked on
+
+15-12-2026T22:58:24 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_Per Bulan' is clicked on
+
+15-12-2026T22:58:24 - [TEST_STEP][PASSED] - setText(findTestObject("Page_ANDIMA HRMS/input_text-sm rounded-lg h-10 bg-slate-50 font-s"), "2026-06"): Text '2026-06' is set on object 'Object Repository/Page_ANDIMA HRMS/input_text-sm rounded-lg h-10 bg-slate-50 font-s'
+
+15-12-2026T22:58:25 - [MESSAGE][PASSED] - Text '2026-06' is set on object 'Object Repository/Page_ANDIMA HRMS/input_text-sm rounded-lg h-10 bg-slate-50 font-s'
+
+15-12-2026T22:58:25 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/span__1")): Object: 'Object Repository/Page_ANDIMA HRMS/span__1' is clicked on
+
+15-12-2026T22:58:25 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/span__1' is clicked on
+
+15-12-2026T22:58:25 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_Rentang Tanggal")): Object: 'Object Repository/Page_ANDIMA HRMS/button_Rentang Tanggal' is clicked on
+
+15-12-2026T22:58:26 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_Rentang Tanggal' is clicked on
+
+15-12-2026T22:58:26 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-calendar-days h-4 w-4 shrink-0")): Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-calendar-days h-4 w-4 shrink-0' is clicked on
+
+15-12-2026T22:58:26 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-calendar-days h-4 w-4 shrink-0' is clicked on
+
+15-12-2026T22:58:26 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-chevron-down h-3 w-3 shrink-0")): Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-chevron-down h-3 w-3 shrink-0' is clicked on
+
+15-12-2026T22:58:27 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-chevron-down h-3 w-3 shrink-0' is clicked on
+
+15-12-2026T22:58:27 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_sales-full-start-date-month-6")): Object: 'Object Repository/Page_ANDIMA HRMS/button_sales-full-start-date-month-6' is clicked on
+
+15-12-2026T22:58:27 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_sales-full-start-date-month-6' is clicked on
+
+15-12-2026T22:58:27 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_sales-full-start-date-day-2026-06-01")): Object: 'Object Repository/Page_ANDIMA HRMS/button_sales-full-start-date-day-2026-06-01' is clicked on
+
+15-12-2026T22:58:28 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_sales-full-start-date-day-2026-06-01' is clicked on
+
+15-12-2026T22:58:28 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_sales-full-end-date")): Object: 'Object Repository/Page_ANDIMA HRMS/button_sales-full-end-date' is clicked on
+
+15-12-2026T22:58:29 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_sales-full-end-date' is clicked on
+
+15-12-2026T22:58:29 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-chevron-down h-3 w-3 shrink-0_1")): Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-chevron-down h-3 w-3 shrink-0_1' is clicked on
+
+15-12-2026T22:58:29 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-chevron-down h-3 w-3 shrink-0_1' is clicked on
+
+15-12-2026T22:58:29 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_sales-full-end-date-month-8")): Object: 'Object Repository/Page_ANDIMA HRMS/button_sales-full-end-date-month-8' is clicked on
+
+15-12-2026T22:58:30 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_sales-full-end-date-month-8' is clicked on
+
+15-12-2026T22:58:30 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_sales-full-end-date-day-2026-08-01")): Object: 'Object Repository/Page_ANDIMA HRMS/button_sales-full-end-date-day-2026-08-01' is clicked on
+
+15-12-2026T22:58:30 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_sales-full-end-date-day-2026-08-01' is clicked on
+
+15-12-2026T22:58:30 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+15-12-2026T22:58:33 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/B01_TS013_TC13_VerifikasiReadOnly" time="15.719" classname="Test Cases/B01_TS013_TC13_VerifikasiReadOnly" status="PASSED">
+         <system-out><![CDATA[15-12-2026T22:58:33 - [TEST_CASE][PASSED] - Test Cases/B01_TS013_TC13_VerifikasiReadOnly: Test Cases/B01_TS013_TC13_VerifikasiReadOnly
+
+15-12-2026T22:58:33 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+15-12-2026T22:58:33 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+15-12-2026T22:58:33 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+15-12-2026T22:58:33 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+15-12-2026T22:58:34 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+15-12-2026T22:58:34 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-andima.vercel.app/login"): Navigate to 'https://pisd-andima.vercel.app/login' successfully
+
+15-12-2026T22:58:35 - [MESSAGE][PASSED] - Navigate to 'https://pisd-andima.vercel.app/login' successfully
+
+15-12-2026T22:58:35 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Login  ANDIMA HRMS/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_nameandima.co.id'
+
+15-12-2026T22:58:35 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_nameandima.co.id'
+
+15-12-2026T22:58:35 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Login  ANDIMA HRMS/input_"), password): Text 'louisaw123!' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_'
+
+15-12-2026T22:58:36 - [MESSAGE][PASSED] - Text 'louisaw123!' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_'
+
+15-12-2026T22:58:36 - [TEST_STEP][PASSED] - click(findTestObject("Page_Login  ANDIMA HRMS/button_LOGIN")): Object: 'Object Repository/Page_Login  ANDIMA HRMS/button_LOGIN' is clicked on
+
+15-12-2026T22:58:36 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login  ANDIMA HRMS/button_LOGIN' is clicked on
+
+15-12-2026T22:58:36 - [TEST_STEP][PASSED] - click(findTestObject("Page_Pilih Modul/div_flex h-8 w-8 items-center justify-center rou")): Object: 'Object Repository/Page_Pilih Modul/div_flex h-8 w-8 items-center justify-center rou' is clicked on
+
+15-12-2026T22:58:39 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Pilih Modul/div_flex h-8 w-8 items-center justify-center rou' is clicked on
+
+15-12-2026T22:58:39 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/span_Kinerja Penjualan")): Object: 'Object Repository/Page_ANDIMA HRMS/span_Kinerja Penjualan' is clicked on
+
+15-12-2026T22:58:41 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/span_Kinerja Penjualan' is clicked on
+
+15-12-2026T22:58:41 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/Page_ANDIMA HRMS/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+15-12-2026T22:58:42 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+15-12-2026T22:58:42 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/h2_sales-title")): Object: 'Object Repository/Page_ANDIMA HRMS/h2_sales-title' is clicked on
+
+15-12-2026T22:58:42 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/h2_sales-title' is clicked on
+
+15-12-2026T22:58:42 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/p_Rp 474,7 jt")): Object: 'Object Repository/Page_ANDIMA HRMS/p_Rp 474,7 jt' is clicked on
+
+15-12-2026T22:58:43 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/p_Rp 474,7 jt' is clicked on
+
+15-12-2026T22:58:43 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/p_Total Laba")): Object: 'Object Repository/Page_ANDIMA HRMS/p_Total Laba' is clicked on
+
+15-12-2026T22:58:43 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/p_Total Laba' is clicked on
+
+15-12-2026T22:58:43 - [TEST_STEP][PASSED] - doubleClick(findTestObject("Page_ANDIMA HRMS/p_Total Laba")): Object: 'Object Repository/Page_ANDIMA HRMS/p_Total Laba' is double clicked on
+
+15-12-2026T22:58:43 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/p_Total Laba' is double clicked on
+
+15-12-2026T22:58:43 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/p_Rp 224,2 jt")): Object: 'Object Repository/Page_ANDIMA HRMS/p_Rp 224,2 jt' is clicked on
+
+15-12-2026T22:58:44 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/p_Rp 224,2 jt' is clicked on
+
+15-12-2026T22:58:44 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/p_Total Tagihan Belum Lunas")): Object: 'Object Repository/Page_ANDIMA HRMS/p_Total Tagihan Belum Lunas' is clicked on
+
+15-12-2026T22:58:44 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/p_Total Tagihan Belum Lunas' is clicked on
+
+15-12-2026T22:58:44 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/p_Terlambat _ CCR")): Object: 'Object Repository/Page_ANDIMA HRMS/p_Terlambat _ CCR' is clicked on
+
+15-12-2026T22:58:44 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/p_Terlambat _ CCR' is clicked on
+
+15-12-2026T22:58:44 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/p_Rp 224,2 jt_1")): Object: 'Object Repository/Page_ANDIMA HRMS/p_Rp 224,2 jt_1' is clicked on
+
+15-12-2026T22:58:44 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/p_Rp 224,2 jt_1' is clicked on
+
+15-12-2026T22:58:44 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/Page_ANDIMA HRMS/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+15-12-2026T22:58:45 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+15-12-2026T22:58:45 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/h3_Deskripsi")): Object: 'Object Repository/Page_ANDIMA HRMS/h3_Deskripsi' is clicked on
+
+15-12-2026T22:58:45 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/h3_Deskripsi' is clicked on
+
+15-12-2026T22:58:45 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/p_Total laba meningkat 49,8_ selama periode Jun")): Object: 'Object Repository/Page_ANDIMA HRMS/p_Total laba meningkat 49,8_ selama periode Jun' is clicked on
+
+15-12-2026T22:58:45 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/p_Total laba meningkat 49,8_ selama periode Jun' is clicked on
+
+15-12-2026T22:58:45 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/p_Total Rp 224,2 jt  307 data tagihan")): Object: 'Object Repository/Page_ANDIMA HRMS/p_Total Rp 224,2 jt  307 data tagihan' is clicked on
+
+15-12-2026T22:58:46 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/p_Total Rp 224,2 jt  307 data tagihan' is clicked on
+
+15-12-2026T22:58:46 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+15-12-2026T22:58:49 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[15-12-2026T22:57:59 - [TEST_SUITE][PASSED] - 01_TS_B01: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

@@ -1,0 +1,103 @@
+2026-12-15 22:45:40.992 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\LENOVO LEGION\.katalon\packages\KS-11.5.0\configuration\org.eclipse.osgi\165\0\.cp\resources\logback\logback-execution.xml
+2026-12-15 22:45:40.994 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\Users\LENOVO LEGION\Katalon Studio\TC_B01_B02\Include\config\log.properties
+2026-12-15 22:45:41.534 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/01_TS_B01
+2026-12-15 22:45:41.602 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Hendra Pradipas
+2026-12-15 22:45:41.602 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = TC_B01_B02
+2026-12-15 22:45:41.604 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = LENOVO LEGION - 192.168.0.188
+2026-12-15 22:45:41.605 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-15 22:45:41.605 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.0.188
+2026-12-15 22:45:41.606 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.5.0
+2026-12-15 22:45:41.739 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-15 22:45:41.740 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/B01_TS001_TC01_TampilTrenProfitDeskripsi
+2026-12-15 22:45:42.007 DEBUG B01_TS001_TC01_TampilTrenProfitDeskripsi - 1: openBrowser(null)
+2026-12-15 22:45:42.282 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-15 22:45:42.315 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-15 22:45:43.776 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 49c0097a9290a7db50ecee7c896424bd
+2026-12-15 22:45:43.776 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-15 22:45:43.776 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-15 22:45:43.779 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-15 22:45:43.785 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-15 22:45:43.816 DEBUG B01_TS001_TC01_TampilTrenProfitDeskripsi - 2: navigateToUrl("https://pisd-andima.vercel.app/")
+2026-12-15 22:45:44.372 DEBUG B01_TS001_TC01_TampilTrenProfitDeskripsi - 3: setText(findTestObject("Page_Login  ANDIMA HRMS/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-15 22:45:45.562 DEBUG B01_TS001_TC01_TampilTrenProfitDeskripsi - 4: setEncryptedText(findTestObject("Page_Login  ANDIMA HRMS/input_"), "3yh95Wqd+N8nrOrLUY19ZA==")
+2026-12-15 22:45:45.892 DEBUG B01_TS001_TC01_TampilTrenProfitDeskripsi - 5: click(findTestObject("Page_Login  ANDIMA HRMS/button_LOGIN"))
+2026-12-15 22:45:46.251 DEBUG B01_TS001_TC01_TampilTrenProfitDeskripsi - 6: click(findTestObject("Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4"))
+2026-12-15 22:45:48.963 DEBUG B01_TS001_TC01_TampilTrenProfitDeskripsi - 7: click(findTestObject("Page_ANDIMA HRMS/span_Kinerja Penjualan"))
+2026-12-15 22:45:50.671 DEBUG B01_TS001_TC01_TampilTrenProfitDeskripsi - 8: click(findTestObject("Page_ANDIMA HRMS/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j"))
+2026-12-15 22:45:51.684 DEBUG B01_TS001_TC01_TampilTrenProfitDeskripsi - 9: delay(3)
+2026-12-15 22:45:54.712 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/B01_TS001_TC01_TampilTrenProfitDeskripsi
+2026-12-15 22:45:54.717 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-15 22:45:54.717 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/B01_TS007_TC07_UbahRentangLast6Month
+2026-12-15 22:45:54.779 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 1: openBrowser(null)
+2026-12-15 22:45:54.781 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-15 22:45:55.188 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-15 22:45:55.191 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-15 22:45:56.147 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 4ce9677d4b1828d14185422bd338166f
+2026-12-15 22:45:56.147 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-15 22:45:56.147 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-15 22:45:56.150 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-15 22:45:56.150 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-15 22:45:56.169 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 2: navigateToUrl("https://pisd-andima.vercel.app/")
+2026-12-15 22:45:56.743 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 3: setText(findTestObject("Page_Login  ANDIMA HRMS/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-15 22:45:57.758 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 4: setEncryptedText(findTestObject("Page_Login  ANDIMA HRMS/input_"), "3yh95Wqd+N8nrOrLUY19ZA==")
+2026-12-15 22:45:58.071 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 5: click(findTestObject("Page_Login  ANDIMA HRMS/button_LOGIN"))
+2026-12-15 22:45:58.363 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 6: click(findTestObject("Page_Pilih Modul/div_flex h-8 w-8 items-center justify-center rou"))
+2026-12-15 22:46:00.923 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 7: click(findTestObject("Page_ANDIMA HRMS/span_Kinerja Penjualan"))
+2026-12-15 22:46:05.421 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 8: click(findTestObject("Page_ANDIMA HRMS/button_Per 3 Bulan"))
+2026-12-15 22:46:06.357 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 9: click(findTestObject("Page_ANDIMA HRMS/button_Per 6 Bulan"))
+2026-12-15 22:46:06.917 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 10: click(findTestObject("Page_ANDIMA HRMS/button_Per 3 Bulan"))
+2026-12-15 22:46:07.413 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 11: click(findTestObject("Page_ANDIMA HRMS/button_Per Tahun"))
+2026-12-15 22:46:07.939 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 12: click(findTestObject("Page_ANDIMA HRMS/span_2026"))
+2026-12-15 22:46:08.464 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 13: click(findTestObject("Page_ANDIMA HRMS/button_2025"))
+2026-12-15 22:46:08.981 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 14: click(findTestObject("Page_ANDIMA HRMS/svg_h-3.5 w-3.5 shrink-0 fill-none stroke-curren"))
+2026-12-15 22:46:09.486 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 15: click(findTestObject("Page_ANDIMA HRMS/button_2024"))
+2026-12-15 22:46:09.999 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 16: click(findTestObject("Page_ANDIMA HRMS/span_"))
+2026-12-15 22:46:10.319 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 17: click(findTestObject("Page_ANDIMA HRMS/button_Per Bulan"))
+2026-12-15 22:46:10.842 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 18: setText(findTestObject("Page_ANDIMA HRMS/input_text-sm rounded-lg h-10 bg-slate-50 font-s"), "2026-06")
+2026-12-15 22:46:11.579 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 19: click(findTestObject("Page_ANDIMA HRMS/span__1"))
+2026-12-15 22:46:11.864 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 20: click(findTestObject("Page_ANDIMA HRMS/button_Rentang Tanggal"))
+2026-12-15 22:46:12.320 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 21: click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-calendar-days h-4 w-4 shrink-0"))
+2026-12-15 22:46:12.774 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 22: click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-chevron-down h-3 w-3 shrink-0"))
+2026-12-15 22:46:13.270 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 23: click(findTestObject("Page_ANDIMA HRMS/button_sales-full-start-date-month-6"))
+2026-12-15 22:46:13.789 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 24: click(findTestObject("Page_ANDIMA HRMS/button_sales-full-start-date-day-2026-06-01"))
+2026-12-15 22:46:14.308 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 25: click(findTestObject("Page_ANDIMA HRMS/button_sales-full-end-date"))
+2026-12-15 22:46:14.826 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 26: click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-chevron-down h-3 w-3 shrink-0_1"))
+2026-12-15 22:46:15.336 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 27: click(findTestObject("Page_ANDIMA HRMS/button_sales-full-end-date-month-8"))
+2026-12-15 22:46:15.863 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 28: click(findTestObject("Page_ANDIMA HRMS/button_sales-full-end-date-day-2026-08-01"))
+2026-12-15 22:46:16.365 DEBUG t.B01_TS007_TC07_UbahRentangLast6Month   - 29: delay(3)
+2026-12-15 22:46:19.371 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/B01_TS007_TC07_UbahRentangLast6Month
+2026-12-15 22:46:19.373 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-15 22:46:19.374 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/B01_TS013_TC13_VerifikasiReadOnly
+2026-12-15 22:46:19.428 DEBUG t.B01_TS013_TC13_VerifikasiReadOnly      - 1: openBrowser(null)
+2026-12-15 22:46:19.429 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-15 22:46:19.606 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-15 22:46:19.608 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-15 22:46:20.233 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 23f3bf7e31277d52004259721a84b1ca
+2026-12-15 22:46:20.233 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-15 22:46:20.234 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-15 22:46:20.234 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-15 22:46:20.234 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-15 22:46:20.250 DEBUG t.B01_TS013_TC13_VerifikasiReadOnly      - 2: navigateToUrl("https://pisd-andima.vercel.app/login")
+2026-12-15 22:46:20.802 DEBUG t.B01_TS013_TC13_VerifikasiReadOnly      - 3: setText(findTestObject("Page_Login  ANDIMA HRMS/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-15 22:46:21.622 DEBUG t.B01_TS013_TC13_VerifikasiReadOnly      - 4: setEncryptedText(findTestObject("Page_Login  ANDIMA HRMS/input_"), "3yh95Wqd+N8nrOrLUY19ZA==")
+2026-12-15 22:46:21.923 DEBUG t.B01_TS013_TC13_VerifikasiReadOnly      - 5: click(findTestObject("Page_Login  ANDIMA HRMS/button_LOGIN"))
+2026-12-15 22:46:22.206 DEBUG t.B01_TS013_TC13_VerifikasiReadOnly      - 6: click(findTestObject("Page_Pilih Modul/div_flex h-8 w-8 items-center justify-center rou"))
+2026-12-15 22:46:24.724 DEBUG t.B01_TS013_TC13_VerifikasiReadOnly      - 7: click(findTestObject("Page_ANDIMA HRMS/span_Kinerja Penjualan"))
+2026-12-15 22:46:25.742 DEBUG t.B01_TS013_TC13_VerifikasiReadOnly      - 8: click(findTestObject("Page_ANDIMA HRMS/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j"))
+2026-12-15 22:46:26.659 DEBUG t.B01_TS013_TC13_VerifikasiReadOnly      - 9: click(findTestObject("Page_ANDIMA HRMS/h2_sales-title"))
+2026-12-15 22:46:27.165 DEBUG t.B01_TS013_TC13_VerifikasiReadOnly      - 10: click(findTestObject("Page_ANDIMA HRMS/p_Rp 474,7 jt"))
+2026-12-15 22:46:27.455 DEBUG t.B01_TS013_TC13_VerifikasiReadOnly      - 11: click(findTestObject("Page_ANDIMA HRMS/p_Total Laba"))
+2026-12-15 22:46:27.788 DEBUG t.B01_TS013_TC13_VerifikasiReadOnly      - 12: doubleClick(findTestObject("Page_ANDIMA HRMS/p_Total Laba"))
+2026-12-15 22:46:28.166 DEBUG t.B01_TS013_TC13_VerifikasiReadOnly      - 13: click(findTestObject("Page_ANDIMA HRMS/p_Rp 224,2 jt"))
+2026-12-15 22:46:28.490 DEBUG t.B01_TS013_TC13_VerifikasiReadOnly      - 14: click(findTestObject("Page_ANDIMA HRMS/p_Total Tagihan Belum Lunas"))
+2026-12-15 22:46:28.804 DEBUG t.B01_TS013_TC13_VerifikasiReadOnly      - 15: click(findTestObject("Page_ANDIMA HRMS/p_Terlambat _ CCR"))
+2026-12-15 22:46:29.102 DEBUG t.B01_TS013_TC13_VerifikasiReadOnly      - 16: click(findTestObject("Page_ANDIMA HRMS/p_Rp 224,2 jt_1"))
+2026-12-15 22:46:29.369 DEBUG t.B01_TS013_TC13_VerifikasiReadOnly      - 17: click(findTestObject("Page_ANDIMA HRMS/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j"))
+2026-12-15 22:46:29.644 DEBUG t.B01_TS013_TC13_VerifikasiReadOnly      - 18: click(findTestObject("Page_ANDIMA HRMS/h3_Deskripsi"))
+2026-12-15 22:46:30.127 DEBUG t.B01_TS013_TC13_VerifikasiReadOnly      - 19: click(findTestObject("Page_ANDIMA HRMS/p_Total laba meningkat 49,8_ selama periode Jun"))
+2026-12-15 22:46:30.391 DEBUG t.B01_TS013_TC13_VerifikasiReadOnly      - 20: click(findTestObject("Page_ANDIMA HRMS/p_Total Rp 224,2 jt  307 data tagihan"))
+2026-12-15 22:46:30.672 DEBUG t.B01_TS013_TC13_VerifikasiReadOnly      - 21: delay(3)
+2026-12-15 22:46:33.687 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/B01_TS013_TC13_VerifikasiReadOnly
+2026-12-15 22:46:33.895 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-15 22:46:33.895 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/01_TS_B01
+2026-12-15 22:46:33.895 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

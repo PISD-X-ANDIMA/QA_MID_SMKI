@@ -1,0 +1,14 @@
+2026-12-02 15:00:27.746 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\LENOVO LEGION\.katalon\packages\KS-11.5.0\configuration\org.eclipse.osgi\165\0\.cp\resources\logback\logback-execution.xml
+2026-12-02 15:00:27.751 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\Users\LENOVO LEGION\Katalon Studio\TC_B01_B02\Include\config\log.properties
+2026-12-02 15:00:28.768 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/02_Alternatif Flow B02
+2026-12-02 15:00:28.916 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Hendra Pradipas
+2026-12-02 15:00:28.918 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = TC_B01_B02
+2026-12-02 15:00:28.919 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = LENOVO LEGION - Pradipa
+2026-12-02 15:00:28.919 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-02 15:00:28.920 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 10.33.248.54
+2026-12-02 15:00:28.921 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.5.0
+2026-12-02 15:00:29.137 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-02 15:00:29.137 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/TS-B02-009
+2026-12-02 15:00:29.586 DEBUG testcase.TS-B02-009                      - 1: openBrowser(null)
+2026-12-02 15:00:30.037 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-02 15:00:30.092 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds

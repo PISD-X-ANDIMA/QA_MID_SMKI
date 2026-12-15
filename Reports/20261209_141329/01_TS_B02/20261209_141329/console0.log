@@ -1,0 +1,204 @@
+2026-12-09 14:13:33.065 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\LENOVO LEGION\.katalon\packages\KS-11.5.0\configuration\org.eclipse.osgi\165\0\.cp\resources\logback\logback-execution.xml
+2026-12-09 14:13:33.069 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\Users\LENOVO LEGION\Katalon Studio\TC_B01_B02\Include\config\log.properties
+2026-12-09 14:13:33.726 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/01_TS_B02
+2026-12-09 14:13:33.817 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Hendra Pradipas
+2026-12-09 14:13:33.818 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = TC_B01_B02
+2026-12-09 14:13:33.819 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = LENOVO LEGION - Pradipa
+2026-12-09 14:13:33.819 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-09 14:13:33.820 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 10.33.241.232
+2026-12-09 14:13:33.821 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.5.0
+2026-12-09 14:13:33.939 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-09 14:13:33.939 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/B02_TS001_TC01_TampilTabelAlertOverdue
+2026-12-09 14:13:34.267 DEBUG t.B02_TS001_TC01_TampilTabelAlertOverdue - 1: openBrowser(null)
+2026-12-09 14:13:34.589 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-09 14:13:34.639 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-09 14:13:36.334 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 23478a65b7f13a26479c5db165f979d3
+2026-12-09 14:13:36.336 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-09 14:13:36.336 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-09 14:13:36.337 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-09 14:13:36.342 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-09 14:13:36.379 DEBUG t.B02_TS001_TC01_TampilTabelAlertOverdue - 2: navigateToUrl("https://pisd-b.vercel.app/dashboard/login")
+2026-12-09 14:13:36.944 DEBUG t.B02_TS001_TC01_TampilTabelAlertOverdue - 3: setText(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-09 14:13:37.958 DEBUG t.B02_TS001_TC01_TampilTabelAlertOverdue - 4: setEncryptedText(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/input_"), "3yh95Wqd+N/Npeq2i/Z4bA==")
+2026-12-09 14:13:38.329 DEBUG t.B02_TS001_TC01_TampilTabelAlertOverdue - 5: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/button_MASUK"))
+2026-12-09 14:13:38.685 DEBUG t.B02_TS001_TC01_TampilTabelAlertOverdue - 6: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4"))
+2026-12-09 14:13:45.038 DEBUG t.B02_TS001_TC01_TampilTabelAlertOverdue - 7: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/span_Kinerja Penjualan"))
+2026-12-09 14:13:46.595 DEBUG t.B02_TS001_TC01_TampilTabelAlertOverdue - 8: click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/button_Lihat tabel outstanding"))
+2026-12-09 14:13:51.215 DEBUG t.B02_TS001_TC01_TampilTabelAlertOverdue - 9: delay(3)
+2026-12-09 14:13:54.243 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/B02_TS001_TC01_TampilTabelAlertOverdue
+2026-12-09 14:13:54.247 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-09 14:13:54.247 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/B02_TS009_TC09_BerpindahHalaman
+2026-12-09 14:13:54.311 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 1: openBrowser(null)
+2026-12-09 14:13:54.313 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-09 14:13:54.706 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-09 14:13:54.708 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-09 14:13:55.613 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 777a83fa394ae6b2027fe76bbb64146a
+2026-12-09 14:13:55.614 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-09 14:13:55.615 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-09 14:13:55.615 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-09 14:13:55.616 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-09 14:13:55.637 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 2: navigateToUrl("https://pisd-b.vercel.app/dashboard/login")
+2026-12-09 14:13:56.099 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 3: setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-09 14:13:57.076 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 4: setEncryptedText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_"), "3yh95Wqd+N/Npeq2i/Z4bA==")
+2026-12-09 14:13:57.400 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 5: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_MASUK"))
+2026-12-09 14:13:57.701 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 6: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/div_flex h-8 w-8 items-center justify-center rou"))
+2026-12-09 14:14:01.917 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 7: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan"))
+2026-12-09 14:14:03.364 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 8: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding"))
+2026-12-09 14:14:08.023 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 9: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_2"))
+2026-12-09 14:14:08.554 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 10: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_3"))
+2026-12-09 14:14:09.101 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 11: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_4"))
+2026-12-09 14:14:09.608 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 12: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_5"))
+2026-12-09 14:14:10.113 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 13: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Jump to page (131)"))
+2026-12-09 14:14:10.620 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 14: setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_131"), "30")
+2026-12-09 14:14:11.401 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 15: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Go to page"))
+2026-12-09 14:14:11.698 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 16: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-chevron-down text-slate-400 tr"))
+2026-12-09 14:14:12.186 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 17: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_20"))
+2026-12-09 14:14:12.691 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 18: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_2"))
+2026-12-09 14:14:13.209 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 19: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_1"))
+2026-12-09 14:14:13.708 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 20: delay(3)
+2026-12-09 14:14:16.720 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/B02_TS009_TC09_BerpindahHalaman
+2026-12-09 14:14:16.726 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-09 14:14:16.726 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/B02_TS010_FilterDataTampil
+2026-12-09 14:14:16.793 DEBUG testcase.B02_TS010_FilterDataTampil      - 1: openBrowser(null)
+2026-12-09 14:14:16.794 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-09 14:14:17.119 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-09 14:14:17.120 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-09 14:14:17.843 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a574da1af55ad0f8a7b89cf7c2372415
+2026-12-09 14:14:17.843 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-09 14:14:17.845 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-09 14:14:17.846 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-09 14:14:17.847 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-09 14:14:17.867 DEBUG testcase.B02_TS010_FilterDataTampil      - 2: navigateToUrl("https://pisd-b.vercel.app/dashboard/login")
+2026-12-09 14:14:18.353 DEBUG testcase.B02_TS010_FilterDataTampil      - 3: setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-09 14:14:19.670 DEBUG testcase.B02_TS010_FilterDataTampil      - 4: setEncryptedText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_"), "3yh95Wqd+N/Npeq2i/Z4bA==")
+2026-12-09 14:14:19.992 DEBUG testcase.B02_TS010_FilterDataTampil      - 5: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_MASUK"))
+2026-12-09 14:14:20.307 DEBUG testcase.B02_TS010_FilterDataTampil      - 6: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4"))
+2026-12-09 14:14:26.718 DEBUG testcase.B02_TS010_FilterDataTampil      - 7: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan"))
+2026-12-09 14:14:28.107 DEBUG testcase.B02_TS010_FilterDataTampil      - 8: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding"))
+2026-12-09 14:14:32.571 DEBUG testcase.B02_TS010_FilterDataTampil      - 9: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-chevron-down text-slate-400 tr"))
+2026-12-09 14:14:33.109 DEBUG testcase.B02_TS010_FilterDataTampil      - 10: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_50"))
+2026-12-09 14:14:33.617 DEBUG testcase.B02_TS010_FilterDataTampil      - 11: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-chevron-down text-slate-400 tr"))
+2026-12-09 14:14:34.121 DEBUG testcase.B02_TS010_FilterDataTampil      - 12: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_100"))
+2026-12-09 14:14:34.643 DEBUG testcase.B02_TS010_FilterDataTampil      - 13: delay(3)
+2026-12-09 14:14:37.661 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/B02_TS010_FilterDataTampil
+2026-12-09 14:14:37.665 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-09 14:14:37.665 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/B02_TS017_TC17_CariTanpaHasil
+2026-12-09 14:14:37.747 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 1: openBrowser(null)
+2026-12-09 14:14:37.749 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-09 14:14:38.052 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-09 14:14:38.054 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-09 14:14:38.803 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 43acd0e1c73bde8e77b09361a8ba2857
+2026-12-09 14:14:38.804 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-09 14:14:38.804 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-09 14:14:38.804 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-09 14:14:38.805 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-09 14:14:38.819 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 2: navigateToUrl("https://pisd-b.vercel.app/dashboard/login")
+2026-12-09 14:14:39.861 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 3: setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-09 14:14:40.852 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 4: setEncryptedText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_"), "3yh95Wqd+N/Npeq2i/Z4bA==")
+2026-12-09 14:14:41.181 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 5: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_MASUK"))
+2026-12-09 14:14:41.468 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 6: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4"))
+2026-12-09 14:14:46.261 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 7: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan"))
+2026-12-09 14:14:48.559 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 8: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding"))
+2026-12-09 14:14:53.095 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 9: setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo"), "PT CEVA")
+2026-12-09 14:14:54.179 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 10: sendKeys(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo"), Keys.chord(ENTER))
+2026-12-09 14:14:54.674 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 11: delay(3)
+2026-12-09 14:14:57.684 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/B02_TS017_TC17_CariTanpaHasil
+2026-12-09 14:14:57.687 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-09 14:14:57.687 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/B02_TS018_TC18_HapusKataKunci
+2026-12-09 14:14:57.739 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 1: openBrowser(null)
+2026-12-09 14:14:57.740 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-09 14:14:58.037 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-09 14:14:58.039 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-09 14:14:58.801 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = abed9733a84b55070b56576e71c0e025
+2026-12-09 14:14:58.801 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-09 14:14:58.802 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-09 14:14:58.802 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-09 14:14:58.803 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-09 14:14:58.817 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 2: navigateToUrl("https://pisd-b.vercel.app/login")
+2026-12-09 14:14:59.194 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 3: setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-09 14:15:00.141 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 4: setEncryptedText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_"), "3yh95Wqd+N/Npeq2i/Z4bA==")
+2026-12-09 14:15:00.447 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 5: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_MASUK"))
+2026-12-09 14:15:00.735 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 6: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4"))
+2026-12-09 14:15:05.412 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 7: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan"))
+2026-12-09 14:15:07.199 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 8: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding"))
+2026-12-09 14:15:12.069 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 9: setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo"), "BIOB")
+2026-12-09 14:15:13.052 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 10: sendKeys(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo"), Keys.chord(ENTER))
+2026-12-09 14:15:13.519 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 11: setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo"), "")
+2026-12-09 14:15:14.087 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 12: delay(3)
+2026-12-09 14:15:17.094 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/B02_TS018_TC18_HapusKataKunci
+2026-12-09 14:15:17.097 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-09 14:15:17.098 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/B02_TS020_TC20_SortCustomerKlik1AscDescDefault
+2026-12-09 14:15:17.142 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 1: openBrowser(null)
+2026-12-09 14:15:17.143 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-09 14:15:17.467 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-09 14:15:17.469 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-09 14:15:18.257 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 56ed78ac8dcb24d7104fb8ca685425fa
+2026-12-09 14:15:18.258 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-09 14:15:18.259 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-09 14:15:18.259 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-09 14:15:18.260 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-09 14:15:18.274 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 2: navigateToUrl("https://pisd-b.vercel.app/dashboard/login")
+2026-12-09 14:15:18.708 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 3: setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-09 14:15:19.666 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 4: setEncryptedText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_"), "3yh95Wqd+N/Npeq2i/Z4bA==")
+2026-12-09 14:15:19.974 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 5: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_MASUK"))
+2026-12-09 14:15:20.260 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 6: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4"))
+2026-12-09 14:15:25.072 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 7: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan"))
+2026-12-09 14:15:26.520 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 8: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding"))
+2026-12-09 14:15:31.142 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 9: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri"))
+2026-12-09 14:15:31.688 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 10: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0"))
+2026-12-09 14:15:32.202 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 11: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-"))
+2026-12-09 14:15:32.716 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 12: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri_1"))
+2026-12-09 14:15:33.221 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 13: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0"))
+2026-12-09 14:15:33.727 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 14: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-"))
+2026-12-09 14:15:34.249 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 15: delay(3)
+2026-12-09 14:15:37.257 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/B02_TS020_TC20_SortCustomerKlik1AscDescDefault
+2026-12-09 14:15:37.261 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-09 14:15:37.261 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/B02_TS026_TC26_KombinasiCariDanSort
+2026-12-09 14:15:37.311 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 1: openBrowser(null)
+2026-12-09 14:15:37.312 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-09 14:15:37.860 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-09 14:15:37.861 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-09 14:15:38.645 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = e9efe131fffcf4f0117a0a4cb3f7ecf2
+2026-12-09 14:15:38.647 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-09 14:15:38.647 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-09 14:15:38.647 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-09 14:15:38.648 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-09 14:15:38.658 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 2: navigateToUrl("https://pisd-b.vercel.app/dashboard/login")
+2026-12-09 14:15:39.553 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 3: setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-09 14:15:40.489 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 4: setEncryptedText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_"), "3yh95Wqd+N/Npeq2i/Z4bA==")
+2026-12-09 14:15:40.795 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 5: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_MASUK"))
+2026-12-09 14:15:41.091 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 6: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4"))
+2026-12-09 14:15:45.030 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 7: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan"))
+2026-12-09 14:15:46.935 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 8: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding"))
+2026-12-09 14:15:51.602 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 9: setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo"), "BIOB")
+2026-12-09 14:15:52.530 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 10: sendKeys(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo"), Keys.chord(ENTER))
+2026-12-09 14:15:52.997 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 11: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri"))
+2026-12-09 14:15:53.327 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 12: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0"))
+2026-12-09 14:15:53.880 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 13: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-"))
+2026-12-09 14:15:54.444 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 14: delay(3)
+2026-12-09 14:15:57.460 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/B02_TS026_TC26_KombinasiCariDanSort
+2026-12-09 14:15:57.462 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-09 14:15:57.462 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/B02_TS016_TC16_CariDenganKataKunci
+2026-12-09 14:15:57.513 DEBUG t.B02_TS016_TC16_CariDenganKataKunci     - 1: openBrowser(null)
+2026-12-09 14:15:57.514 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-09 14:15:57.832 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-09 14:15:57.833 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-09 14:15:59.008 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 5f770c6e06063f1142ce368d5dc24434
+2026-12-09 14:15:59.008 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-09 14:15:59.009 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-09 14:15:59.011 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-09 14:15:59.012 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-09 14:15:59.025 DEBUG t.B02_TS016_TC16_CariDenganKataKunci     - 2: navigateToUrl("https://pisd-b.vercel.app/dashboard/login")
+2026-12-09 14:15:59.455 DEBUG t.B02_TS016_TC16_CariDenganKataKunci     - 3: setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-09 14:16:00.380 DEBUG t.B02_TS016_TC16_CariDenganKataKunci     - 4: setEncryptedText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_"), "3yh95Wqd+N/Npeq2i/Z4bA==")
+2026-12-09 14:16:00.689 DEBUG t.B02_TS016_TC16_CariDenganKataKunci     - 5: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_MASUK"))
+2026-12-09 14:16:00.975 DEBUG t.B02_TS016_TC16_CariDenganKataKunci     - 6: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4"))
+2026-12-09 14:16:07.137 DEBUG t.B02_TS016_TC16_CariDenganKataKunci     - 7: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan"))
+2026-12-09 14:16:08.691 DEBUG t.B02_TS016_TC16_CariDenganKataKunci     - 8: click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding"))
+2026-12-09 14:16:12.573 DEBUG t.B02_TS016_TC16_CariDenganKataKunci     - 9: setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo"), "BIOB/2608/2768")
+2026-12-09 14:16:13.894 DEBUG t.B02_TS016_TC16_CariDenganKataKunci     - 10: sendKeys(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo"), Keys.chord(ENTER))
+2026-12-09 14:16:14.398 DEBUG t.B02_TS016_TC16_CariDenganKataKunci     - 11: delay(3)
+2026-12-09 14:16:17.411 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/B02_TS016_TC16_CariDenganKataKunci
+2026-12-09 14:16:18.013 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-09 14:16:18.013 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/01_TS_B02
+2026-12-09 14:16:18.013 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

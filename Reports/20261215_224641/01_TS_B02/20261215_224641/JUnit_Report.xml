@@ -1,0 +1,733 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="01_TS_B02" time="118.705" tests="8" passed="7" failures="1" errors="0" incompleted="0" skipped="0">
+   <testsuite name="01_TS_B02" tests="8" passed="7" failures="1" errors="0" incompleted="0" skipped="0" time="118.705" timestamp="2026-12-15T15:46:45.157Z" hostname="LENOVO LEGION - 192.168.0.188" id="Test Suites/01_TS_B02" status="FAILED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261215_224641\\01_TS_B02\\20261215_224641"/>
+         <property name="logFiles" value="C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261215_224641\\01_TS_B02\\20261215_224641\\console0.log, C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261215_224641\\01_TS_B02\\20261215_224641\\execution0.log"/>
+         <property name="attachments" value="C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261215_224641\\01_TS_B02\\20261215_224641\\1797349698050.png"/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="LENOVO LEGION - 192.168.0.188"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.5.0"/>
+         <property name="browser" value="Chrome 158.0.8127.108"/>
+         <property name="userFullName" value="Hendra Pradipas"/>
+         <property name="hostAddress" value="192.168.0.188"/>
+         <property name="sessionId" value="3eaff2c425947368b67287ff12acb256"/>
+         <property name="projectName" value="TC_B01_B02"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/B02_TS001_TC01_TampilTabelAlertOverdue" time="12.274" classname="Test Cases/B02_TS001_TC01_TampilTabelAlertOverdue" status="PASSED">
+         <system-out><![CDATA[15-12-2026T22:46:45 - [TEST_CASE][PASSED] - Test Cases/B02_TS001_TC01_TampilTabelAlertOverdue: Test Cases/B02_TS001_TC01_TampilTabelAlertOverdue
+
+15-12-2026T22:46:45 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+15-12-2026T22:46:45 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+15-12-2026T22:46:45 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+15-12-2026T22:46:47 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+15-12-2026T22:46:47 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-andima.vercel.app/"): Navigate to 'https://pisd-andima.vercel.app/' successfully
+
+15-12-2026T22:46:47 - [MESSAGE][PASSED] - Navigate to 'https://pisd-andima.vercel.app/' successfully
+
+15-12-2026T22:46:47 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Login  ANDIMA HRMS/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_nameandima.co.id'
+
+15-12-2026T22:46:48 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_nameandima.co.id'
+
+15-12-2026T22:46:48 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Page_Login  ANDIMA HRMS/input_"), "3yh95Wqd+N8nrOrLUY19ZA=="): Text ****** has been set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_'
+
+15-12-2026T22:46:49 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_'
+
+15-12-2026T22:46:49 - [TEST_STEP][PASSED] - click(findTestObject("Page_Login  ANDIMA HRMS/button_LOGIN")): Object: 'Object Repository/Page_Login  ANDIMA HRMS/button_LOGIN' is clicked on
+
+15-12-2026T22:46:49 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login  ANDIMA HRMS/button_LOGIN' is clicked on
+
+15-12-2026T22:46:49 - [TEST_STEP][PASSED] - click(findTestObject("Page_Pilih Modul/div_flex h-8 w-8 items-center justify-center rou")): Object: 'Object Repository/Page_Pilih Modul/div_flex h-8 w-8 items-center justify-center rou' is clicked on
+
+15-12-2026T22:46:51 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Pilih Modul/div_flex h-8 w-8 items-center justify-center rou' is clicked on
+
+15-12-2026T22:46:52 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/span_Kinerja Penjualan")): Object: 'Object Repository/Page_ANDIMA HRMS/span_Kinerja Penjualan' is clicked on
+
+15-12-2026T22:46:53 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/span_Kinerja Penjualan' is clicked on
+
+15-12-2026T22:46:53 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_Lihat tabel outstanding")): Object: 'Object Repository/Page_ANDIMA HRMS/button_Lihat tabel outstanding' is clicked on
+
+15-12-2026T22:46:54 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_Lihat tabel outstanding' is clicked on
+
+15-12-2026T22:46:54 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+15-12-2026T22:46:57 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/B02_TS009_TC09_BerpindahHalaman" time="16.068" classname="Test Cases/B02_TS009_TC09_BerpindahHalaman" status="PASSED">
+         <system-out><![CDATA[15-12-2026T22:46:57 - [TEST_CASE][PASSED] - Test Cases/B02_TS009_TC09_BerpindahHalaman: Test Cases/B02_TS009_TC09_BerpindahHalaman
+
+15-12-2026T22:46:57 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+15-12-2026T22:46:57 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+15-12-2026T22:46:57 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+15-12-2026T22:46:57 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+15-12-2026T22:46:58 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+15-12-2026T22:46:58 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-andima.vercel.app/"): Navigate to 'https://pisd-andima.vercel.app/' successfully
+
+15-12-2026T22:46:59 - [MESSAGE][PASSED] - Navigate to 'https://pisd-andima.vercel.app/' successfully
+
+15-12-2026T22:46:59 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Login  ANDIMA HRMS/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_nameandima.co.id'
+
+15-12-2026T22:47:00 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_nameandima.co.id'
+
+15-12-2026T22:47:00 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Page_Login  ANDIMA HRMS/input_"), "3yh95Wqd+N8nrOrLUY19ZA=="): Text ****** has been set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_'
+
+15-12-2026T22:47:00 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_'
+
+15-12-2026T22:47:00 - [TEST_STEP][PASSED] - click(findTestObject("Page_Login  ANDIMA HRMS/button_LOGIN")): Object: 'Object Repository/Page_Login  ANDIMA HRMS/button_LOGIN' is clicked on
+
+15-12-2026T22:47:01 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login  ANDIMA HRMS/button_LOGIN' is clicked on
+
+15-12-2026T22:47:01 - [TEST_STEP][PASSED] - click(findTestObject("Page_Pilih Modul/div_flex h-8 w-8 items-center justify-center rou")): Object: 'Object Repository/Page_Pilih Modul/div_flex h-8 w-8 items-center justify-center rou' is clicked on
+
+15-12-2026T22:47:03 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Pilih Modul/div_flex h-8 w-8 items-center justify-center rou' is clicked on
+
+15-12-2026T22:47:03 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/span_Kinerja Penjualan")): Object: 'Object Repository/Page_ANDIMA HRMS/span_Kinerja Penjualan' is clicked on
+
+15-12-2026T22:47:05 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/span_Kinerja Penjualan' is clicked on
+
+15-12-2026T22:47:05 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_Lihat tabel outstanding")): Object: 'Object Repository/Page_ANDIMA HRMS/button_Lihat tabel outstanding' is clicked on
+
+15-12-2026T22:47:05 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_Lihat tabel outstanding' is clicked on
+
+15-12-2026T22:47:05 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_2")): Object: 'Object Repository/Page_ANDIMA HRMS/button_2' is clicked on
+
+15-12-2026T22:47:06 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_2' is clicked on
+
+15-12-2026T22:47:06 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_3")): Object: 'Object Repository/Page_ANDIMA HRMS/button_3' is clicked on
+
+15-12-2026T22:47:06 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_3' is clicked on
+
+15-12-2026T22:47:06 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_4")): Object: 'Object Repository/Page_ANDIMA HRMS/button_4' is clicked on
+
+15-12-2026T22:47:07 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_4' is clicked on
+
+15-12-2026T22:47:07 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_5")): Object: 'Object Repository/Page_ANDIMA HRMS/button_5' is clicked on
+
+15-12-2026T22:47:07 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_5' is clicked on
+
+15-12-2026T22:47:07 - [TEST_STEP][PASSED] - doubleClick(findTestObject("Page_ANDIMA HRMS/button_5")): Object: 'Object Repository/Page_ANDIMA HRMS/button_5' is double clicked on
+
+15-12-2026T22:47:08 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_5' is double clicked on
+
+15-12-2026T22:47:08 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_Jump to page (131)")): Object: 'Object Repository/Page_ANDIMA HRMS/button_Jump to page (131)' is clicked on
+
+15-12-2026T22:47:09 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_Jump to page (131)' is clicked on
+
+15-12-2026T22:47:09 - [TEST_STEP][PASSED] - setText(findTestObject("Page_ANDIMA HRMS/input_131"), "30"): Text '30' is set on object 'Object Repository/Page_ANDIMA HRMS/input_131'
+
+15-12-2026T22:47:09 - [MESSAGE][PASSED] - Text '30' is set on object 'Object Repository/Page_ANDIMA HRMS/input_131'
+
+15-12-2026T22:47:09 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Page_ANDIMA HRMS/input_131"), Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'Object Repository/Page_ANDIMA HRMS/input_131'
+
+15-12-2026T22:47:10 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Page_ANDIMA HRMS/input_131'
+
+15-12-2026T22:47:10 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_31")): Object: 'Object Repository/Page_ANDIMA HRMS/button_31' is clicked on
+
+15-12-2026T22:47:10 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_31' is clicked on
+
+15-12-2026T22:47:10 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+15-12-2026T22:47:13 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/B02_TS010_FilterDataTampil" time="16.256" classname="Test Cases/B02_TS010_FilterDataTampil" status="PASSED">
+         <system-out><![CDATA[15-12-2026T22:47:13 - [TEST_CASE][PASSED] - Test Cases/B02_TS010_FilterDataTampil: Test Cases/B02_TS010_FilterDataTampil
+
+15-12-2026T22:47:13 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+15-12-2026T22:47:13 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+15-12-2026T22:47:13 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+15-12-2026T22:47:13 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+15-12-2026T22:47:14 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+15-12-2026T22:47:14 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-andima.vercel.app/"): Navigate to 'https://pisd-andima.vercel.app/' successfully
+
+15-12-2026T22:47:16 - [MESSAGE][PASSED] - Navigate to 'https://pisd-andima.vercel.app/' successfully
+
+15-12-2026T22:47:16 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Login  ANDIMA HRMS/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_nameandima.co.id'
+
+15-12-2026T22:47:16 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_nameandima.co.id'
+
+15-12-2026T22:47:16 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Page_Login  ANDIMA HRMS/input_"), "3yh95Wqd+N8nrOrLUY19ZA=="): Text ****** has been set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_'
+
+15-12-2026T22:47:17 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_'
+
+15-12-2026T22:47:17 - [TEST_STEP][PASSED] - click(findTestObject("Page_Login  ANDIMA HRMS/button_LOGIN")): Object: 'Object Repository/Page_Login  ANDIMA HRMS/button_LOGIN' is clicked on
+
+15-12-2026T22:47:17 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login  ANDIMA HRMS/button_LOGIN' is clicked on
+
+15-12-2026T22:47:17 - [TEST_STEP][PASSED] - click(findTestObject("Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4")): Object: 'Object Repository/Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+15-12-2026T22:47:20 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+15-12-2026T22:47:20 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/span_Kinerja Penjualan")): Object: 'Object Repository/Page_ANDIMA HRMS/span_Kinerja Penjualan' is clicked on
+
+15-12-2026T22:47:21 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/span_Kinerja Penjualan' is clicked on
+
+15-12-2026T22:47:21 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_Lihat tabel outstanding")): Object: 'Object Repository/Page_ANDIMA HRMS/button_Lihat tabel outstanding' is clicked on
+
+15-12-2026T22:47:22 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_Lihat tabel outstanding' is clicked on
+
+15-12-2026T22:47:22 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_Jumlah baris per halaman")): Object: 'Object Repository/Page_ANDIMA HRMS/button_Jumlah baris per halaman' is clicked on
+
+15-12-2026T22:47:23 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_Jumlah baris per halaman' is clicked on
+
+15-12-2026T22:47:23 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_20")): Object: 'Object Repository/Page_ANDIMA HRMS/button_20' is clicked on
+
+15-12-2026T22:47:23 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_20' is clicked on
+
+15-12-2026T22:47:23 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_Jumlah baris per halaman")): Object: 'Object Repository/Page_ANDIMA HRMS/button_Jumlah baris per halaman' is clicked on
+
+15-12-2026T22:47:24 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_Jumlah baris per halaman' is clicked on
+
+15-12-2026T22:47:24 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_50")): Object: 'Object Repository/Page_ANDIMA HRMS/button_50' is clicked on
+
+15-12-2026T22:47:24 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_50' is clicked on
+
+15-12-2026T22:47:24 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_Jumlah baris per halaman")): Object: 'Object Repository/Page_ANDIMA HRMS/button_Jumlah baris per halaman' is clicked on
+
+15-12-2026T22:47:25 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_Jumlah baris per halaman' is clicked on
+
+15-12-2026T22:47:25 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/span_100")): Object: 'Object Repository/Page_ANDIMA HRMS/span_100' is clicked on
+
+15-12-2026T22:47:25 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/span_100' is clicked on
+
+15-12-2026T22:47:25 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-chevron-down text-slate-400 tr")): Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-chevron-down text-slate-400 tr' is clicked on
+
+15-12-2026T22:47:26 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-chevron-down text-slate-400 tr' is clicked on
+
+15-12-2026T22:47:26 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_150")): Object: 'Object Repository/Page_ANDIMA HRMS/button_150' is clicked on
+
+15-12-2026T22:47:26 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_150' is clicked on
+
+15-12-2026T22:47:26 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+15-12-2026T22:47:29 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/B02_TS017_TC17_CariTanpaHasil" time="14.515" classname="Test Cases/B02_TS017_TC17_CariTanpaHasil" status="PASSED">
+         <system-out><![CDATA[15-12-2026T22:47:29 - [TEST_CASE][PASSED] - Test Cases/B02_TS017_TC17_CariTanpaHasil: Test Cases/B02_TS017_TC17_CariTanpaHasil
+
+15-12-2026T22:47:29 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+15-12-2026T22:47:29 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+15-12-2026T22:47:30 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+15-12-2026T22:47:30 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+15-12-2026T22:47:31 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+15-12-2026T22:47:31 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-andima.vercel.app/"): Navigate to 'https://pisd-andima.vercel.app/' successfully
+
+15-12-2026T22:47:31 - [MESSAGE][PASSED] - Navigate to 'https://pisd-andima.vercel.app/' successfully
+
+15-12-2026T22:47:31 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Login  ANDIMA HRMS/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_nameandima.co.id'
+
+15-12-2026T22:47:32 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_nameandima.co.id'
+
+15-12-2026T22:47:32 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Page_Login  ANDIMA HRMS/input_"), "3yh95Wqd+N8nrOrLUY19ZA=="): Text ****** has been set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_'
+
+15-12-2026T22:47:32 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_'
+
+15-12-2026T22:47:32 - [TEST_STEP][PASSED] - click(findTestObject("Page_Login  ANDIMA HRMS/button_LOGIN")): Object: 'Object Repository/Page_Login  ANDIMA HRMS/button_LOGIN' is clicked on
+
+15-12-2026T22:47:33 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login  ANDIMA HRMS/button_LOGIN' is clicked on
+
+15-12-2026T22:47:33 - [TEST_STEP][PASSED] - click(findTestObject("Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4")): Object: 'Object Repository/Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+15-12-2026T22:47:36 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+15-12-2026T22:47:36 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/span_Kinerja Penjualan")): Object: 'Object Repository/Page_ANDIMA HRMS/span_Kinerja Penjualan' is clicked on
+
+15-12-2026T22:47:37 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/span_Kinerja Penjualan' is clicked on
+
+15-12-2026T22:47:37 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_Lihat tabel outstanding")): Object: 'Object Repository/Page_ANDIMA HRMS/button_Lihat tabel outstanding' is clicked on
+
+15-12-2026T22:47:38 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_Lihat tabel outstanding' is clicked on
+
+15-12-2026T22:47:38 - [TEST_STEP][PASSED] - setText(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), "PT CEVA"): Text 'PT CEVA' is set on object 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo'
+
+15-12-2026T22:47:39 - [MESSAGE][PASSED] - Text 'PT CEVA' is set on object 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo'
+
+15-12-2026T22:47:39 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo'
+
+15-12-2026T22:47:40 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo'
+
+15-12-2026T22:47:40 - [TEST_STEP][PASSED] - setText(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), "BIOB 2"): Text 'BIOB 2' is set on object 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo'
+
+15-12-2026T22:47:40 - [MESSAGE][PASSED] - Text 'BIOB 2' is set on object 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo'
+
+15-12-2026T22:47:40 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo'
+
+15-12-2026T22:47:41 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo'
+
+15-12-2026T22:47:41 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+15-12-2026T22:47:44 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/B02_TS018_TC18_HapusKataKunci" time="14.433" classname="Test Cases/B02_TS018_TC18_HapusKataKunci" status="PASSED">
+         <system-out><![CDATA[15-12-2026T22:47:44 - [TEST_CASE][PASSED] - Test Cases/B02_TS018_TC18_HapusKataKunci: Test Cases/B02_TS018_TC18_HapusKataKunci
+
+15-12-2026T22:47:44 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+15-12-2026T22:47:44 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+15-12-2026T22:47:44 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+15-12-2026T22:47:44 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+15-12-2026T22:47:45 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+15-12-2026T22:47:45 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-andima.vercel.app/"): Navigate to 'https://pisd-andima.vercel.app/' successfully
+
+15-12-2026T22:47:46 - [MESSAGE][PASSED] - Navigate to 'https://pisd-andima.vercel.app/' successfully
+
+15-12-2026T22:47:46 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Login  ANDIMA HRMS/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_nameandima.co.id'
+
+15-12-2026T22:47:47 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_nameandima.co.id'
+
+15-12-2026T22:47:47 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Page_Login  ANDIMA HRMS/input_"), "3yh95Wqd+N8nrOrLUY19ZA=="): Text ****** has been set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_'
+
+15-12-2026T22:47:47 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_'
+
+15-12-2026T22:47:47 - [TEST_STEP][PASSED] - click(findTestObject("Page_Login  ANDIMA HRMS/button_LOGIN")): Object: 'Object Repository/Page_Login  ANDIMA HRMS/button_LOGIN' is clicked on
+
+15-12-2026T22:47:48 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login  ANDIMA HRMS/button_LOGIN' is clicked on
+
+15-12-2026T22:47:48 - [TEST_STEP][PASSED] - click(findTestObject("Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4")): Object: 'Object Repository/Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+15-12-2026T22:47:50 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+15-12-2026T22:47:50 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/span_Kinerja Penjualan")): Object: 'Object Repository/Page_ANDIMA HRMS/span_Kinerja Penjualan' is clicked on
+
+15-12-2026T22:47:51 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/span_Kinerja Penjualan' is clicked on
+
+15-12-2026T22:47:51 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_Lihat tabel outstanding")): Object: 'Object Repository/Page_ANDIMA HRMS/button_Lihat tabel outstanding' is clicked on
+
+15-12-2026T22:47:52 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_Lihat tabel outstanding' is clicked on
+
+15-12-2026T22:47:52 - [TEST_STEP][PASSED] - setText(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), "BIOB/2608/2747"): Text 'BIOB/2608/2747' is set on object 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo'
+
+15-12-2026T22:47:53 - [MESSAGE][PASSED] - Text 'BIOB/2608/2747' is set on object 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo'
+
+15-12-2026T22:47:53 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo'
+
+15-12-2026T22:47:54 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo'
+
+15-12-2026T22:47:54 - [TEST_STEP][PASSED] - setText(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), "BIOB/260"): Text 'BIOB/260' is set on object 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo'
+
+15-12-2026T22:47:55 - [MESSAGE][PASSED] - Text 'BIOB/260' is set on object 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo'
+
+15-12-2026T22:47:55 - [TEST_STEP][PASSED] - setText(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), ""): Text '' is set on object 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo'
+
+15-12-2026T22:47:55 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo'
+
+15-12-2026T22:47:55 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+15-12-2026T22:47:58 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/B02_TS020_TC20_SortCustomerKlik1AscDescDefault" time="20.006" classname="Test Cases/B02_TS020_TC20_SortCustomerKlik1AscDescDefault" status="FAILED">
+         <failure type="FAILED" message="Test Cases/B02_TS020_TC20_SortCustomerKlik1AscDescDefault FAILED.&#xa;Reason:&#xa;com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/Page_ANDIMA HRMS/path_path'&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)&#xa;	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)&#xa;	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)&#xa;	at B02_TS020_TC20_SortCustomerKlik1AscDescDefault.run(B02_TS020_TC20_SortCustomerKlik1AscDescDefault:43)&#xa;	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)&#xa;	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)&#xa;	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)&#xa;	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)&#xa;	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)&#xa;	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)&#xa;	at S1215_9.run(S1215_9.groovy:41)&#xa;	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)&#xa;Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Page_ANDIMA HRMS/path_path' located by 'By.xpath: //*[@class and contains(concat(' ', normalize-space(@class), ' '), ' lucide ') and contains(concat(' ', normalize-space(@class), ' '), ' lucide-arrow-up ')]//*[(name() = 'path') and (position() = 1)]' not found&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:199)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:97)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:80)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:75)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:49)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)&#xa;	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)&#xa;	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:112)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)&#xa;	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)&#xa;	at jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)&#xa;	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)&#xa;	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)&#xa;	... 19 more&#xa;"/>
+         <system-out><![CDATA[15-12-2026T22:47:58 - [TEST_CASE][FAILED] - Test Cases/B02_TS020_TC20_SortCustomerKlik1AscDescDefault: Test Cases/B02_TS020_TC20_SortCustomerKlik1AscDescDefault FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/Page_ANDIMA HRMS/path_path'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at B02_TS020_TC20_SortCustomerKlik1AscDescDefault.run(B02_TS020_TC20_SortCustomerKlik1AscDescDefault:43)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)
+	at S1215_9.run(S1215_9.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Page_ANDIMA HRMS/path_path' located by 'By.xpath: //*[@class and contains(concat(' ', normalize-space(@class), ' '), ' lucide ') and contains(concat(' ', normalize-space(@class), ' '), ' lucide-arrow-up ')]//*[(name() = 'path') and (position() = 1)]' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:199)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:97)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:80)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:75)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:49)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:112)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 19 more
+
+
+15-12-2026T22:47:58 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+15-12-2026T22:47:58 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+15-12-2026T22:47:59 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+15-12-2026T22:47:59 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+15-12-2026T22:47:59 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+15-12-2026T22:47:59 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-andima.vercel.app/"): Navigate to 'https://pisd-andima.vercel.app/' successfully
+
+15-12-2026T22:48:00 - [MESSAGE][PASSED] - Navigate to 'https://pisd-andima.vercel.app/' successfully
+
+15-12-2026T22:48:00 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Login  ANDIMA HRMS/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_nameandima.co.id'
+
+15-12-2026T22:48:01 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_nameandima.co.id'
+
+15-12-2026T22:48:01 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Page_Login  ANDIMA HRMS/input_"), "3yh95Wqd+N8nrOrLUY19ZA=="): Text ****** has been set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_'
+
+15-12-2026T22:48:01 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_'
+
+15-12-2026T22:48:01 - [TEST_STEP][PASSED] - click(findTestObject("Page_Login  ANDIMA HRMS/button_LOGIN")): Object: 'Object Repository/Page_Login  ANDIMA HRMS/button_LOGIN' is clicked on
+
+15-12-2026T22:48:01 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login  ANDIMA HRMS/button_LOGIN' is clicked on
+
+15-12-2026T22:48:01 - [TEST_STEP][PASSED] - click(findTestObject("Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4")): Object: 'Object Repository/Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+15-12-2026T22:48:04 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+15-12-2026T22:48:04 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/span_Kinerja Penjualan")): Object: 'Object Repository/Page_ANDIMA HRMS/span_Kinerja Penjualan' is clicked on
+
+15-12-2026T22:48:05 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/span_Kinerja Penjualan' is clicked on
+
+15-12-2026T22:48:05 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_Lihat tabel outstanding")): Object: 'Object Repository/Page_ANDIMA HRMS/button_Lihat tabel outstanding' is clicked on
+
+15-12-2026T22:48:06 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_Lihat tabel outstanding' is clicked on
+
+15-12-2026T22:48:06 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri")): Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri' is clicked on
+
+15-12-2026T22:48:06 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri' is clicked on
+
+15-12-2026T22:48:06 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0")): Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0' is clicked on
+
+15-12-2026T22:48:07 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0' is clicked on
+
+15-12-2026T22:48:07 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-")): Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-' is clicked on
+
+15-12-2026T22:48:07 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-' is clicked on
+
+15-12-2026T22:48:07 - [TEST_STEP][FAILED] - click(findTestObject("Page_ANDIMA HRMS/path_path")): Unable to click on object 'Object Repository/Page_ANDIMA HRMS/path_path' (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/Page_ANDIMA HRMS/path_path'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at B02_TS020_TC20_SortCustomerKlik1AscDescDefault.run(B02_TS020_TC20_SortCustomerKlik1AscDescDefault:43)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)
+	at S1215_9.run(S1215_9.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Page_ANDIMA HRMS/path_path' located by 'By.xpath: //*[@class and contains(concat(' ', normalize-space(@class), ' '), ' lucide ') and contains(concat(' ', normalize-space(@class), ' '), ' lucide-arrow-up ')]//*[(name() = 'path') and (position() = 1)]' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:199)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:97)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:80)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:75)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:49)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:112)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at Script1796788937357.run(Script1796788937357.groovy:43)
+	... 13 more
+)
+
+15-12-2026T22:48:18 - [MESSAGE][FAILED] - Unable to click on object 'Object Repository/Page_ANDIMA HRMS/path_path' (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/Page_ANDIMA HRMS/path_path'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at B02_TS020_TC20_SortCustomerKlik1AscDescDefault.run(B02_TS020_TC20_SortCustomerKlik1AscDescDefault:43)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)
+	at S1215_9.run(S1215_9.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Page_ANDIMA HRMS/path_path' located by 'By.xpath: //*[@class and contains(concat(' ', normalize-space(@class), ' '), ' lucide ') and contains(concat(' ', normalize-space(@class), ' '), ' lucide-arrow-up ')]//*[(name() = 'path') and (position() = 1)]' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:199)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:97)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:80)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:75)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:49)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:112)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at Script1796788937357.run(Script1796788937357.groovy:43)
+	... 13 more
+)
+[[ATTACHMENT|C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261215_224641\\01_TS_B02\\20261215_224641\\1797349698050.png]]]]></system-out>
+         <system-err><![CDATA[15-12-2026T22:47:58 - [TEST_CASE][FAILED] - Test Cases/B02_TS020_TC20_SortCustomerKlik1AscDescDefault: Test Cases/B02_TS020_TC20_SortCustomerKlik1AscDescDefault FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/Page_ANDIMA HRMS/path_path'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at B02_TS020_TC20_SortCustomerKlik1AscDescDefault.run(B02_TS020_TC20_SortCustomerKlik1AscDescDefault:43)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)
+	at S1215_9.run(S1215_9.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Page_ANDIMA HRMS/path_path' located by 'By.xpath: //*[@class and contains(concat(' ', normalize-space(@class), ' '), ' lucide ') and contains(concat(' ', normalize-space(@class), ' '), ' lucide-arrow-up ')]//*[(name() = 'path') and (position() = 1)]' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:199)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:97)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:80)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:75)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:49)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:112)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 19 more]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/B02_TS026_TC26_KombinasiCariDanSort" time="15.705" classname="Test Cases/B02_TS026_TC26_KombinasiCariDanSort" status="PASSED">
+         <system-out><![CDATA[15-12-2026T22:48:18 - [TEST_CASE][PASSED] - Test Cases/B02_TS026_TC26_KombinasiCariDanSort: Test Cases/B02_TS026_TC26_KombinasiCariDanSort
+
+15-12-2026T22:48:18 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+15-12-2026T22:48:18 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+15-12-2026T22:48:19 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+15-12-2026T22:48:19 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+15-12-2026T22:48:19 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+15-12-2026T22:48:19 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-andima.vercel.app/"): Navigate to 'https://pisd-andima.vercel.app/' successfully
+
+15-12-2026T22:48:20 - [MESSAGE][PASSED] - Navigate to 'https://pisd-andima.vercel.app/' successfully
+
+15-12-2026T22:48:20 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Login  ANDIMA HRMS/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_nameandima.co.id'
+
+15-12-2026T22:48:21 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_nameandima.co.id'
+
+15-12-2026T22:48:21 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Page_Login  ANDIMA HRMS/input_"), "3yh95Wqd+N8nrOrLUY19ZA=="): Text ****** has been set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_'
+
+15-12-2026T22:48:21 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_'
+
+15-12-2026T22:48:21 - [TEST_STEP][PASSED] - click(findTestObject("Page_Login  ANDIMA HRMS/button_LOGIN")): Object: 'Object Repository/Page_Login  ANDIMA HRMS/button_LOGIN' is clicked on
+
+15-12-2026T22:48:22 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login  ANDIMA HRMS/button_LOGIN' is clicked on
+
+15-12-2026T22:48:22 - [TEST_STEP][PASSED] - click(findTestObject("Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4")): Object: 'Object Repository/Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+15-12-2026T22:48:24 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+15-12-2026T22:48:24 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/span_Kinerja Penjualan")): Object: 'Object Repository/Page_ANDIMA HRMS/span_Kinerja Penjualan' is clicked on
+
+15-12-2026T22:48:25 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/span_Kinerja Penjualan' is clicked on
+
+15-12-2026T22:48:25 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_Lihat tabel outstanding")): Object: 'Object Repository/Page_ANDIMA HRMS/button_Lihat tabel outstanding' is clicked on
+
+15-12-2026T22:48:26 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_Lihat tabel outstanding' is clicked on
+
+15-12-2026T22:48:26 - [TEST_STEP][PASSED] - setText(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), "dsvexp/2608"): Text 'dsvexp/2608' is set on object 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo'
+
+15-12-2026T22:48:27 - [MESSAGE][PASSED] - Text 'dsvexp/2608' is set on object 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo'
+
+15-12-2026T22:48:27 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo'
+
+15-12-2026T22:48:28 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo'
+
+15-12-2026T22:48:28 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri")): Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri' is clicked on
+
+15-12-2026T22:48:28 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri' is clicked on
+
+15-12-2026T22:48:28 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0")): Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0' is clicked on
+
+15-12-2026T22:48:29 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0' is clicked on
+
+15-12-2026T22:48:29 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-")): Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-' is clicked on
+
+15-12-2026T22:48:29 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-' is clicked on
+
+15-12-2026T22:48:29 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri")): Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri' is clicked on
+
+15-12-2026T22:48:30 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri' is clicked on
+
+15-12-2026T22:48:30 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0")): Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0' is clicked on
+
+15-12-2026T22:48:30 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0' is clicked on
+
+15-12-2026T22:48:30 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-")): Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-' is clicked on
+
+15-12-2026T22:48:31 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-' is clicked on
+
+15-12-2026T22:48:31 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri_1")): Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri_1' is clicked on
+
+15-12-2026T22:48:31 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri_1' is clicked on
+
+15-12-2026T22:48:31 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+15-12-2026T22:48:34 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/B02_TS016_TC16_CariDenganKataKunci" time="9.24" classname="Test Cases/B02_TS016_TC16_CariDenganKataKunci" status="PASSED">
+         <system-out><![CDATA[15-12-2026T22:48:34 - [TEST_CASE][PASSED] - Test Cases/B02_TS016_TC16_CariDenganKataKunci: Test Cases/B02_TS016_TC16_CariDenganKataKunci
+
+15-12-2026T22:48:34 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+15-12-2026T22:48:34 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+15-12-2026T22:48:34 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+15-12-2026T22:48:34 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+15-12-2026T22:48:35 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+15-12-2026T22:48:35 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-andima.vercel.app/"): Navigate to 'https://pisd-andima.vercel.app/' successfully
+
+15-12-2026T22:48:36 - [MESSAGE][PASSED] - Navigate to 'https://pisd-andima.vercel.app/' successfully
+
+15-12-2026T22:48:36 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Login  ANDIMA HRMS/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_nameandima.co.id'
+
+15-12-2026T22:48:36 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_nameandima.co.id'
+
+15-12-2026T22:48:36 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Page_Login  ANDIMA HRMS/input_"), "3yh95Wqd+N8nrOrLUY19ZA=="): Text ****** has been set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_'
+
+15-12-2026T22:48:37 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Page_Login  ANDIMA HRMS/input_'
+
+15-12-2026T22:48:37 - [TEST_STEP][PASSED] - click(findTestObject("Page_Login  ANDIMA HRMS/button_LOGIN")): Object: 'Object Repository/Page_Login  ANDIMA HRMS/button_LOGIN' is clicked on
+
+15-12-2026T22:48:37 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login  ANDIMA HRMS/button_LOGIN' is clicked on
+
+15-12-2026T22:48:37 - [TEST_STEP][PASSED] - click(findTestObject("Page_Pilih Modul/div_flex h-8 w-8 items-center justify-center rou")): Object: 'Object Repository/Page_Pilih Modul/div_flex h-8 w-8 items-center justify-center rou' is clicked on
+
+15-12-2026T22:48:40 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Pilih Modul/div_flex h-8 w-8 items-center justify-center rou' is clicked on
+
+15-12-2026T22:48:40 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/span_Kinerja Penjualan")): Object: 'Object Repository/Page_ANDIMA HRMS/span_Kinerja Penjualan' is clicked on
+
+15-12-2026T22:48:41 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/span_Kinerja Penjualan' is clicked on
+
+15-12-2026T22:48:41 - [TEST_STEP][PASSED] - click(findTestObject("Page_ANDIMA HRMS/button_Lihat tabel outstanding")): Object: 'Object Repository/Page_ANDIMA HRMS/button_Lihat tabel outstanding' is clicked on
+
+15-12-2026T22:48:42 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_ANDIMA HRMS/button_Lihat tabel outstanding' is clicked on
+
+15-12-2026T22:48:42 - [TEST_STEP][PASSED] - setText(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), "BI/2608/3750"): Text 'BI/2608/3750' is set on object 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo'
+
+15-12-2026T22:48:43 - [MESSAGE][PASSED] - Text 'BI/2608/3750' is set on object 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo'
+
+15-12-2026T22:48:43 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo'
+
+15-12-2026T22:48:43 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo']]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[15-12-2026T22:46:45 - [TEST_SUITE][FAILED] - 01_TS_B02: null]]></system-out>
+      <system-err><![CDATA[15-12-2026T22:46:45 - [TEST_SUITE][FAILED] - 01_TS_B02: null]]></system-err>
+   </testsuite>
+</testsuites>

@@ -1,0 +1,26 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+02_Alternatif Flow B02,Chrome 158.0.8127.89,,,02-12-2026 15:04:35,02-12-2026 15:05:17,41.259s,FAILED
+,,,,,,,
+Test Cases/TS-B02-016,Chrome 158.0.8127.89,,,02-12-2026 15:04:36,02-12-2026 15:04:51,15.888s,PASSED
+openBrowser(null),Chrome 158.0.8127.89,,,02-12-2026 15:04:36,02-12-2026 15:04:39,2.909s,PASSED
+"navigateToUrl(""https://pisd-b.vercel.app/dashboard/login"")",Chrome 158.0.8127.89,,,02-12-2026 15:04:39,02-12-2026 15:04:40,0.653s,PASSED
+"setText(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.89,,,02-12-2026 15:04:40,02-12-2026 15:04:41,1.238s,PASSED
+"setText(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/input_""), ""louisaw1234!1"")",Chrome 158.0.8127.89,,,02-12-2026 15:04:41,02-12-2026 15:04:42,0.724s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/button_MASUK""))",Chrome 158.0.8127.89,,,02-12-2026 15:04:42,02-12-2026 15:04:42,0.362s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/h3_Management Information Dashboard""))",Chrome 158.0.8127.89,,,02-12-2026 15:04:42,02-12-2026 15:04:46,3.834s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/span_Kinerja Penjualan""))",Chrome 158.0.8127.89,,,02-12-2026 15:04:46,02-12-2026 15:04:49,3.102s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/button_Lihat tabel outstanding""))",Chrome 158.0.8127.89,,,02-12-2026 15:04:49,02-12-2026 15:04:50,0.778s,PASSED
+"setText(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo""), ""BIOB/2608/2747"")",Chrome 158.0.8127.89,,,02-12-2026 15:04:50,02-12-2026 15:04:51,1.804s,PASSED
+,,,,,,,
+Test Cases/Fix Bang,Chrome 158.0.8127.89,,,02-12-2026 15:04:51,02-12-2026 15:05:16,24.462s,FAILED
+openBrowser(null),Chrome 158.0.8127.89,,,02-12-2026 15:04:52,02-12-2026 15:04:53,1.462s,PASSED
+"navigateToUrl(""https://pisd-b.vercel.app/dashboard/login"")",Chrome 158.0.8127.89,,,02-12-2026 15:04:53,02-12-2026 15:04:53,0.457s,PASSED
+"setText(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.89,,,02-12-2026 15:04:53,02-12-2026 15:04:55,1.125s,PASSED
+"setEncryptedText(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/input_""), ""3yh95Wqd+N/Npeq2i/Z4bA=="")",Chrome 158.0.8127.89,,,02-12-2026 15:04:55,02-12-2026 15:04:55,0.436s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/button_MASUK""))",Chrome 158.0.8127.89,,,02-12-2026 15:04:55,02-12-2026 15:04:55,0.364s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/div_MIDManagement Information DashboardAnalisis""))",Chrome 158.0.8127.89,,,02-12-2026 15:04:55,02-12-2026 15:04:59,3.505s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/span_Kinerja Penjualan""))",Chrome 158.0.8127.89,,,02-12-2026 15:04:59,02-12-2026 15:05:03,3.723s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/button_Lihat tabel outstanding""))",Chrome 158.0.8127.89,,,02-12-2026 15:05:03,02-12-2026 15:05:03,0.726s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri""))",Chrome 158.0.8127.89,,,02-12-2026 15:05:03,02-12-2026 15:05:04,0.614s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri_1""))",Chrome 158.0.8127.89,,,02-12-2026 15:05:04,02-12-2026 15:05:05,0.606s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/path_path""))",Chrome 158.0.8127.89,,,02-12-2026 15:05:05,02-12-2026 15:05:16,11.284s,FAILED

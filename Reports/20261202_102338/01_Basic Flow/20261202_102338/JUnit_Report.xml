@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="01_Basic Flow" time="27.291" tests="2" passed="2" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="01_Basic Flow" tests="2" passed="2" failures="0" errors="0" incompleted="0" skipped="0" time="27.291" timestamp="2026-12-02T03:23:41.551Z" hostname="LENOVO LEGION - 192.168.0.188" id="Test Suites/01_Basic Flow" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261202_102338\\01_Basic Flow\\20261202_102338"/>
+         <property name="logFiles" value="C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261202_102338\\01_Basic Flow\\20261202_102338\\console0.log, C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261202_102338\\01_Basic Flow\\20261202_102338\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="LENOVO LEGION - 192.168.0.188"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.5.0"/>
+         <property name="browser" value="Chrome 158.0.8127.89"/>
+         <property name="userFullName" value="Hendra Pradipas"/>
+         <property name="hostAddress" value="192.168.0.188"/>
+         <property name="sessionId" value="52e46488e4889f75909f4bdc4609e73d"/>
+         <property name="projectName" value="TC_B01_B02"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/TS-B01-001" time="11.481" classname="Test Cases/TS-B01-001" status="PASSED">
+         <system-out><![CDATA[02-12-2026T10:23:41 - [TEST_CASE][PASSED] - Test Cases/TS-B01-001: Test Cases/TS-B01-001
+
+02-12-2026T10:23:41 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+02-12-2026T10:23:42 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+02-12-2026T10:23:42 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+02-12-2026T10:23:43 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+02-12-2026T10:23:43 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-b.vercel.app/dashboard/sales-performance"): Navigate to 'https://pisd-b.vercel.app/dashboard/sales-performance' successfully
+
+02-12-2026T10:23:44 - [MESSAGE][PASSED] - Navigate to 'https://pisd-b.vercel.app/dashboard/sales-performance' successfully
+
+02-12-2026T10:23:44 - [TEST_STEP][PASSED] - setText(findTestObject("B01_SalesPerformance/01_Basic_Flow/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B01_SalesPerformance/01_Basic_Flow/input_nameandima.co.id'
+
+02-12-2026T10:23:44 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B01_SalesPerformance/01_Basic_Flow/input_nameandima.co.id'
+
+02-12-2026T10:23:44 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("B01_SalesPerformance/01_Basic_Flow/input_"), "3yh95Wqd+N9fUaEC9LLOsA=="): Text ****** has been set on object 'Object Repository/B01_SalesPerformance/01_Basic_Flow/input_'
+
+02-12-2026T10:23:45 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/B01_SalesPerformance/01_Basic_Flow/input_'
+
+02-12-2026T10:23:45 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/01_Basic_Flow/button_MASUK")): Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/button_MASUK' is clicked on
+
+02-12-2026T10:23:45 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/button_MASUK' is clicked on
+
+02-12-2026T10:23:45 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/01_Basic_Flow/div_Masuk Modul")): Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/div_Masuk Modul' is clicked on
+
+02-12-2026T10:23:50 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/div_Masuk Modul' is clicked on
+
+02-12-2026T10:23:50 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/01_Basic_Flow/a_Kinerja Penjualan")): Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/a_Kinerja Penjualan' is clicked on
+
+02-12-2026T10:23:52 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/a_Kinerja Penjualan' is clicked on
+
+02-12-2026T10:23:52 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/01_Basic_Flow/button_Lihat tabel outstanding")): Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/button_Lihat tabel outstanding' is clicked on
+
+02-12-2026T10:23:53 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/button_Lihat tabel outstanding' is clicked on]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TS-B01-013" time="15.66" classname="Test Cases/TS-B01-013" status="PASSED">
+         <system-out><![CDATA[02-12-2026T10:23:53 - [TEST_CASE][PASSED] - Test Cases/TS-B01-013: Test Cases/TS-B01-013
+
+02-12-2026T10:23:53 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+02-12-2026T10:23:53 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+02-12-2026T10:23:53 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+02-12-2026T10:23:53 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+02-12-2026T10:23:54 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+02-12-2026T10:23:54 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-b.vercel.app/dashboard/sales-performance"): Navigate to 'https://pisd-b.vercel.app/dashboard/sales-performance' successfully
+
+02-12-2026T10:23:55 - [MESSAGE][PASSED] - Navigate to 'https://pisd-b.vercel.app/dashboard/sales-performance' successfully
+
+02-12-2026T10:23:55 - [TEST_STEP][PASSED] - setText(findTestObject("B01_SalesPerformance/01_Basic_Flow/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B01_SalesPerformance/01_Basic_Flow/input_nameandima.co.id'
+
+02-12-2026T10:23:56 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B01_SalesPerformance/01_Basic_Flow/input_nameandima.co.id'
+
+02-12-2026T10:23:56 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("B01_SalesPerformance/01_Basic_Flow/input_"), "3yh95Wqd+N9fUaEC9LLOsA=="): Text ****** has been set on object 'Object Repository/B01_SalesPerformance/01_Basic_Flow/input_'
+
+02-12-2026T10:23:56 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/B01_SalesPerformance/01_Basic_Flow/input_'
+
+02-12-2026T10:23:56 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/01_Basic_Flow/button_MASUK")): Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/button_MASUK' is clicked on
+
+02-12-2026T10:23:56 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/button_MASUK' is clicked on
+
+02-12-2026T10:23:56 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/01_Basic_Flow/div_Masuk Modul")): Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/div_Masuk Modul' is clicked on
+
+02-12-2026T10:24:01 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/div_Masuk Modul' is clicked on
+
+02-12-2026T10:24:01 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/01_Basic_Flow/span_Kinerja Penjualan")): Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/span_Kinerja Penjualan' is clicked on
+
+02-12-2026T10:24:05 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/span_Kinerja Penjualan' is clicked on
+
+02-12-2026T10:24:05 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/01_Basic_Flow/button_Per 3 Bulan")): Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/button_Per 3 Bulan' is clicked on
+
+02-12-2026T10:24:06 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/button_Per 3 Bulan' is clicked on
+
+02-12-2026T10:24:06 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/01_Basic_Flow/button_Lihat tabel outstanding")): Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/button_Lihat tabel outstanding' is clicked on
+
+02-12-2026T10:24:06 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/button_Lihat tabel outstanding' is clicked on
+
+02-12-2026T10:24:06 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/01_Basic_Flow/input_Cari nomor pekerjaan _ jatuh tempo")): Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/input_Cari nomor pekerjaan _ jatuh tempo' is clicked on
+
+02-12-2026T10:24:07 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/input_Cari nomor pekerjaan _ jatuh tempo' is clicked on
+
+02-12-2026T10:24:07 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/01_Basic_Flow/td_PT CEVA AIR OCEAN INDONESIA")): Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/td_PT CEVA AIR OCEAN INDONESIA' is clicked on
+
+02-12-2026T10:24:07 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/td_PT CEVA AIR OCEAN INDONESIA' is clicked on
+
+02-12-2026T10:24:07 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/01_Basic_Flow/td_PT CEVA AIR OCEAN INDONESIA")): Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/td_PT CEVA AIR OCEAN INDONESIA' is double clicked on
+
+02-12-2026T10:24:08 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/td_PT CEVA AIR OCEAN INDONESIA' is double clicked on
+
+02-12-2026T10:24:08 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/01_Basic_Flow/td_PT CEVA AIR OCEAN INDONESIA")): Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/td_PT CEVA AIR OCEAN INDONESIA' is clicked on
+
+02-12-2026T10:24:08 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/td_PT CEVA AIR OCEAN INDONESIA' is clicked on
+
+02-12-2026T10:24:08 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/01_Basic_Flow/td_PT DSV TRANSPORT INDONESIA")): Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/td_PT DSV TRANSPORT INDONESIA' is clicked on
+
+02-12-2026T10:24:08 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/td_PT DSV TRANSPORT INDONESIA' is clicked on
+
+02-12-2026T10:24:08 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/01_Basic_Flow/td_DSVEXP_2608_4914")): Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/td_DSVEXP_2608_4914' is clicked on
+
+02-12-2026T10:24:08 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/td_DSVEXP_2608_4914' is clicked on]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[02-12-2026T10:23:41 - [TEST_SUITE][PASSED] - 01_Basic Flow: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

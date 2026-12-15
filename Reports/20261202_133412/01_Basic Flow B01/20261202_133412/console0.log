@@ -1,0 +1,56 @@
+2026-12-02 13:34:17.531 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\LENOVO LEGION\.katalon\packages\KS-11.5.0\configuration\org.eclipse.osgi\165\0\.cp\resources\logback\logback-execution.xml
+2026-12-02 13:34:17.536 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\Users\LENOVO LEGION\Katalon Studio\TC_B01_B02\Include\config\log.properties
+2026-12-02 13:34:18.548 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/01_Basic Flow B01
+2026-12-02 13:34:18.674 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Hendra Pradipas
+2026-12-02 13:34:18.675 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = TC_B01_B02
+2026-12-02 13:34:18.676 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = LENOVO LEGION - Pradipa
+2026-12-02 13:34:18.676 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-02 13:34:18.677 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 10.33.248.54
+2026-12-02 13:34:18.678 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.5.0
+2026-12-02 13:34:18.861 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-02 13:34:18.862 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/TS-B01-001
+2026-12-02 13:34:19.323 DEBUG testcase.TS-B01-001                      - 1: openBrowser(null)
+2026-12-02 13:34:19.774 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-02 13:34:19.845 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-02 13:34:22.152 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = dfdd40758ca2edae87c9fce21ad241e9
+2026-12-02 13:34:22.153 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-02 13:34:22.153 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-02 13:34:22.155 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-02 13:34:22.163 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-02 13:34:22.211 DEBUG testcase.TS-B01-001                      - 2: navigateToUrl("https://pisd-b.vercel.app/dashboard/sales-performance")
+2026-12-02 13:34:23.028 DEBUG testcase.TS-B01-001                      - 3: setText(findTestObject("B01_SalesPerformance/01_Basic_Flow/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-02 13:34:24.272 DEBUG testcase.TS-B01-001                      - 4: setEncryptedText(findTestObject("B01_SalesPerformance/01_Basic_Flow/input_"), "3yh95Wqd+N9fUaEC9LLOsA==")
+2026-12-02 13:34:24.700 DEBUG testcase.TS-B01-001                      - 5: click(findTestObject("B01_SalesPerformance/01_Basic_Flow/button_MASUK"))
+2026-12-02 13:34:25.085 DEBUG testcase.TS-B01-001                      - 6: click(findTestObject("B01_SalesPerformance/01_Basic_Flow/div_Masuk Modul"))
+2026-12-02 13:34:29.079 DEBUG testcase.TS-B01-001                      - 7: click(findTestObject("B01_SalesPerformance/01_Basic_Flow/a_Kinerja Penjualan"))
+2026-12-02 13:34:32.450 DEBUG testcase.TS-B01-001                      - 8: click(findTestObject("B01_SalesPerformance/01_Basic_Flow/button_Lihat tabel outstanding"))
+2026-12-02 13:34:33.185 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/TS-B01-001
+2026-12-02 13:34:33.202 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-02 13:34:33.203 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/TS-B01-013
+2026-12-02 13:34:33.324 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-02 13:34:33.321 DEBUG testcase.TS-B01-013                      - 1: openBrowser(null)
+2026-12-02 13:34:33.631 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-02 13:34:33.634 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-02 13:34:34.833 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a0e83d41f19e6b163bbcb6db63c15736
+2026-12-02 13:34:34.834 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-02 13:34:34.835 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-02 13:34:34.836 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-02 13:34:34.837 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-02 13:34:34.859 DEBUG testcase.TS-B01-013                      - 2: navigateToUrl("https://pisd-b.vercel.app/dashboard/sales-performance")
+2026-12-02 13:34:35.337 DEBUG testcase.TS-B01-013                      - 3: setText(findTestObject("B01_SalesPerformance/01_Basic_Flow/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-02 13:34:36.506 DEBUG testcase.TS-B01-013                      - 4: setEncryptedText(findTestObject("B01_SalesPerformance/01_Basic_Flow/input_"), "3yh95Wqd+N9fUaEC9LLOsA==")
+2026-12-02 13:34:37.010 DEBUG testcase.TS-B01-013                      - 5: click(findTestObject("B01_SalesPerformance/01_Basic_Flow/button_MASUK"))
+2026-12-02 13:34:37.516 DEBUG testcase.TS-B01-013                      - 6: click(findTestObject("B01_SalesPerformance/01_Basic_Flow/div_Masuk Modul"))
+2026-12-02 13:34:41.738 DEBUG testcase.TS-B01-013                      - 7: click(findTestObject("B01_SalesPerformance/01_Basic_Flow/span_Kinerja Penjualan"))
+2026-12-02 13:34:45.072 DEBUG testcase.TS-B01-013                      - 8: click(findTestObject("B01_SalesPerformance/01_Basic_Flow/button_Per 3 Bulan"))
+2026-12-02 13:34:46.004 DEBUG testcase.TS-B01-013                      - 9: click(findTestObject("B01_SalesPerformance/01_Basic_Flow/button_Lihat tabel outstanding"))
+2026-12-02 13:34:46.609 DEBUG testcase.TS-B01-013                      - 10: click(findTestObject("B01_SalesPerformance/01_Basic_Flow/input_Cari nomor pekerjaan _ jatuh tempo"))
+2026-12-02 13:34:47.204 DEBUG testcase.TS-B01-013                      - 11: click(findTestObject("B01_SalesPerformance/01_Basic_Flow/td_PT CEVA AIR OCEAN INDONESIA"))
+2026-12-02 13:34:47.700 DEBUG testcase.TS-B01-013                      - 12: doubleClick(findTestObject("B01_SalesPerformance/01_Basic_Flow/td_PT CEVA AIR OCEAN INDONESIA"))
+2026-12-02 13:34:48.552 DEBUG testcase.TS-B01-013                      - 13: click(findTestObject("B01_SalesPerformance/01_Basic_Flow/td_PT CEVA AIR OCEAN INDONESIA"))
+2026-12-02 13:34:49.221 DEBUG testcase.TS-B01-013                      - 14: click(findTestObject("B01_SalesPerformance/01_Basic_Flow/td_PT DSV TRANSPORT INDONESIA"))
+2026-12-02 13:34:49.612 DEBUG testcase.TS-B01-013                      - 15: click(findTestObject("B01_SalesPerformance/01_Basic_Flow/td_DSVEXP_2608_4914"))
+2026-12-02 13:34:50.559 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/TS-B01-013
+2026-12-02 13:34:50.962 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-02 13:34:50.963 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/01_Basic Flow B01
+2026-12-02 13:34:50.963 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

@@ -1,0 +1,67 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+01_TS_B01,Chrome 158.0.8127.108,,,15-12-2026 22:57:59,15-12-2026 22:58:49,50.257s,PASSED
+,,,,,,,
+Test Cases/B01_TS001_TC01_TampilTrenProfitDeskripsi,Chrome 158.0.8127.108,,,15-12-2026 22:57:59,15-12-2026 22:58:12,12.992s,PASSED
+openBrowser(null),Chrome 158.0.8127.108,,,15-12-2026 22:57:59,15-12-2026 22:58:02,2.375s,PASSED
+"navigateToUrl(""https://pisd-andima.vercel.app/"")",Chrome 158.0.8127.108,,,15-12-2026 22:58:02,15-12-2026 22:58:02,0.450s,PASSED
+"setText(findTestObject(""Page_Login  ANDIMA HRMS/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.108,,,15-12-2026 22:58:02,15-12-2026 22:58:03,1.157s,PASSED
+"setText(findTestObject(""Page_Login  ANDIMA HRMS/input_""), password)",Chrome 158.0.8127.108,,,15-12-2026 22:58:03,15-12-2026 22:58:04,0.635s,PASSED
+"click(findTestObject(""Page_Login  ANDIMA HRMS/button_LOGIN""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:04,15-12-2026 22:58:04,0.336s,PASSED
+"click(findTestObject(""Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:04,15-12-2026 22:58:07,2.741s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/span_Kinerja Penjualan""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:07,15-12-2026 22:58:08,1.053s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:08,15-12-2026 22:58:09,0.941s,PASSED
+delay(3),Chrome 158.0.8127.108,,,15-12-2026 22:58:09,15-12-2026 22:58:12,3.029s,PASSED
+,,,,,,,
+Test Cases/B01_TS007_TC07_UbahRentangLast6Month,Chrome 158.0.8127.108,,,15-12-2026 22:58:12,15-12-2026 22:58:33,21.168s,PASSED
+openBrowser(null),Chrome 158.0.8127.108,,,15-12-2026 22:58:12,15-12-2026 22:58:13,0.985s,PASSED
+"navigateToUrl(""https://pisd-andima.vercel.app/"")",Chrome 158.0.8127.108,,,15-12-2026 22:58:13,15-12-2026 22:58:13,0.471s,PASSED
+"setText(findTestObject(""Page_Login  ANDIMA HRMS/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.108,,,15-12-2026 22:58:13,15-12-2026 22:58:14,1.022s,PASSED
+"setText(findTestObject(""Page_Login  ANDIMA HRMS/input_""), password)",Chrome 158.0.8127.108,,,15-12-2026 22:58:14,15-12-2026 22:58:15,0.565s,PASSED
+"click(findTestObject(""Page_Login  ANDIMA HRMS/button_LOGIN""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:15,15-12-2026 22:58:15,0.314s,PASSED
+"click(findTestObject(""Page_Pilih Modul/div_flex h-8 w-8 items-center justify-center rou""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:15,15-12-2026 22:58:18,2.494s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/span_Kinerja Penjualan""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:18,15-12-2026 22:58:19,1.031s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/button_Per 3 Bulan""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:19,15-12-2026 22:58:20,0.926s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/button_Per 6 Bulan""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:20,15-12-2026 22:58:20,0.521s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/button_Per 3 Bulan""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:20,15-12-2026 22:58:21,0.524s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/button_Per Tahun""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:21,15-12-2026 22:58:21,0.515s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/span_2026""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:21,15-12-2026 22:58:22,0.508s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/button_2025""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:22,15-12-2026 22:58:22,0.511s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/svg_h-3.5 w-3.5 shrink-0 fill-none stroke-curren""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:22,15-12-2026 22:58:23,0.525s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/button_2024""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:23,15-12-2026 22:58:23,0.501s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/span_""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:23,15-12-2026 22:58:24,0.287s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/button_Per Bulan""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:24,15-12-2026 22:58:24,0.525s,PASSED
+"setText(findTestObject(""Page_ANDIMA HRMS/input_text-sm rounded-lg h-10 bg-slate-50 font-s""), ""2026-06"")",Chrome 158.0.8127.108,,,15-12-2026 22:58:24,15-12-2026 22:58:25,0.782s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/span__1""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:25,15-12-2026 22:58:25,0.427s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/button_Rentang Tanggal""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:25,15-12-2026 22:58:26,0.537s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/svg_lucide lucide-calendar-days h-4 w-4 shrink-0""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:26,15-12-2026 22:58:26,0.507s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/svg_lucide lucide-chevron-down h-3 w-3 shrink-0""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:26,15-12-2026 22:58:27,0.510s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/button_sales-full-start-date-month-6""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:27,15-12-2026 22:58:27,0.513s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/button_sales-full-start-date-day-2026-06-01""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:27,15-12-2026 22:58:28,0.512s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/button_sales-full-end-date""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:28,15-12-2026 22:58:29,0.526s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/svg_lucide lucide-chevron-down h-3 w-3 shrink-0_1""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:29,15-12-2026 22:58:29,0.512s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/button_sales-full-end-date-month-8""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:29,15-12-2026 22:58:30,0.503s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/button_sales-full-end-date-day-2026-08-01""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:30,15-12-2026 22:58:30,0.531s,PASSED
+delay(3),Chrome 158.0.8127.108,,,15-12-2026 22:58:30,15-12-2026 22:58:33,3.002s,PASSED
+,,,,,,,
+Test Cases/B01_TS013_TC13_VerifikasiReadOnly,Chrome 158.0.8127.108,,,15-12-2026 22:58:33,15-12-2026 22:58:49,15.719s,PASSED
+openBrowser(null),Chrome 158.0.8127.108,,,15-12-2026 22:58:33,15-12-2026 22:58:34,0.975s,PASSED
+"navigateToUrl(""https://pisd-andima.vercel.app/login"")",Chrome 158.0.8127.108,,,15-12-2026 22:58:34,15-12-2026 22:58:35,0.517s,PASSED
+"setText(findTestObject(""Page_Login  ANDIMA HRMS/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.108,,,15-12-2026 22:58:35,15-12-2026 22:58:35,0.812s,PASSED
+"setText(findTestObject(""Page_Login  ANDIMA HRMS/input_""), password)",Chrome 158.0.8127.108,,,15-12-2026 22:58:35,15-12-2026 22:58:36,0.580s,PASSED
+"click(findTestObject(""Page_Login  ANDIMA HRMS/button_LOGIN""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:36,15-12-2026 22:58:36,0.340s,PASSED
+"click(findTestObject(""Page_Pilih Modul/div_flex h-8 w-8 items-center justify-center rou""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:36,15-12-2026 22:58:39,2.866s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/span_Kinerja Penjualan""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:39,15-12-2026 22:58:41,1.599s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:41,15-12-2026 22:58:42,0.922s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/h2_sales-title""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:42,15-12-2026 22:58:42,0.536s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/p_Rp 474,7 jt""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:42,15-12-2026 22:58:43,0.283s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/p_Total Laba""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:43,15-12-2026 22:58:43,0.303s,PASSED
+"doubleClick(findTestObject(""Page_ANDIMA HRMS/p_Total Laba""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:43,15-12-2026 22:58:43,0.387s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/p_Rp 224,2 jt""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:43,15-12-2026 22:58:44,0.272s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/p_Total Tagihan Belum Lunas""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:44,15-12-2026 22:58:44,0.294s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/p_Terlambat _ CCR""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:44,15-12-2026 22:58:44,0.270s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/p_Rp 224,2 jt_1""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:44,15-12-2026 22:58:44,0.312s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:44,15-12-2026 22:58:45,0.280s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/h3_Deskripsi""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:45,15-12-2026 22:58:45,0.494s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/p_Total laba meningkat 49,8_ selama periode Jun""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:45,15-12-2026 22:58:45,0.289s,PASSED
+"click(findTestObject(""Page_ANDIMA HRMS/p_Total Rp 224,2 jt  307 data tagihan""))",Chrome 158.0.8127.108,,,15-12-2026 22:58:45,15-12-2026 22:58:46,0.289s,PASSED
+delay(3),Chrome 158.0.8127.108,,,15-12-2026 22:58:46,15-12-2026 22:58:49,3.012s,PASSED

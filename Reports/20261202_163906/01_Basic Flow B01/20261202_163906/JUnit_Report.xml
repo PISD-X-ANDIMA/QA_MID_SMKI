@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="01_Basic Flow B01" time="0.0" tests="0" passed="0" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="01_Basic Flow B01" tests="0" passed="0" failures="0" errors="0" incompleted="0" skipped="0" time="0.0" timestamp="2026-12-02T09:39:07.285Z" hostname="" id="Test Suites/01_Basic Flow B01" status="INCOMPLETE">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261202_163906\\01_Basic Flow B01\\20261202_163906"/>
+         <property name="logFiles" value="C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261202_163906\\01_Basic Flow B01\\20261202_163906\\execution0.log"/>
+         <property name="attachments" value=""/>
+      </properties>
+      <system-out><![CDATA[02-12-2026T16:39:07 - [TEST_SUITE][INCOMPLETE] - 01_Basic Flow B01: null]]></system-out>
+      <system-err><![CDATA[02-12-2026T16:39:07 - [TEST_SUITE][INCOMPLETE] - 01_Basic Flow B01: null]]></system-err>
+   </testsuite>
+</testsuites>

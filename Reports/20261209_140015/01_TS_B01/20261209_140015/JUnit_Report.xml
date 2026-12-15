@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="01_TS_B01" time="84.863" tests="3" passed="3" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="01_TS_B01" tests="3" passed="3" failures="0" errors="0" incompleted="0" skipped="0" time="84.863" timestamp="2026-12-09T07:00:20.889Z" hostname="LENOVO LEGION - Pradipa" id="Test Suites/01_TS_B01" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261209_140015\\01_TS_B01\\20261209_140015"/>
+         <property name="logFiles" value="C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261209_140015\\01_TS_B01\\20261209_140015\\console0.log, C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261209_140015\\01_TS_B01\\20261209_140015\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="LENOVO LEGION - Pradipa"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.5.0"/>
+         <property name="browser" value="Chrome 158.0.8127.108"/>
+         <property name="userFullName" value="Hendra Pradipas"/>
+         <property name="hostAddress" value="172.24.118.247"/>
+         <property name="sessionId" value="bd56fa210208ec461a94e3dfa90cfdc9"/>
+         <property name="projectName" value="TC_B01_B02"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/B01_TS001_TC01_TampilTrenProfitDeskripsi" time="31.143" classname="Test Cases/B01_TS001_TC01_TampilTrenProfitDeskripsi" status="PASSED">
+         <system-out><![CDATA[09-12-2026T14:00:21 - [TEST_CASE][PASSED] - Test Cases/B01_TS001_TC01_TampilTrenProfitDeskripsi: Test Cases/B01_TS001_TC01_TampilTrenProfitDeskripsi
+
+09-12-2026T14:00:21 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+09-12-2026T14:00:21 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+09-12-2026T14:00:22 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+09-12-2026T14:00:24 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+09-12-2026T14:00:24 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-b.vercel.app/dashboard/login"): Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:00:28 - [MESSAGE][PASSED] - Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:00:28 - [TEST_STEP][PASSED] - setText(findTestObject("B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:00:29 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:00:29 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/input_"), "3yh95Wqd+N/Npeq2i/Z4bA=="): Text ****** has been set on object 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/input_'
+
+09-12-2026T14:00:29 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/input_'
+
+09-12-2026T14:00:29 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/button_MASUK")): Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:00:30 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:00:30 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/div_Masuk Modul")): Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/div_Masuk Modul' is clicked on
+
+09-12-2026T14:00:40 - [MESSAGE][WARNING] - Waiting for element timed out
+
+09-12-2026T14:00:40 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/div_Masuk Modul' is clicked on
+
+09-12-2026T14:00:40 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/a_Kinerja Penjualan")): Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/a_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:00:42 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/a_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:00:42 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:00:49 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:00:49 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+09-12-2026T14:00:52 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/B01_TS007_TC07_UbahRentangLast6Month" time="25.088" classname="Test Cases/B01_TS007_TC07_UbahRentangLast6Month" status="PASSED">
+         <system-out><![CDATA[09-12-2026T14:00:52 - [TEST_CASE][PASSED] - Test Cases/B01_TS007_TC07_UbahRentangLast6Month: Test Cases/B01_TS007_TC07_UbahRentangLast6Month
+
+09-12-2026T14:00:52 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+09-12-2026T14:00:52 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+09-12-2026T14:00:52 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+09-12-2026T14:00:52 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+09-12-2026T14:00:53 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+09-12-2026T14:00:53 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-b.vercel.app/dashboard/login"): Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:00:54 - [MESSAGE][PASSED] - Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:00:54 - [TEST_STEP][PASSED] - setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:00:55 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:00:55 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_"), "3yh95Wqd+N/Npeq2i/Z4bA=="): Text ****** has been set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_'
+
+09-12-2026T14:00:56 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_'
+
+09-12-2026T14:00:56 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_MASUK")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:00:56 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:00:56 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+09-12-2026T14:01:01 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+09-12-2026T14:01:01 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:01:03 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:01:03 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Per 3 Bulan")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Per 3 Bulan' is clicked on
+
+09-12-2026T14:01:07 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Per 3 Bulan' is clicked on
+
+09-12-2026T14:01:07 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Per 6 Bulan")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Per 6 Bulan' is clicked on
+
+09-12-2026T14:01:08 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Per 6 Bulan' is clicked on
+
+09-12-2026T14:01:08 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Per 6 Bulan_1")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Per 6 Bulan_1' is clicked on
+
+09-12-2026T14:01:08 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Per 6 Bulan_1' is clicked on
+
+09-12-2026T14:01:08 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Per Tahun")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Per Tahun' is clicked on
+
+09-12-2026T14:01:09 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Per Tahun' is clicked on
+
+09-12-2026T14:01:09 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/span_2026")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_2026' is clicked on
+
+09-12-2026T14:01:09 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_2026' is clicked on
+
+09-12-2026T14:01:09 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_2025")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_2025' is clicked on
+
+09-12-2026T14:01:10 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_2025' is clicked on
+
+09-12-2026T14:01:10 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/span_2026")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_2026' is clicked on
+
+09-12-2026T14:01:10 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_2026' is clicked on
+
+09-12-2026T14:01:10 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_2024")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_2024' is clicked on
+
+09-12-2026T14:01:11 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_2024' is clicked on
+
+09-12-2026T14:01:11 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/span_")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_' is clicked on
+
+09-12-2026T14:01:11 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_' is clicked on
+
+09-12-2026T14:01:11 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Per Bulan")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Per Bulan' is clicked on
+
+09-12-2026T14:01:12 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Per Bulan' is clicked on
+
+09-12-2026T14:01:12 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/span__1")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span__1' is clicked on
+
+09-12-2026T14:01:12 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span__1' is clicked on
+
+09-12-2026T14:01:12 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Rentang Tanggal")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Rentang Tanggal' is clicked on
+
+09-12-2026T14:01:13 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Rentang Tanggal' is clicked on
+
+09-12-2026T14:01:13 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-calendar-days h-4 w-4 shrink-0")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-calendar-days h-4 w-4 shrink-0' is clicked on
+
+09-12-2026T14:01:13 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-calendar-days h-4 w-4 shrink-0' is clicked on
+
+09-12-2026T14:01:13 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_sales-full-start-date")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_sales-full-start-date' is clicked on
+
+09-12-2026T14:01:14 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_sales-full-start-date' is clicked on
+
+09-12-2026T14:01:14 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+09-12-2026T14:01:17 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/B01_TS013_TC13_VerifikasiReadOnly" time="28.441" classname="Test Cases/B01_TS013_TC13_VerifikasiReadOnly" status="PASSED">
+         <system-out><![CDATA[09-12-2026T14:01:17 - [TEST_CASE][PASSED] - Test Cases/B01_TS013_TC13_VerifikasiReadOnly: Test Cases/B01_TS013_TC13_VerifikasiReadOnly
+
+09-12-2026T14:01:17 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+09-12-2026T14:01:17 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+09-12-2026T14:01:17 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+09-12-2026T14:01:17 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+09-12-2026T14:01:18 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+09-12-2026T14:01:18 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-b.vercel.app/dashboard/login"): Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:01:20 - [MESSAGE][PASSED] - Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:01:20 - [TEST_STEP][PASSED] - setText(findTestObject("B01_SalesPerformance/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B01_SalesPerformance/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:01:21 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B01_SalesPerformance/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:01:21 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("B01_SalesPerformance/Page_Andima MID/input_"), "3yh95Wqd+N/Npeq2i/Z4bA=="): Text ****** has been set on object 'Object Repository/B01_SalesPerformance/Page_Andima MID/input_'
+
+09-12-2026T14:01:21 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/B01_SalesPerformance/Page_Andima MID/input_'
+
+09-12-2026T14:01:21 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/button_MASUK")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:01:21 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:01:21 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/div_Masuk Modul")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/div_Masuk Modul' is clicked on
+
+09-12-2026T14:01:27 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/div_Masuk Modul' is clicked on
+
+09-12-2026T14:01:27 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/a_Kinerja Penjualan")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/a_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:01:29 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/a_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:01:29 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:01:34 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:01:34 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/circle_recharts-dot")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/circle_recharts-dot' is clicked on
+
+09-12-2026T14:01:34 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/circle_recharts-dot' is clicked on
+
+09-12-2026T14:01:34 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/Page_Andima MID/circle_recharts-dot")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/circle_recharts-dot' is double clicked on
+
+09-12-2026T14:01:35 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/circle_recharts-dot' is double clicked on
+
+09-12-2026T14:01:35 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:01:35 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:01:35 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:01:35 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:01:35 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:01:36 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:01:36 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:01:36 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:01:36 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:01:36 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:01:36 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:01:37 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:01:37 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:01:37 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:01:37 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:01:37 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:01:37 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:01:38 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:01:38 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:01:38 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:01:38 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:01:38 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:01:38 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:01:39 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:01:39 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt' is clicked on
+
+09-12-2026T14:01:39 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt' is clicked on
+
+09-12-2026T14:01:39 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt' is double clicked on
+
+09-12-2026T14:01:39 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt' is double clicked on
+
+09-12-2026T14:01:39 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/p_Rp 457 jt")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 457 jt' is clicked on
+
+09-12-2026T14:01:40 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 457 jt' is clicked on
+
+09-12-2026T14:01:40 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/Page_Andima MID/p_Rp 457 jt")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 457 jt' is double clicked on
+
+09-12-2026T14:01:40 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 457 jt' is double clicked on
+
+09-12-2026T14:01:40 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt_1")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt_1' is clicked on
+
+09-12-2026T14:01:40 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt_1' is clicked on
+
+09-12-2026T14:01:40 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt_1")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt_1' is double clicked on
+
+09-12-2026T14:01:41 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt_1' is double clicked on
+
+09-12-2026T14:01:41 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/button_Per 3 Bulan")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/button_Per 3 Bulan' is clicked on
+
+09-12-2026T14:01:41 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/button_Per 3 Bulan' is clicked on
+
+09-12-2026T14:01:41 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/button_Per 6 Bulan")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/button_Per 6 Bulan' is clicked on
+
+09-12-2026T14:01:41 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/button_Per 6 Bulan' is clicked on
+
+09-12-2026T14:01:41 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:01:42 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:01:42 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:01:42 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:01:42 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+09-12-2026T14:01:45 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[09-12-2026T14:00:20 - [TEST_SUITE][PASSED] - 01_TS_B01: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="03_Error flow B01" time="15.562" tests="1" passed="1" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="03_Error flow B01" tests="1" passed="1" failures="0" errors="0" incompleted="0" skipped="0" time="15.562" timestamp="2026-12-02T04:43:55.980Z" hostname="LENOVO LEGION - 192.168.0.188" id="Test Suites/03_Error flow B01" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261202_114352\\03_Error flow B01\\20261202_114352"/>
+         <property name="logFiles" value="C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261202_114352\\03_Error flow B01\\20261202_114352\\console0.log, C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261202_114352\\03_Error flow B01\\20261202_114352\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="LENOVO LEGION - 192.168.0.188"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.5.0"/>
+         <property name="browser" value="Chrome 158.0.8127.89"/>
+         <property name="userFullName" value="Hendra Pradipas"/>
+         <property name="hostAddress" value="192.168.0.188"/>
+         <property name="sessionId" value="0faf636e2178737d4f31a4fd6b738a9a"/>
+         <property name="projectName" value="TC_B01_B02"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/TS-B01-009" time="15.419" classname="Test Cases/TS-B01-009" status="PASSED">
+         <system-out><![CDATA[02-12-2026T11:43:56 - [TEST_CASE][PASSED] - Test Cases/TS-B01-009: Test Cases/TS-B01-009
+
+02-12-2026T11:43:56 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+02-12-2026T11:43:56 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+02-12-2026T11:43:56 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+02-12-2026T11:43:58 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+02-12-2026T11:43:58 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-b.vercel.app/dashboard/login"): Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+02-12-2026T11:43:59 - [MESSAGE][PASSED] - Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+02-12-2026T11:43:59 - [TEST_STEP][PASSED] - setText(findTestObject("B01_SalesPerformance/03_Error Flow/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B01_SalesPerformance/03_Error Flow/Page_Andima MID/input_nameandima.co.id'
+
+02-12-2026T11:44:00 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B01_SalesPerformance/03_Error Flow/Page_Andima MID/input_nameandima.co.id'
+
+02-12-2026T11:44:00 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("B01_SalesPerformance/03_Error Flow/Page_Andima MID/input_"), "3yh95Wqd+N9fUaEC9LLOsA=="): Text ****** has been set on object 'Object Repository/B01_SalesPerformance/03_Error Flow/Page_Andima MID/input_'
+
+02-12-2026T11:44:00 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/B01_SalesPerformance/03_Error Flow/Page_Andima MID/input_'
+
+02-12-2026T11:44:00 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/03_Error Flow/Page_Andima MID/button_MASUK")): Object: 'Object Repository/B01_SalesPerformance/03_Error Flow/Page_Andima MID/button_MASUK' is clicked on
+
+02-12-2026T11:44:00 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/03_Error Flow/Page_Andima MID/button_MASUK' is clicked on
+
+02-12-2026T11:44:00 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/03_Error Flow/Page_Andima MID/div_MIDManagement Information DashboardAnalisis")): Object: 'Object Repository/B01_SalesPerformance/03_Error Flow/Page_Andima MID/div_MIDManagement Information DashboardAnalisis' is clicked on
+
+02-12-2026T11:44:05 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/03_Error Flow/Page_Andima MID/div_MIDManagement Information DashboardAnalisis' is clicked on
+
+02-12-2026T11:44:05 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/03_Error Flow/Page_Andima MID/span_Kinerja Penjualan")): Object: 'Object Repository/B01_SalesPerformance/03_Error Flow/Page_Andima MID/span_Kinerja Penjualan' is clicked on
+
+02-12-2026T11:44:08 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/03_Error Flow/Page_Andima MID/span_Kinerja Penjualan' is clicked on
+
+02-12-2026T11:44:08 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/03_Error Flow/Page_Andima MID/button_Per 3 Bulan")): Object: 'Object Repository/B01_SalesPerformance/03_Error Flow/Page_Andima MID/button_Per 3 Bulan' is clicked on
+
+02-12-2026T11:44:09 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/03_Error Flow/Page_Andima MID/button_Per 3 Bulan' is clicked on
+
+02-12-2026T11:44:09 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/03_Error Flow/Page_Andima MID/button_Rentang Tanggal")): Object: 'Object Repository/B01_SalesPerformance/03_Error Flow/Page_Andima MID/button_Rentang Tanggal' is clicked on
+
+02-12-2026T11:44:09 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/03_Error Flow/Page_Andima MID/button_Rentang Tanggal' is clicked on
+
+02-12-2026T11:44:09 - [TEST_STEP][PASSED] - setText(findTestObject("B01_SalesPerformance/03_Error Flow/Page_Andima MID/input_Tanggal mulai grafik"), "2026-12-04"): Text '2026-12-04' is set on object 'Object Repository/B01_SalesPerformance/03_Error Flow/Page_Andima MID/input_Tanggal mulai grafik'
+
+02-12-2026T11:44:10 - [MESSAGE][PASSED] - Text '2026-12-04' is set on object 'Object Repository/B01_SalesPerformance/03_Error Flow/Page_Andima MID/input_Tanggal mulai grafik'
+
+02-12-2026T11:44:10 - [TEST_STEP][PASSED] - setText(findTestObject("B01_SalesPerformance/03_Error Flow/Page_Andima MID/input_Tanggal akhir grafik"), "2026-12-04"): Text '2026-12-04' is set on object 'Object Repository/B01_SalesPerformance/03_Error Flow/Page_Andima MID/input_Tanggal akhir grafik'
+
+02-12-2026T11:44:10 - [MESSAGE][PASSED] - Text '2026-12-04' is set on object 'Object Repository/B01_SalesPerformance/03_Error Flow/Page_Andima MID/input_Tanggal akhir grafik'
+
+02-12-2026T11:44:10 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/03_Error Flow/Page_Andima MID/p_Belum ada data grafik pada periode ini")): Object: 'Object Repository/B01_SalesPerformance/03_Error Flow/Page_Andima MID/p_Belum ada data grafik pada periode ini' is clicked on
+
+02-12-2026T11:44:11 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/03_Error Flow/Page_Andima MID/p_Belum ada data grafik pada periode ini' is clicked on
+
+02-12-2026T11:44:11 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/03_Error Flow/Page_Andima MID/div_Tren Kinerja PenjualanTotal laba laporan pen")): Object: 'Object Repository/B01_SalesPerformance/03_Error Flow/Page_Andima MID/div_Tren Kinerja PenjualanTotal laba laporan pen' is double clicked on
+
+02-12-2026T11:44:11 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/03_Error Flow/Page_Andima MID/div_Tren Kinerja PenjualanTotal laba laporan pen' is double clicked on]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[02-12-2026T11:43:55 - [TEST_SUITE][PASSED] - 03_Error flow B01: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

@@ -1,0 +1,3 @@
+Caught: java.io.FileNotFoundException: C:\Users\LENOVO LEGION\Katalon Studio\TC_B01_B02\Libs\S1202_24.groovy (C:\Users\LENOVO LEGION\Katalon Studio\TC_B01_B02\Libs\S1202_24.groovy)
+java.io.FileNotFoundException: C:\Users\LENOVO LEGION\Katalon Studio\TC_B01_B02\Libs\S1202_24.groovy (C:\Users\LENOVO LEGION\Katalon Studio\TC_B01_B02\Libs\S1202_24.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)

@@ -1,0 +1,24 @@
+2026-12-09 14:30:02.530 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\LENOVO LEGION\.katalon\packages\KS-11.5.0\configuration\org.eclipse.osgi\165\0\.cp\resources\logback\logback-execution.xml
+2026-12-09 14:30:02.535 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\Users\LENOVO LEGION\Katalon Studio\TC_B01_B02\Include\config\log.properties
+2026-12-09 14:30:03.501 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/01_TS_B01
+2026-12-09 14:30:03.682 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Hendra Pradipas
+2026-12-09 14:30:03.683 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = TC_B01_B02
+2026-12-09 14:30:03.684 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = LENOVO LEGION - Pradipa
+2026-12-09 14:30:03.686 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-09 14:30:03.687 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 10.33.241.232
+2026-12-09 14:30:03.687 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.5.0
+2026-12-09 14:30:03.986 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-09 14:30:03.987 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/B01_TS001_TC01_TampilTrenProfitDeskripsi
+2026-12-09 14:30:04.479 DEBUG B01_TS001_TC01_TampilTrenProfitDeskripsi - 1: openBrowser(null)
+2026-12-09 14:30:04.915 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-09 14:30:04.972 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-09 14:30:07.371 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = ead9de11057fccb006386281e1da7c10
+2026-12-09 14:30:07.372 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-09 14:30:07.373 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-09 14:30:07.374 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-09 14:30:07.382 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-09 14:30:07.428 DEBUG B01_TS001_TC01_TampilTrenProfitDeskripsi - 2: navigateToUrl("https://pisd-b.vercel.app/dashboard/login")
+2026-12-09 14:30:08.945 DEBUG B01_TS001_TC01_TampilTrenProfitDeskripsi - 3: setText(findTestObject("B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-09 14:30:10.200 DEBUG B01_TS001_TC01_TampilTrenProfitDeskripsi - 4: setText(findTestObject("B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/input_"), password)
+2026-12-09 14:30:11.008 DEBUG B01_TS001_TC01_TampilTrenProfitDeskripsi - 5: click(findTestObject("B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/button_MASUK"))
+2026-12-09 14:30:11.435 DEBUG B01_TS001_TC01_TampilTrenProfitDeskripsi - 6: click(findTestObject("B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/div_Masuk Modul"))

@@ -1,0 +1,35 @@
+2026-12-02 11:40:27.739 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\LENOVO LEGION\.katalon\packages\KS-11.5.0\configuration\org.eclipse.osgi\165\0\.cp\resources\logback\logback-execution.xml
+2026-12-02 11:40:27.742 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\Users\LENOVO LEGION\Katalon Studio\TC_B01_B02\Include\config\log.properties
+2026-12-02 11:40:28.248 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/03_Error flow B01
+2026-12-02 11:40:28.319 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Hendra Pradipas
+2026-12-02 11:40:28.319 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = TC_B01_B02
+2026-12-02 11:40:28.320 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = LENOVO LEGION - 192.168.0.188
+2026-12-02 11:40:28.320 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-02 11:40:28.321 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.0.188
+2026-12-02 11:40:28.321 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.5.0
+2026-12-02 11:40:28.435 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-02 11:40:28.435 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/TS-B01-009
+2026-12-02 11:40:28.691 DEBUG testcase.TS-B01-009                      - 1: openBrowser(null)
+2026-12-02 11:40:28.960 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-02 11:40:28.989 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-02 11:40:30.427 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = c7e781af420af79bd201a16b301924f2
+2026-12-02 11:40:30.427 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-02 11:40:30.427 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-02 11:40:30.428 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-02 11:40:30.433 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-02 11:40:30.473 DEBUG testcase.TS-B01-009                      - 2: navigateToUrl("https://pisd-b.vercel.app/dashboard/login")
+2026-12-02 11:40:30.900 DEBUG testcase.TS-B01-009                      - 3: setText(findTestObject("B01_SalesPerformance/03_Error Flow/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-02 11:40:31.816 DEBUG testcase.TS-B01-009                      - 4: setEncryptedText(findTestObject("B01_SalesPerformance/03_Error Flow/Page_Andima MID/input_"), "3yh95Wqd+N9fUaEC9LLOsA==")
+2026-12-02 11:40:32.136 DEBUG testcase.TS-B01-009                      - 5: click(findTestObject("B01_SalesPerformance/03_Error Flow/Page_Andima MID/button_MASUK"))
+2026-12-02 11:40:32.438 DEBUG testcase.TS-B01-009                      - 6: click(findTestObject("B01_SalesPerformance/03_Error Flow/Page_Andima MID/div_MIDManagement Information DashboardAnalisis"))
+2026-12-02 11:40:37.023 DEBUG testcase.TS-B01-009                      - 7: click(findTestObject("B01_SalesPerformance/03_Error Flow/Page_Andima MID/span_Kinerja Penjualan"))
+2026-12-02 11:40:40.158 DEBUG testcase.TS-B01-009                      - 8: click(findTestObject("B01_SalesPerformance/03_Error Flow/Page_Andima MID/button_Per 3 Bulan"))
+2026-12-02 11:40:40.956 DEBUG testcase.TS-B01-009                      - 9: click(findTestObject("B01_SalesPerformance/03_Error Flow/Page_Andima MID/button_Rentang Tanggal"))
+2026-12-02 11:40:41.460 DEBUG testcase.TS-B01-009                      - 10: setText(findTestObject("B01_SalesPerformance/03_Error Flow/Page_Andima MID/input_Tanggal mulai grafik"), "2026-12-04")
+2026-12-02 11:40:42.230 DEBUG testcase.TS-B01-009                      - 11: setText(findTestObject("B01_SalesPerformance/03_Error Flow/Page_Andima MID/input_Tanggal akhir grafik"), "2026-12-04")
+2026-12-02 11:40:42.789 DEBUG testcase.TS-B01-009                      - 12: click(findTestObject("B01_SalesPerformance/03_Error Flow/Page_Andima MID/p_Belum ada data grafik pada periode ini"))
+2026-12-02 11:40:43.067 DEBUG testcase.TS-B01-009                      - 13: doubleClick(findTestObject("B01_SalesPerformance/03_Error Flow/Page_Andima MID/div_Tren Kinerja PenjualanTotal laba laporan pen"))
+2026-12-02 11:40:43.461 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/TS-B01-009
+2026-12-02 11:40:43.667 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-02 11:40:43.667 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/03_Error flow B01
+2026-12-02 11:40:43.667 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

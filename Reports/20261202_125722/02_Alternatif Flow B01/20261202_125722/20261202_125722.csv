@@ -1,0 +1,98 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+02_Alternatif Flow B01,Chrome 158.0.8127.89,,,02-12-2026 12:57:25,02-12-2026 12:59:25,1m - 59.977s,FAILED
+,,,,,,,
+Test Cases/TS-B01-007,Chrome 158.0.8127.89,,,02-12-2026 12:57:26,02-12-2026 12:57:50,23.873s,PASSED
+openBrowser(null),Chrome 158.0.8127.89,,,02-12-2026 12:57:26,02-12-2026 12:57:28,1.864s,PASSED
+"navigateToUrl(""https://pisd-b.vercel.app/dashboard/sales-performance"")",Chrome 158.0.8127.89,,,02-12-2026 12:57:28,02-12-2026 12:57:29,0.664s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/label_Email""))",Chrome 158.0.8127.89,,,02-12-2026 12:57:29,02-12-2026 12:57:29,0.670s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.89,,,02-12-2026 12:57:29,02-12-2026 12:57:30,0.678s,PASSED
+"setEncryptedText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_""), ""3yh95Wqd+N9fUaEC9LLOsA=="")",Chrome 158.0.8127.89,,,02-12-2026 12:57:30,02-12-2026 12:57:30,0.357s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_MASUK""))",Chrome 158.0.8127.89,,,02-12-2026 12:57:30,02-12-2026 12:57:31,0.339s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/p_Analisis performa bisnis menyeluruh, profit pe""))",Chrome 158.0.8127.89,,,02-12-2026 12:57:31,02-12-2026 12:57:37,6.270s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/span_Kinerja Penjualan""))",Chrome 158.0.8127.89,,,02-12-2026 12:57:37,02-12-2026 12:57:47,10.024s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_Per 3 Bulan""))",Chrome 158.0.8127.89,,,02-12-2026 12:57:47,02-12-2026 12:57:49,2.149s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_Per 6 Bulan""))",Chrome 158.0.8127.89,,,02-12-2026 12:57:49,02-12-2026 12:57:50,0.520s,PASSED
+,,,,,,,
+Test Cases/TS-B01-010,Chrome 158.0.8127.89,,,02-12-2026 12:57:50,02-12-2026 12:58:08,18.397s,PASSED
+openBrowser(null),Chrome 158.0.8127.89,,,02-12-2026 12:57:50,02-12-2026 12:57:51,1.164s,PASSED
+"navigateToUrl(""https://pisd-b.vercel.app/dashboard/sales-performance"")",Chrome 158.0.8127.89,,,02-12-2026 12:57:51,02-12-2026 12:57:52,0.875s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_nameandima.co.id""))",Chrome 158.0.8127.89,,,02-12-2026 12:57:52,02-12-2026 12:57:52,0.762s,PASSED
+"rightClick(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_nameandima.co.id""))",Chrome 158.0.8127.89,,,02-12-2026 12:57:52,02-12-2026 12:57:53,0.417s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.89,,,02-12-2026 12:57:53,02-12-2026 12:57:53,0.615s,PASSED
+"setEncryptedText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_""), ""3yh95Wqd+N9fUaEC9LLOsA=="")",Chrome 158.0.8127.89,,,02-12-2026 12:57:53,02-12-2026 12:57:54,0.324s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_MASUK""))",Chrome 158.0.8127.89,,,02-12-2026 12:57:54,02-12-2026 12:57:54,0.293s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/p_Analisis performa bisnis menyeluruh, profit pe""))",Chrome 158.0.8127.89,,,02-12-2026 12:57:54,02-12-2026 12:58:01,6.503s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/span_Kinerja Penjualan""))",Chrome 158.0.8127.89,,,02-12-2026 12:58:01,02-12-2026 12:58:04,3.034s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_Per 3 Bulan""))",Chrome 158.0.8127.89,,,02-12-2026 12:58:04,02-12-2026 12:58:05,1.227s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_Rentang Tanggal""))",Chrome 158.0.8127.89,,,02-12-2026 12:58:05,02-12-2026 12:58:05,0.627s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_Tanggal mulai grafik""), ""2026-07-02"")",Chrome 158.0.8127.89,,,02-12-2026 12:58:05,02-12-2026 12:58:06,0.773s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_Tanggal akhir grafik""), ""2026-07-31"")",Chrome 158.0.8127.89,,,02-12-2026 12:58:06,02-12-2026 12:58:07,0.603s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_Tanggal mulai grafik""), ""2026-07-01"")",Chrome 158.0.8127.89,,,02-12-2026 12:58:07,02-12-2026 12:58:07,0.601s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/div_Profit (dalam juta rupiah)Total Laba""))",Chrome 158.0.8127.89,,,02-12-2026 12:58:07,02-12-2026 12:58:08,0.502s,PASSED
+,,,,,,,
+Test Cases/TS-B01-015,Chrome 158.0.8127.89,,,02-12-2026 12:58:08,02-12-2026 12:58:33,24.954s,FAILED
+openBrowser(null),Chrome 158.0.8127.89,,,02-12-2026 12:58:08,02-12-2026 12:58:09,1.078s,PASSED
+"navigateToUrl(""https://pisd-b.vercel.app/dashboard/login"")",Chrome 158.0.8127.89,,,02-12-2026 12:58:09,02-12-2026 12:58:10,0.563s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.89,,,02-12-2026 12:58:10,02-12-2026 12:58:11,1.130s,PASSED
+"setEncryptedText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_""), ""3yh95Wqd+N9fUaEC9LLOsA=="")",Chrome 158.0.8127.89,,,02-12-2026 12:58:11,02-12-2026 12:58:11,0.324s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_MASUK""))",Chrome 158.0.8127.89,,,02-12-2026 12:58:11,02-12-2026 12:58:11,0.356s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/p_Analisis performa bisnis menyeluruh, profit pe""))",Chrome 158.0.8127.89,,,02-12-2026 12:58:11,02-12-2026 12:58:15,3.909s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/span_Kinerja Penjualan""))",Chrome 158.0.8127.89,,,02-12-2026 12:58:15,02-12-2026 12:58:19,3.896s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_Per 3 Bulan""))",Chrome 158.0.8127.89,,,02-12-2026 12:58:19,02-12-2026 12:58:20,1.134s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_Per Tahun""))",Chrome 158.0.8127.89,,,02-12-2026 12:58:20,02-12-2026 12:58:21,0.521s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_Tahun grafik sales performance""))",Chrome 158.0.8127.89,,,02-12-2026 12:58:21,02-12-2026 12:58:21,0.543s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_2025""))",Chrome 158.0.8127.89,,,02-12-2026 12:58:21,02-12-2026 12:58:22,0.527s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_Tahun grafik sales performance""))",Chrome 158.0.8127.89,,,02-12-2026 12:58:22,02-12-2026 12:58:23,0.504s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_2024""))",Chrome 158.0.8127.89,,,02-12-2026 12:58:23,02-12-2026 12:58:33,10.383s,FAILED
+,,,,,,,
+Test Cases/TS-B01-016,Chrome 158.0.8127.89,,,02-12-2026 12:58:33,02-12-2026 12:58:49,15.714s,PASSED
+openBrowser(null),Chrome 158.0.8127.89,,,02-12-2026 12:58:33,02-12-2026 12:58:34,0.966s,PASSED
+"navigateToUrl(""https://pisd-b.vercel.app/dashboard/login"")",Chrome 158.0.8127.89,,,02-12-2026 12:58:34,02-12-2026 12:58:34,0.493s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.89,,,02-12-2026 12:58:34,02-12-2026 12:58:35,0.955s,PASSED
+"setEncryptedText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_""), ""3yh95Wqd+N9fUaEC9LLOsA=="")",Chrome 158.0.8127.89,,,02-12-2026 12:58:35,02-12-2026 12:58:36,0.321s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_MASUK""))",Chrome 158.0.8127.89,,,02-12-2026 12:58:36,02-12-2026 12:58:36,0.293s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/p_Analisis performa bisnis menyeluruh, profit pe""))",Chrome 158.0.8127.89,,,02-12-2026 12:58:36,02-12-2026 12:58:40,3.881s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/span_Kinerja Penjualan""))",Chrome 158.0.8127.89,,,02-12-2026 12:58:40,02-12-2026 12:58:44,4.316s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_Per 3 Bulan""))",Chrome 158.0.8127.89,,,02-12-2026 12:58:44,02-12-2026 12:58:45,0.773s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_Per Bulan""))",Chrome 158.0.8127.89,,,02-12-2026 12:58:45,02-12-2026 12:58:45,0.547s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_text-sm rounded-lg h-10 bg-slate-50 font-s""), ""2026-06"")",Chrome 158.0.8127.89,,,02-12-2026 12:58:45,02-12-2026 12:58:46,0.817s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_text-sm rounded-lg h-10 bg-slate-50 font-s""), ""2026-07"")",Chrome 158.0.8127.89,,,02-12-2026 12:58:46,02-12-2026 12:58:47,0.553s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_text-sm rounded-lg h-10 bg-slate-50 font-s""), ""2026-08"")",Chrome 158.0.8127.89,,,02-12-2026 12:58:47,02-12-2026 12:58:47,0.567s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_text-sm rounded-lg h-10 bg-slate-50 font-s""), ""2026-11"")",Chrome 158.0.8127.89,,,02-12-2026 12:58:47,02-12-2026 12:58:48,0.594s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_text-sm rounded-lg h-10 bg-slate-50 font-s""), ""2026-10"")",Chrome 158.0.8127.89,,,02-12-2026 12:58:48,02-12-2026 12:58:49,0.575s,PASSED
+,,,,,,,
+Test Cases/TS-B01-017,Chrome 158.0.8127.89,,,02-12-2026 12:58:49,02-12-2026 12:59:08,18.924s,PASSED
+openBrowser(null),Chrome 158.0.8127.89,,,02-12-2026 12:58:49,02-12-2026 12:58:50,1.486s,PASSED
+"navigateToUrl(""https://pisd-b.vercel.app/dashboard/login"")",Chrome 158.0.8127.89,,,02-12-2026 12:58:50,02-12-2026 12:58:51,1.169s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.89,,,02-12-2026 12:58:51,02-12-2026 12:58:53,1.248s,PASSED
+"setEncryptedText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_""), ""3yh95Wqd+N9fUaEC9LLOsA=="")",Chrome 158.0.8127.89,,,02-12-2026 12:58:53,02-12-2026 12:58:53,0.445s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_MASUK""))",Chrome 158.0.8127.89,,,02-12-2026 12:58:53,02-12-2026 12:58:54,0.984s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/p_Analisis performa bisnis menyeluruh, profit pe""))",Chrome 158.0.8127.89,,,02-12-2026 12:58:54,02-12-2026 12:58:59,4.987s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/a_Kinerja Penjualan""))",Chrome 158.0.8127.89,,,02-12-2026 12:58:59,02-12-2026 12:59:02,3.435s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_Per 3 Bulan""))",Chrome 158.0.8127.89,,,02-12-2026 12:59:02,02-12-2026 12:59:03,0.844s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_Rentang Tanggal""))",Chrome 158.0.8127.89,,,02-12-2026 12:59:03,02-12-2026 12:59:04,0.510s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_Tanggal mulai grafik""), ""2026-06-01"")",Chrome 158.0.8127.89,,,02-12-2026 12:59:04,02-12-2026 12:59:05,0.836s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_Tanggal akhir grafik""), ""2026-12-31"")",Chrome 158.0.8127.89,,,02-12-2026 12:59:05,02-12-2026 12:59:05,0.599s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/span_""))",Chrome 158.0.8127.89,,,02-12-2026 12:59:05,02-12-2026 12:59:06,0.865s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_Rentang Tanggal""))",Chrome 158.0.8127.89,,,02-12-2026 12:59:06,02-12-2026 12:59:07,0.497s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_Tanggal akhir grafik""), ""2026-08-31"")",Chrome 158.0.8127.89,,,02-12-2026 12:59:07,02-12-2026 12:59:07,0.618s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/div_h-full rounded bg-blue-600""))",Chrome 158.0.8127.89,,,02-12-2026 12:59:07,02-12-2026 12:59:08,0.338s,PASSED
+,,,,,,,
+Test Cases/TS-B01-018 K,Chrome 158.0.8127.89,,,02-12-2026 12:59:08,02-12-2026 12:59:25,17.479s,PASSED
+openBrowser(null),Chrome 158.0.8127.89,,,02-12-2026 12:59:08,02-12-2026 12:59:09,1.450s,PASSED
+"navigateToUrl(""https://pisd-b.vercel.app/dashboard/login"")",Chrome 158.0.8127.89,,,02-12-2026 12:59:09,02-12-2026 12:59:10,0.640s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.89,,,02-12-2026 12:59:10,02-12-2026 12:59:11,1.088s,PASSED
+"setEncryptedText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_""), ""3yh95Wqd+N9fUaEC9LLOsA=="")",Chrome 158.0.8127.89,,,02-12-2026 12:59:11,02-12-2026 12:59:11,0.336s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_MASUK""))",Chrome 158.0.8127.89,,,02-12-2026 12:59:11,02-12-2026 12:59:11,0.309s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/div_MIDManagement Information DashboardAnalisis""))",Chrome 158.0.8127.89,,,02-12-2026 12:59:11,02-12-2026 12:59:15,3.891s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/span_Kinerja Penjualan""))",Chrome 158.0.8127.89,,,02-12-2026 12:59:15,02-12-2026 12:59:19,4.096s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_Per 3 Bulan""))",Chrome 158.0.8127.89,,,02-12-2026 12:59:19,02-12-2026 12:59:20,0.723s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_Rentang Tanggal""))",Chrome 158.0.8127.89,,,02-12-2026 12:59:20,02-12-2026 12:59:21,0.525s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_Tanggal mulai grafik""), ""2026-06-01"")",Chrome 158.0.8127.89,,,02-12-2026 12:59:21,02-12-2026 12:59:22,0.821s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/p_sales-range-message""))",Chrome 158.0.8127.89,,,02-12-2026 12:59:22,02-12-2026 12:59:22,0.446s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/span_""))",Chrome 158.0.8127.89,,,02-12-2026 12:59:22,02-12-2026 12:59:22,0.308s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_Per Bulan""))",Chrome 158.0.8127.89,,,02-12-2026 12:59:22,02-12-2026 12:59:23,0.543s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/div_Tren Kinerja PenjualanTotal laba laporan pen""))",Chrome 158.0.8127.89,,,02-12-2026 12:59:23,02-12-2026 12:59:23,0.536s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_Per Bulan_1""))",Chrome 158.0.8127.89,,,02-12-2026 12:59:23,02-12-2026 12:59:24,0.317s,PASSED
+"click(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/button_Rentang Tanggal""))",Chrome 158.0.8127.89,,,02-12-2026 12:59:24,02-12-2026 12:59:24,0.509s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/02_Alternative_Flow/Page_Andima MID/input_Tanggal akhir grafik""), ""2026-06-01"")",Chrome 158.0.8127.89,,,02-12-2026 12:59:24,02-12-2026 12:59:25,0.839s,PASSED

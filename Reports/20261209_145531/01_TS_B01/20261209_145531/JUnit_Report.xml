@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="01_TS_B01" time="76.699" tests="3" passed="2" failures="1" errors="0" incompleted="0" skipped="0">
+   <testsuite name="01_TS_B01" tests="3" passed="2" failures="1" errors="0" incompleted="0" skipped="0" time="76.699" timestamp="2026-12-09T07:55:37.792Z" hostname="LENOVO LEGION - Pradipa" id="Test Suites/01_TS_B01" status="FAILED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261209_145531\\01_TS_B01\\20261209_145531"/>
+         <property name="logFiles" value="C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261209_145531\\01_TS_B01\\20261209_145531\\console0.log, C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261209_145531\\01_TS_B01\\20261209_145531\\execution0.log"/>
+         <property name="attachments" value="C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261209_145531\\01_TS_B01\\20261209_145531\\1796802962355.png"/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="LENOVO LEGION - Pradipa"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.5.0"/>
+         <property name="browser" value="Chrome 158.0.8127.108"/>
+         <property name="userFullName" value="Hendra Pradipas"/>
+         <property name="hostAddress" value="172.24.118.247"/>
+         <property name="sessionId" value="b51f9e4ff1b544ba366c1f1ce7af107a"/>
+         <property name="projectName" value="TC_B01_B02"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/B01_TS001_TC01_TampilTrenProfitDeskripsi" time="24.438" classname="Test Cases/B01_TS001_TC01_TampilTrenProfitDeskripsi" status="FAILED">
+         <failure type="FAILED" message="Test Cases/B01_TS001_TC01_TampilTrenProfitDeskripsi FAILED.&#xa;Reason:&#xa;com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j'&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)&#xa;	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)&#xa;	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)&#xa;	at B01_TS001_TC01_TampilTrenProfitDeskripsi.run(B01_TS001_TC01_TampilTrenProfitDeskripsi:35)&#xa;	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)&#xa;	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)&#xa;	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)&#xa;	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)&#xa;	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)&#xa;	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)&#xa;	at S1209_19.run(S1209_19.groovy:41)&#xa;	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)&#xa;Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' located by 'By.xpath: //*[@class and contains(concat(' ', normalize-space(@class), ' '), ' recharts-surface ')]' not found&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:199)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:97)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:80)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:75)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:49)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)&#xa;	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)&#xa;	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:112)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)&#xa;	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)&#xa;	at jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)&#xa;	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)&#xa;	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)&#xa;	... 19 more&#xa;"/>
+         <system-out><![CDATA[09-12-2026T14:55:38 - [TEST_CASE][FAILED] - Test Cases/B01_TS001_TC01_TampilTrenProfitDeskripsi: Test Cases/B01_TS001_TC01_TampilTrenProfitDeskripsi FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at B01_TS001_TC01_TampilTrenProfitDeskripsi.run(B01_TS001_TC01_TampilTrenProfitDeskripsi:35)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)
+	at S1209_19.run(S1209_19.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' located by 'By.xpath: //*[@class and contains(concat(' ', normalize-space(@class), ' '), ' recharts-surface ')]' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:199)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:97)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:80)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:75)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:49)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:112)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 19 more
+
+
+09-12-2026T14:55:38 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+09-12-2026T14:55:39 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+09-12-2026T14:55:39 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+09-12-2026T14:55:41 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+09-12-2026T14:55:41 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-b.vercel.app/dashboard/login"): Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:55:42 - [MESSAGE][PASSED] - Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:55:42 - [TEST_STEP][PASSED] - setText(findTestObject("B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:55:43 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:55:43 - [TEST_STEP][PASSED] - setText(findTestObject("B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/input_"), password): Text 'louisaw1234!1' is set on object 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/input_'
+
+09-12-2026T14:55:44 - [MESSAGE][PASSED] - Text 'louisaw1234!1' is set on object 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/input_'
+
+09-12-2026T14:55:44 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/button_MASUK")): Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:55:44 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:55:44 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/div_Masuk Modul")): Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/div_Masuk Modul' is clicked on
+
+09-12-2026T14:55:50 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/div_Masuk Modul' is clicked on
+
+09-12-2026T14:55:50 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/a_Kinerja Penjualan")): Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/a_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:55:52 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/a_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:55:52 - [TEST_STEP][FAILED] - click(findTestObject("B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Unable to click on object 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at B01_TS001_TC01_TampilTrenProfitDeskripsi.run(B01_TS001_TC01_TampilTrenProfitDeskripsi:35)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)
+	at S1209_19.run(S1209_19.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' located by 'By.xpath: //*[@class and contains(concat(' ', normalize-space(@class), ' '), ' recharts-surface ')]' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:199)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:97)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:80)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:75)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:49)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:112)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at Script1796785775546.run(Script1796785775546.groovy:35)
+	... 13 more
+)
+
+09-12-2026T14:56:02 - [MESSAGE][FAILED] - Unable to click on object 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at B01_TS001_TC01_TampilTrenProfitDeskripsi.run(B01_TS001_TC01_TampilTrenProfitDeskripsi:35)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)
+	at S1209_19.run(S1209_19.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' located by 'By.xpath: //*[@class and contains(concat(' ', normalize-space(@class), ' '), ' recharts-surface ')]' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:199)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:97)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:80)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:75)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:49)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:112)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at Script1796785775546.run(Script1796785775546.groovy:35)
+	... 13 more
+)
+[[ATTACHMENT|C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261209_145531\\01_TS_B01\\20261209_145531\\1796802962355.png]]]]></system-out>
+         <system-err><![CDATA[09-12-2026T14:55:38 - [TEST_CASE][FAILED] - Test Cases/B01_TS001_TC01_TampilTrenProfitDeskripsi: Test Cases/B01_TS001_TC01_TampilTrenProfitDeskripsi FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at B01_TS001_TC01_TampilTrenProfitDeskripsi.run(B01_TS001_TC01_TampilTrenProfitDeskripsi:35)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)
+	at S1209_19.run(S1209_19.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/B01_SalesPerformance/01_Basic_Flow/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' located by 'By.xpath: //*[@class and contains(concat(' ', normalize-space(@class), ' '), ' recharts-surface ')]' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:199)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:97)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:80)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:75)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:49)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:112)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 19 more]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/B01_TS007_TC07_UbahRentangLast6Month" time="24.038" classname="Test Cases/B01_TS007_TC07_UbahRentangLast6Month" status="PASSED">
+         <system-out><![CDATA[09-12-2026T14:56:02 - [TEST_CASE][PASSED] - Test Cases/B01_TS007_TC07_UbahRentangLast6Month: Test Cases/B01_TS007_TC07_UbahRentangLast6Month
+
+09-12-2026T14:56:02 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+09-12-2026T14:56:02 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+09-12-2026T14:56:02 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+09-12-2026T14:56:02 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+09-12-2026T14:56:04 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+09-12-2026T14:56:04 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-b.vercel.app/dashboard/login"): Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:56:05 - [MESSAGE][PASSED] - Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:56:05 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/form_EmailKata SandiMASUKLupa kata sandi")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/form_EmailKata SandiMASUKLupa kata sandi' is clicked on
+
+09-12-2026T14:56:06 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/form_EmailKata SandiMASUKLupa kata sandi' is clicked on
+
+09-12-2026T14:56:06 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id' is clicked on
+
+09-12-2026T14:56:06 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id' is clicked on
+
+09-12-2026T14:56:06 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/form_EmailKata SandiMASUKLupa kata sandi")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/form_EmailKata SandiMASUKLupa kata sandi' is clicked on
+
+09-12-2026T14:56:06 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/form_EmailKata SandiMASUKLupa kata sandi' is clicked on
+
+09-12-2026T14:56:06 - [TEST_STEP][PASSED] - setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:56:07 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:56:07 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_"), "3yh95Wqd+N/Npeq2i/Z4bA=="): Text ****** has been set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_'
+
+09-12-2026T14:56:08 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_'
+
+09-12-2026T14:56:08 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_MASUK")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:56:08 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:56:08 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/h3_Management Information Dashboard")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/h3_Management Information Dashboard' is clicked on
+
+09-12-2026T14:56:13 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/h3_Management Information Dashboard' is clicked on
+
+09-12-2026T14:56:13 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:56:15 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:56:15 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Per 3 Bulan")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Per 3 Bulan' is clicked on
+
+09-12-2026T14:56:20 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Per 3 Bulan' is clicked on
+
+09-12-2026T14:56:20 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Per 6 Bulan")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Per 6 Bulan' is clicked on
+
+09-12-2026T14:56:20 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Per 6 Bulan' is clicked on
+
+09-12-2026T14:56:20 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Per 3 Bulan")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Per 3 Bulan' is clicked on
+
+09-12-2026T14:56:21 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Per 3 Bulan' is clicked on
+
+09-12-2026T14:56:21 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Per Tahun")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Per Tahun' is clicked on
+
+09-12-2026T14:56:22 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Per Tahun' is clicked on
+
+09-12-2026T14:56:22 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/span_2026")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_2026' is clicked on
+
+09-12-2026T14:56:22 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_2026' is clicked on
+
+09-12-2026T14:56:22 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_2025")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_2025' is clicked on
+
+09-12-2026T14:56:23 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_2025' is clicked on
+
+09-12-2026T14:56:23 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/span_2026")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_2026' is clicked on
+
+09-12-2026T14:56:23 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_2026' is clicked on
+
+09-12-2026T14:56:23 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_2024")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_2024' is clicked on
+
+09-12-2026T14:56:24 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_2024' is clicked on
+
+09-12-2026T14:56:24 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Per Tahun_1")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Per Tahun_1' is clicked on
+
+09-12-2026T14:56:24 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Per Tahun_1' is clicked on
+
+09-12-2026T14:56:24 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Per Bulan")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Per Bulan' is clicked on
+
+09-12-2026T14:56:25 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Per Bulan' is clicked on
+
+09-12-2026T14:56:25 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/span_")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_' is clicked on
+
+09-12-2026T14:56:25 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_' is clicked on
+
+09-12-2026T14:56:25 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Rentang Tanggal")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Rentang Tanggal' is clicked on
+
+09-12-2026T14:56:26 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Rentang Tanggal' is clicked on]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/B01_TS013_TC13_VerifikasiReadOnly" time="27.969" classname="Test Cases/B01_TS013_TC13_VerifikasiReadOnly" status="PASSED">
+         <system-out><![CDATA[09-12-2026T14:56:26 - [TEST_CASE][PASSED] - Test Cases/B01_TS013_TC13_VerifikasiReadOnly: Test Cases/B01_TS013_TC13_VerifikasiReadOnly
+
+09-12-2026T14:56:26 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+09-12-2026T14:56:26 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+09-12-2026T14:56:26 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+09-12-2026T14:56:26 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+09-12-2026T14:56:28 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+09-12-2026T14:56:28 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-b.vercel.app/dashboard/login"): Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:56:28 - [MESSAGE][PASSED] - Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:56:28 - [TEST_STEP][PASSED] - setText(findTestObject("B01_SalesPerformance/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B01_SalesPerformance/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:56:29 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B01_SalesPerformance/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:56:29 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("B01_SalesPerformance/Page_Andima MID/input_"), "3yh95Wqd+N/Npeq2i/Z4bA=="): Text ****** has been set on object 'Object Repository/B01_SalesPerformance/Page_Andima MID/input_'
+
+09-12-2026T14:56:30 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/B01_SalesPerformance/Page_Andima MID/input_'
+
+09-12-2026T14:56:30 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/button_MASUK")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:56:30 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:56:30 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/div_Masuk Modul")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/div_Masuk Modul' is clicked on
+
+09-12-2026T14:56:36 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/div_Masuk Modul' is clicked on
+
+09-12-2026T14:56:36 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/a_Kinerja Penjualan")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/a_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:56:37 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/a_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:56:37 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:56:41 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:56:41 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/circle_recharts-dot")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/circle_recharts-dot' is clicked on
+
+09-12-2026T14:56:42 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/circle_recharts-dot' is clicked on
+
+09-12-2026T14:56:42 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/Page_Andima MID/circle_recharts-dot")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/circle_recharts-dot' is double clicked on
+
+09-12-2026T14:56:42 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/circle_recharts-dot' is double clicked on
+
+09-12-2026T14:56:42 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:56:43 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:56:43 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:56:43 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:56:43 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:56:43 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:56:43 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:56:44 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:56:44 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:56:44 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:56:44 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:56:45 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:56:45 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:56:45 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:56:45 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:56:45 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:56:45 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:56:46 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:56:46 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:56:46 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:56:46 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:56:46 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:56:46 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:56:47 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:56:47 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt' is clicked on
+
+09-12-2026T14:56:47 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt' is clicked on
+
+09-12-2026T14:56:47 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt' is double clicked on
+
+09-12-2026T14:56:48 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt' is double clicked on
+
+09-12-2026T14:56:48 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/p_Rp 457 jt")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 457 jt' is clicked on
+
+09-12-2026T14:56:48 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 457 jt' is clicked on
+
+09-12-2026T14:56:48 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/Page_Andima MID/p_Rp 457 jt")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 457 jt' is double clicked on
+
+09-12-2026T14:56:48 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 457 jt' is double clicked on
+
+09-12-2026T14:56:48 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt_1")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt_1' is clicked on
+
+09-12-2026T14:56:49 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt_1' is clicked on
+
+09-12-2026T14:56:49 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt_1")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt_1' is double clicked on
+
+09-12-2026T14:56:49 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/p_Rp 224,2 jt_1' is double clicked on
+
+09-12-2026T14:56:49 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/button_Per 3 Bulan")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/button_Per 3 Bulan' is clicked on
+
+09-12-2026T14:56:49 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/button_Per 3 Bulan' is clicked on
+
+09-12-2026T14:56:49 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/button_Per 6 Bulan")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/button_Per 6 Bulan' is clicked on
+
+09-12-2026T14:56:50 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/button_Per 6 Bulan' is clicked on
+
+09-12-2026T14:56:50 - [TEST_STEP][PASSED] - click(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:56:51 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is clicked on
+
+09-12-2026T14:56:51 - [TEST_STEP][PASSED] - doubleClick(findTestObject("B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j")): Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:56:51 - [MESSAGE][PASSED] - Object: 'Object Repository/B01_SalesPerformance/Page_Andima MID/svg_Jun 2026Jul 2026Agu 2026Rp0 jtRp60 jtRp120 j' is double clicked on
+
+09-12-2026T14:56:51 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+09-12-2026T14:56:54 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[09-12-2026T14:55:37 - [TEST_SUITE][FAILED] - 01_TS_B01: null]]></system-out>
+      <system-err><![CDATA[09-12-2026T14:55:37 - [TEST_SUITE][FAILED] - 01_TS_B01: null]]></system-err>
+   </testsuite>
+</testsuites>

@@ -1,0 +1,25 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+01_Basic Flow B01,Chrome 158.0.8127.108,,,07-12-2026 16:03:23,07-12-2026 16:04:26,1m - 3.359s,FAILED
+,,,,,,,
+Test Cases/TS-B01-001,Chrome 158.0.8127.108,"Line chart tampil, sumbu X dan Y benar, Description tampil",,07-12-2026 16:03:23,07-12-2026 16:03:57,33.877s,FAILED
+openBrowser(null),Chrome 158.0.8127.108,,,07-12-2026 16:03:24,07-12-2026 16:03:27,3.469s,PASSED
+"navigateToUrl(""https://pisd-b.vercel.app/dashboard/sales-performance"")",Chrome 158.0.8127.108,,,07-12-2026 16:03:27,07-12-2026 16:03:29,2.013s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/01_Basic_Flow/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.108,,,07-12-2026 16:03:29,07-12-2026 16:03:30,1.246s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/01_Basic_Flow/input_""), ""louisaw1234!1"")",Chrome 158.0.8127.108,,,07-12-2026 16:03:30,07-12-2026 16:03:31,0.673s,PASSED
+"click(findTestObject(""B01_SalesPerformance/01_Basic_Flow/button_MASUK""))",Chrome 158.0.8127.108,,,07-12-2026 16:03:31,07-12-2026 16:03:31,0.394s,PASSED
+"click(findTestObject(""B01_SalesPerformance/01_Basic_Flow/div_Masuk Modul""))",Chrome 158.0.8127.108,,,07-12-2026 16:03:31,07-12-2026 16:03:37,5.651s,PASSED
+delay(10),Chrome 158.0.8127.108,,,07-12-2026 16:03:37,07-12-2026 16:03:47,10.040s,PASSED
+"click(findTestObject(""B01_SalesPerformance/01_Basic_Flow/a_Kinerja Penjualan""))",Chrome 158.0.8127.108,,,07-12-2026 16:03:47,07-12-2026 16:03:57,10.042s,FAILED
+,,,,,,,
+Test Cases/TS-B01-013,Chrome 158.0.8127.108,,,07-12-2026 16:03:57,07-12-2026 16:04:25,28.259s,FAILED
+openBrowser(null),Chrome 158.0.8127.108,,,07-12-2026 16:03:57,07-12-2026 16:04:01,3.486s,PASSED
+"navigateToUrl(""https://pisd-b.vercel.app/dashboard/sales-performance"")",Chrome 158.0.8127.108,,,07-12-2026 16:04:01,07-12-2026 16:04:01,0.459s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/01_Basic_Flow/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.108,,,07-12-2026 16:04:01,07-12-2026 16:04:03,1.339s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/01_Basic_Flow/input_""), ""louisaw1234!1"")",Chrome 158.0.8127.108,,,07-12-2026 16:04:03,07-12-2026 16:04:03,0.680s,PASSED
+"click(findTestObject(""B01_SalesPerformance/01_Basic_Flow/button_MASUK""))",Chrome 158.0.8127.108,,,07-12-2026 16:04:03,07-12-2026 16:04:04,0.425s,PASSED
+"click(findTestObject(""B01_SalesPerformance/01_Basic_Flow/div_Masuk Modul""))",Chrome 158.0.8127.108,,,07-12-2026 16:04:04,07-12-2026 16:04:09,4.960s,PASSED
+"click(findTestObject(""B01_SalesPerformance/01_Basic_Flow/span_Kinerja Penjualan""))",Chrome 158.0.8127.108,,,07-12-2026 16:04:09,07-12-2026 16:04:10,1.705s,PASSED
+"click(findTestObject(""B01_SalesPerformance/01_Basic_Flow/button_Per 3 Bulan""))",Chrome 158.0.8127.108,,,07-12-2026 16:04:10,07-12-2026 16:04:14,3.713s,PASSED
+"click(findTestObject(""B01_SalesPerformance/01_Basic_Flow/button_Lihat tabel outstanding""))",Chrome 158.0.8127.108,,,07-12-2026 16:04:14,07-12-2026 16:04:15,0.582s,PASSED
+"click(findTestObject(""B01_SalesPerformance/01_Basic_Flow/input_Cari nomor pekerjaan _ jatuh tempo""))",Chrome 158.0.8127.108,,,07-12-2026 16:04:15,07-12-2026 16:04:15,0.598s,PASSED
+"click(findTestObject(""B01_SalesPerformance/01_Basic_Flow/td_PT CEVA AIR OCEAN INDONESIA""))",Chrome 158.0.8127.108,,,07-12-2026 16:04:15,07-12-2026 16:04:25,10.182s,FAILED

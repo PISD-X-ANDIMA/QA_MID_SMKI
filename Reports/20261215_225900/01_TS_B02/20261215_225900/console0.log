@@ -1,0 +1,212 @@
+2026-12-15 22:59:03.564 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\LENOVO LEGION\.katalon\packages\KS-11.5.0\configuration\org.eclipse.osgi\165\0\.cp\resources\logback\logback-execution.xml
+2026-12-15 22:59:03.572 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\Users\LENOVO LEGION\Katalon Studio\TC_B01_B02\Include\config\log.properties
+2026-12-15 22:59:05.484 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/01_TS_B02
+2026-12-15 22:59:05.596 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Hendra Pradipas
+2026-12-15 22:59:05.600 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = TC_B01_B02
+2026-12-15 22:59:05.600 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = LENOVO LEGION - 192.168.0.188
+2026-12-15 22:59:05.600 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-15 22:59:05.600 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.0.188
+2026-12-15 22:59:05.601 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.5.0
+2026-12-15 22:59:05.739 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-15 22:59:05.739 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/B02_TS001_TC01_TampilTabelAlertOverdue
+2026-12-15 22:59:06.051 DEBUG t.B02_TS001_TC01_TampilTabelAlertOverdue - 1: openBrowser(null)
+2026-12-15 22:59:06.284 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-15 22:59:06.372 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-15 22:59:08.128 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a5e5584caba94ae13b3cd4835b394dfd
+2026-12-15 22:59:08.130 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-15 22:59:08.131 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-15 22:59:08.131 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-15 22:59:08.136 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-15 22:59:08.163 DEBUG t.B02_TS001_TC01_TampilTabelAlertOverdue - 2: navigateToUrl("https://pisd-andima.vercel.app/")
+2026-12-15 22:59:08.748 DEBUG t.B02_TS001_TC01_TampilTabelAlertOverdue - 3: setText(findTestObject("Page_Login  ANDIMA HRMS/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-15 22:59:09.900 DEBUG t.B02_TS001_TC01_TampilTabelAlertOverdue - 4: setText(findTestObject("Page_Login  ANDIMA HRMS/input_"), password)
+2026-12-15 22:59:10.549 DEBUG t.B02_TS001_TC01_TampilTabelAlertOverdue - 5: click(findTestObject("Page_Login  ANDIMA HRMS/button_LOGIN"))
+2026-12-15 22:59:10.869 DEBUG t.B02_TS001_TC01_TampilTabelAlertOverdue - 6: click(findTestObject("Page_Pilih Modul/div_flex h-8 w-8 items-center justify-center rou"))
+2026-12-15 22:59:13.298 DEBUG t.B02_TS001_TC01_TampilTabelAlertOverdue - 7: click(findTestObject("Page_ANDIMA HRMS/span_Kinerja Penjualan"))
+2026-12-15 22:59:14.334 DEBUG t.B02_TS001_TC01_TampilTabelAlertOverdue - 8: click(findTestObject("Page_ANDIMA HRMS/button_Lihat tabel outstanding"))
+2026-12-15 22:59:15.424 DEBUG t.B02_TS001_TC01_TampilTabelAlertOverdue - 9: delay(3)
+2026-12-15 22:59:18.462 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/B02_TS001_TC01_TampilTabelAlertOverdue
+2026-12-15 22:59:18.466 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-15 22:59:18.466 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/B02_TS009_TC09_BerpindahHalaman
+2026-12-15 22:59:18.538 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 1: openBrowser(null)
+2026-12-15 22:59:18.541 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-15 22:59:18.789 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-15 22:59:18.791 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-15 22:59:19.459 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = ca55596b1e7ecf764c45cca54200e721
+2026-12-15 22:59:19.460 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-15 22:59:19.460 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-15 22:59:19.460 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-15 22:59:19.462 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-15 22:59:19.482 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 2: navigateToUrl("https://pisd-andima.vercel.app/")
+2026-12-15 22:59:20.018 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 3: setText(findTestObject("Page_Login  ANDIMA HRMS/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-15 22:59:21.042 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 4: setText(findTestObject("Page_Login  ANDIMA HRMS/input_"), password)
+2026-12-15 22:59:21.607 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 5: click(findTestObject("Page_Login  ANDIMA HRMS/button_LOGIN"))
+2026-12-15 22:59:21.910 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 6: click(findTestObject("Page_Pilih Modul/div_flex h-8 w-8 items-center justify-center rou"))
+2026-12-15 22:59:24.716 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 7: click(findTestObject("Page_ANDIMA HRMS/span_Kinerja Penjualan"))
+2026-12-15 22:59:26.315 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 8: click(findTestObject("Page_ANDIMA HRMS/button_Lihat tabel outstanding"))
+2026-12-15 22:59:27.250 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 9: click(findTestObject("Page_ANDIMA HRMS/button_2"))
+2026-12-15 22:59:27.788 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 10: click(findTestObject("Page_ANDIMA HRMS/button_3"))
+2026-12-15 22:59:28.331 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 11: click(findTestObject("Page_ANDIMA HRMS/button_4"))
+2026-12-15 22:59:28.846 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 12: click(findTestObject("Page_ANDIMA HRMS/button_5"))
+2026-12-15 22:59:29.369 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 13: doubleClick(findTestObject("Page_ANDIMA HRMS/button_5"))
+2026-12-15 22:59:29.998 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 14: click(findTestObject("Page_ANDIMA HRMS/button_Jump to page (131)"))
+2026-12-15 22:59:30.524 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 15: setText(findTestObject("Page_ANDIMA HRMS/input_131"), "30")
+2026-12-15 22:59:31.294 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 16: sendKeys(findTestObject("Page_ANDIMA HRMS/input_131"), Keys.chord(ENTER))
+2026-12-15 22:59:31.594 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 17: click(findTestObject("Page_ANDIMA HRMS/button_31"))
+2026-12-15 22:59:32.095 DEBUG t.B02_TS009_TC09_BerpindahHalaman        - 18: delay(3)
+2026-12-15 22:59:35.101 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/B02_TS009_TC09_BerpindahHalaman
+2026-12-15 22:59:35.104 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-15 22:59:35.104 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/B02_TS010_FilterDataTampil
+2026-12-15 22:59:35.158 DEBUG testcase.B02_TS010_FilterDataTampil      - 1: openBrowser(null)
+2026-12-15 22:59:35.160 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-15 22:59:35.365 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-15 22:59:35.367 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-15 22:59:36.061 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 365ece342831cac5ad877f7c90631267
+2026-12-15 22:59:36.061 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-15 22:59:36.061 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-15 22:59:36.062 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-15 22:59:36.062 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-15 22:59:36.079 DEBUG testcase.B02_TS010_FilterDataTampil      - 2: navigateToUrl("https://pisd-andima.vercel.app/")
+2026-12-15 22:59:36.550 DEBUG testcase.B02_TS010_FilterDataTampil      - 3: setText(findTestObject("Page_Login  ANDIMA HRMS/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-15 22:59:37.263 DEBUG testcase.B02_TS010_FilterDataTampil      - 4: setText(findTestObject("Page_Login  ANDIMA HRMS/input_"), password)
+2026-12-15 22:59:37.823 DEBUG testcase.B02_TS010_FilterDataTampil      - 5: click(findTestObject("Page_Login  ANDIMA HRMS/button_LOGIN"))
+2026-12-15 22:59:38.120 DEBUG testcase.B02_TS010_FilterDataTampil      - 6: click(findTestObject("Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4"))
+2026-12-15 22:59:40.921 DEBUG testcase.B02_TS010_FilterDataTampil      - 7: click(findTestObject("Page_ANDIMA HRMS/span_Kinerja Penjualan"))
+2026-12-15 22:59:42.459 DEBUG testcase.B02_TS010_FilterDataTampil      - 8: click(findTestObject("Page_ANDIMA HRMS/button_Lihat tabel outstanding"))
+2026-12-15 22:59:43.488 DEBUG testcase.B02_TS010_FilterDataTampil      - 9: click(findTestObject("Page_ANDIMA HRMS/button_Jumlah baris per halaman"))
+2026-12-15 22:59:43.995 DEBUG testcase.B02_TS010_FilterDataTampil      - 10: click(findTestObject("Page_ANDIMA HRMS/button_20"))
+2026-12-15 22:59:44.517 DEBUG testcase.B02_TS010_FilterDataTampil      - 11: click(findTestObject("Page_ANDIMA HRMS/button_Jumlah baris per halaman"))
+2026-12-15 22:59:45.016 DEBUG testcase.B02_TS010_FilterDataTampil      - 12: click(findTestObject("Page_ANDIMA HRMS/button_50"))
+2026-12-15 22:59:45.539 DEBUG testcase.B02_TS010_FilterDataTampil      - 13: click(findTestObject("Page_ANDIMA HRMS/button_Jumlah baris per halaman"))
+2026-12-15 22:59:46.057 DEBUG testcase.B02_TS010_FilterDataTampil      - 14: click(findTestObject("Page_ANDIMA HRMS/span_100"))
+2026-12-15 22:59:46.594 DEBUG testcase.B02_TS010_FilterDataTampil      - 15: click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-chevron-down text-slate-400 tr"))
+2026-12-15 22:59:47.116 DEBUG testcase.B02_TS010_FilterDataTampil      - 16: click(findTestObject("Page_ANDIMA HRMS/button_150"))
+2026-12-15 22:59:47.645 DEBUG testcase.B02_TS010_FilterDataTampil      - 17: delay(3)
+2026-12-15 22:59:50.662 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/B02_TS010_FilterDataTampil
+2026-12-15 22:59:50.663 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-15 22:59:50.665 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/B02_TS017_TC17_CariTanpaHasil
+2026-12-15 22:59:50.726 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 1: openBrowser(null)
+2026-12-15 22:59:50.728 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-15 22:59:50.972 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-15 22:59:50.973 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-15 22:59:51.685 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 3dd37ea30eba5bafc48933adf078926d
+2026-12-15 22:59:51.685 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-15 22:59:51.687 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-15 22:59:51.687 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-15 22:59:51.687 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-15 22:59:51.699 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 2: navigateToUrl("https://pisd-andima.vercel.app/")
+2026-12-15 22:59:52.154 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 3: setText(findTestObject("Page_Login  ANDIMA HRMS/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-15 22:59:53.155 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 4: setText(findTestObject("Page_Login  ANDIMA HRMS/input_"), password)
+2026-12-15 22:59:53.704 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 5: click(findTestObject("Page_Login  ANDIMA HRMS/button_LOGIN"))
+2026-12-15 22:59:53.983 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 6: click(findTestObject("Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4"))
+2026-12-15 22:59:56.923 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 7: click(findTestObject("Page_ANDIMA HRMS/span_Kinerja Penjualan"))
+2026-12-15 22:59:58.143 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 8: click(findTestObject("Page_ANDIMA HRMS/button_Lihat tabel outstanding"))
+2026-12-15 22:59:59.042 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 9: setText(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), "PT CEVA")
+2026-12-15 23:00:00.070 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 10: sendKeys(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), Keys.chord(ENTER))
+2026-12-15 23:00:00.557 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 11: setText(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), "BIOB 2")
+2026-12-15 23:00:01.327 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 12: sendKeys(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), Keys.chord(ENTER))
+2026-12-15 23:00:01.799 DEBUG testcase.B02_TS017_TC17_CariTanpaHasil   - 13: delay(3)
+2026-12-15 23:00:04.810 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/B02_TS017_TC17_CariTanpaHasil
+2026-12-15 23:00:04.813 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-15 23:00:04.813 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/B02_TS018_TC18_HapusKataKunci
+2026-12-15 23:00:04.888 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 1: openBrowser(null)
+2026-12-15 23:00:04.889 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-15 23:00:05.197 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-15 23:00:05.198 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-15 23:00:06.620 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = f8880e10c1ea93dcb90284c5ecfe3b5c
+2026-12-15 23:00:06.621 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-15 23:00:06.621 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-15 23:00:06.621 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-15 23:00:06.622 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-15 23:00:06.634 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 2: navigateToUrl("https://pisd-andima.vercel.app/")
+2026-12-15 23:00:07.350 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 3: setText(findTestObject("Page_Login  ANDIMA HRMS/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-15 23:00:08.257 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 4: setText(findTestObject("Page_Login  ANDIMA HRMS/input_"), password)
+2026-12-15 23:00:08.802 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 5: click(findTestObject("Page_Login  ANDIMA HRMS/button_LOGIN"))
+2026-12-15 23:00:09.074 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 6: click(findTestObject("Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4"))
+2026-12-15 23:00:12.014 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 7: click(findTestObject("Page_ANDIMA HRMS/span_Kinerja Penjualan"))
+2026-12-15 23:00:13.325 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 8: click(findTestObject("Page_ANDIMA HRMS/button_Lihat tabel outstanding"))
+2026-12-15 23:00:14.254 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 9: setText(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), "BIOB/2608/2747")
+2026-12-15 23:00:15.550 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 10: sendKeys(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), Keys.chord(ENTER))
+2026-12-15 23:00:16.032 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 11: setText(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), "BIOB/260")
+2026-12-15 23:00:16.857 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 12: setText(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), "")
+2026-12-15 23:00:17.607 DEBUG testcase.B02_TS018_TC18_HapusKataKunci   - 13: delay(3)
+2026-12-15 23:00:20.616 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/B02_TS018_TC18_HapusKataKunci
+2026-12-15 23:00:20.616 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-15 23:00:20.616 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/B02_TS020_TC20_SortCustomerKlik1AscDescDefault
+2026-12-15 23:00:20.665 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 1: openBrowser(null)
+2026-12-15 23:00:20.666 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-15 23:00:21.048 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-15 23:00:21.049 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-15 23:00:21.933 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a7d57e5814aa26e0b3f44e590310cb15
+2026-12-15 23:00:21.934 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-15 23:00:21.935 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-15 23:00:21.935 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-15 23:00:21.935 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-15 23:00:21.946 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 2: navigateToUrl("https://pisd-andima.vercel.app/")
+2026-12-15 23:00:22.766 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 3: setText(findTestObject("Page_Login  ANDIMA HRMS/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-15 23:00:23.660 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 4: setText(findTestObject("Page_Login  ANDIMA HRMS/input_"), password)
+2026-12-15 23:00:24.215 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 5: click(findTestObject("Page_Login  ANDIMA HRMS/button_LOGIN"))
+2026-12-15 23:00:24.507 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 6: click(findTestObject("Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4"))
+2026-12-15 23:00:27.245 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 7: click(findTestObject("Page_ANDIMA HRMS/span_Kinerja Penjualan"))
+2026-12-15 23:00:28.797 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 8: click(findTestObject("Page_ANDIMA HRMS/button_Lihat tabel outstanding"))
+2026-12-15 23:00:29.812 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 9: click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri"))
+2026-12-15 23:00:30.358 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 10: click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0"))
+2026-12-15 23:00:30.862 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 11: click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-"))
+2026-12-15 23:00:31.377 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 12: click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri_1"))
+2026-12-15 23:00:31.900 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 13: click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0"))
+2026-12-15 23:00:32.403 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 14: click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-"))
+2026-12-15 23:00:32.904 DEBUG 020_TC20_SortCustomerKlik1AscDescDefault - 15: delay(3)
+2026-12-15 23:00:35.908 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/B02_TS020_TC20_SortCustomerKlik1AscDescDefault
+2026-12-15 23:00:35.909 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-15 23:00:35.909 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/B02_TS026_TC26_KombinasiCariDanSort
+2026-12-15 23:00:35.964 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 1: openBrowser(null)
+2026-12-15 23:00:35.966 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-15 23:00:36.299 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-15 23:00:36.300 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-15 23:00:37.062 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 125e6507df3e957cbc962e029fa08407
+2026-12-15 23:00:37.063 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-15 23:00:37.063 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-15 23:00:37.064 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-15 23:00:37.064 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-15 23:00:37.078 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 2: navigateToUrl("https://pisd-andima.vercel.app/")
+2026-12-15 23:00:37.575 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 3: setText(findTestObject("Page_Login  ANDIMA HRMS/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-15 23:00:38.370 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 4: setText(findTestObject("Page_Login  ANDIMA HRMS/input_"), password)
+2026-12-15 23:00:38.939 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 5: click(findTestObject("Page_Login  ANDIMA HRMS/button_LOGIN"))
+2026-12-15 23:00:39.232 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 6: click(findTestObject("Page_Pilih Modul/svg_lucide lucide-arrow-right h-4 w-4"))
+2026-12-15 23:00:41.782 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 7: click(findTestObject("Page_ANDIMA HRMS/span_Kinerja Penjualan"))
+2026-12-15 23:00:43.516 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 8: click(findTestObject("Page_ANDIMA HRMS/button_Lihat tabel outstanding"))
+2026-12-15 23:00:44.552 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 9: setText(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), "dsvexp/2608")
+2026-12-15 23:00:45.539 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 10: sendKeys(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), Keys.chord(ENTER))
+2026-12-15 23:00:46.010 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 11: click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri"))
+2026-12-15 23:00:46.313 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 12: click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0"))
+2026-12-15 23:00:46.809 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 13: click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-"))
+2026-12-15 23:00:47.299 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 14: click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri"))
+2026-12-15 23:00:47.798 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 15: click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0"))
+2026-12-15 23:00:48.293 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 16: click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-"))
+2026-12-15 23:00:48.795 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 17: click(findTestObject("Page_ANDIMA HRMS/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri_1"))
+2026-12-15 23:00:49.296 DEBUG t.B02_TS026_TC26_KombinasiCariDanSort    - 18: delay(3)
+2026-12-15 23:00:52.304 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/B02_TS026_TC26_KombinasiCariDanSort
+2026-12-15 23:00:52.304 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-15 23:00:52.304 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/B02_TS016_TC16_CariDenganKataKunci
+2026-12-15 23:00:52.355 DEBUG t.B02_TS016_TC16_CariDenganKataKunci     - 1: openBrowser(null)
+2026-12-15 23:00:52.356 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-15 23:00:52.692 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-15 23:00:52.701 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-15 23:00:53.739 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 03ac760936c5a10eeb85ad64ce5a4fca
+2026-12-15 23:00:53.740 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-15 23:00:53.740 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-15 23:00:53.740 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-15 23:00:53.741 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-15 23:00:53.748 DEBUG t.B02_TS016_TC16_CariDenganKataKunci     - 2: navigateToUrl("https://pisd-andima.vercel.app/")
+2026-12-15 23:00:54.282 DEBUG t.B02_TS016_TC16_CariDenganKataKunci     - 3: setText(findTestObject("Page_Login  ANDIMA HRMS/input_nameandima.co.id"), "louisawedaring@andima.co.id")
+2026-12-15 23:00:55.280 DEBUG t.B02_TS016_TC16_CariDenganKataKunci     - 4: setText(findTestObject("Page_Login  ANDIMA HRMS/input_"), password)
+2026-12-15 23:00:55.817 DEBUG t.B02_TS016_TC16_CariDenganKataKunci     - 5: click(findTestObject("Page_Login  ANDIMA HRMS/button_LOGIN"))
+2026-12-15 23:00:56.087 DEBUG t.B02_TS016_TC16_CariDenganKataKunci     - 6: click(findTestObject("Page_Pilih Modul/div_flex h-8 w-8 items-center justify-center rou"))
+2026-12-15 23:00:58.914 DEBUG t.B02_TS016_TC16_CariDenganKataKunci     - 7: click(findTestObject("Page_ANDIMA HRMS/span_Kinerja Penjualan"))
+2026-12-15 23:01:00.623 DEBUG t.B02_TS016_TC16_CariDenganKataKunci     - 8: click(findTestObject("Page_ANDIMA HRMS/button_Lihat tabel outstanding"))
+2026-12-15 23:01:01.533 DEBUG t.B02_TS016_TC16_CariDenganKataKunci     - 9: setText(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), "BI/2608/3750")
+2026-12-15 23:01:02.729 DEBUG t.B02_TS016_TC16_CariDenganKataKunci     - 10: sendKeys(findTestObject("Page_ANDIMA HRMS/input_Cari nomor pekerjaan _ jatuh tempo"), Keys.chord(ENTER))
+2026-12-15 23:01:03.213 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/B02_TS016_TC16_CariDenganKataKunci
+2026-12-15 23:01:03.759 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-15 23:01:03.759 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/01_TS_B02
+2026-12-15 23:01:03.759 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

@@ -1,0 +1,20 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+01_Basic Flow B01,Chrome 158.0.8127.108,,,07-12-2026 16:04:04,07-12-2026 16:04:52,48.541s,FAILED
+,,,,,,,
+Test Cases/TS-B01-001,Chrome 158.0.8127.108,"Line chart tampil, sumbu X dan Y benar, Description tampil",,07-12-2026 16:04:04,07-12-2026 16:04:38,33.687s,FAILED
+openBrowser(null),Chrome 158.0.8127.108,,,07-12-2026 16:04:05,07-12-2026 16:04:08,3.693s,PASSED
+"navigateToUrl(""https://pisd-b.vercel.app/dashboard/sales-performance"")",Chrome 158.0.8127.108,,,07-12-2026 16:04:08,07-12-2026 16:04:09,0.554s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/01_Basic_Flow/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.108,,,07-12-2026 16:04:09,07-12-2026 16:04:10,1.435s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/01_Basic_Flow/input_""), ""louisaw1234!1"")",Chrome 158.0.8127.108,,,07-12-2026 16:04:10,07-12-2026 16:04:11,0.757s,PASSED
+"click(findTestObject(""B01_SalesPerformance/01_Basic_Flow/button_MASUK""))",Chrome 158.0.8127.108,,,07-12-2026 16:04:11,07-12-2026 16:04:12,0.478s,PASSED
+"click(findTestObject(""B01_SalesPerformance/01_Basic_Flow/div_Masuk Modul""))",Chrome 158.0.8127.108,,,07-12-2026 16:04:12,07-12-2026 16:04:18,5.961s,PASSED
+delay(10),Chrome 158.0.8127.108,,,07-12-2026 16:04:18,07-12-2026 16:04:28,10.056s,PASSED
+"click(findTestObject(""B01_SalesPerformance/01_Basic_Flow/a_Kinerja Penjualan""))",Chrome 158.0.8127.108,,,07-12-2026 16:04:28,07-12-2026 16:04:38,10.087s,FAILED
+,,,,,,,
+Test Cases/TS-B01-013,Chrome 158.0.8127.108,,,07-12-2026 16:04:38,07-12-2026 16:04:52,14.271s,FAILED
+openBrowser(null),Chrome 158.0.8127.108,,,07-12-2026 16:04:38,07-12-2026 16:04:39,1.284s,PASSED
+"navigateToUrl(""https://pisd-b.vercel.app/dashboard/sales-performance"")",Chrome 158.0.8127.108,,,07-12-2026 16:04:39,07-12-2026 16:04:40,0.378s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/01_Basic_Flow/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.108,,,07-12-2026 16:04:40,07-12-2026 16:04:41,1.049s,PASSED
+"setText(findTestObject(""B01_SalesPerformance/01_Basic_Flow/input_""), ""louisaw1234!1"")",Chrome 158.0.8127.108,,,07-12-2026 16:04:41,07-12-2026 16:04:41,0.657s,PASSED
+"click(findTestObject(""B01_SalesPerformance/01_Basic_Flow/button_MASUK""))",Chrome 158.0.8127.108,,,07-12-2026 16:04:41,07-12-2026 16:04:42,0.348s,PASSED
+"click(findTestObject(""B01_SalesPerformance/01_Basic_Flow/div_Masuk Modul""))",Chrome 158.0.8127.108,,,07-12-2026 16:04:42,07-12-2026 16:04:52,10.409s,FAILED

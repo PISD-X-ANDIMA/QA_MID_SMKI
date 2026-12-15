@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="01_Basic Flow B01" time="0.0" tests="2" passed="0" failures="0" errors="0" incompleted="2" skipped="0">
+   <testsuite name="01_Basic Flow B01" tests="2" passed="0" failures="0" errors="0" incompleted="2" skipped="0" time="0.0" timestamp="2026-12-07T09:15:03.520Z" hostname="" id="Test Suites/01_Basic Flow B01" status="INCOMPLETE">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261207_161455\\01_Basic Flow B01\\20261207_161455"/>
+         <property name="logFiles" value="C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261207_161455\\01_Basic Flow B01\\20261207_161455\\console0.log, C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261207_161455\\01_Basic Flow B01\\20261207_161455\\execution0.log"/>
+         <property name="attachments" value=""/>
+      </properties>
+      <testcase name="Test Cases/TS-B01-001" time="0.0" classname="Test Cases/TS-B01-001" status="INCOMPLETE">
+         <system-out><![CDATA[07-12-2026T16:15:03 - [TEST_CASE][INCOMPLETE] - Test Cases/TS-B01-001: Test case INCOMPLETE]]></system-out>
+         <system-err><![CDATA[07-12-2026T16:15:03 - [TEST_CASE][INCOMPLETE] - Test Cases/TS-B01-001: Test case INCOMPLETE]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TS-B01-013" time="0.0" classname="Test Cases/TS-B01-013" status="INCOMPLETE">
+         <system-out><![CDATA[07-12-2026T16:15:03 - [TEST_CASE][INCOMPLETE] - Test Cases/TS-B01-013: Test case INCOMPLETE]]></system-out>
+         <system-err><![CDATA[07-12-2026T16:15:03 - [TEST_CASE][INCOMPLETE] - Test Cases/TS-B01-013: Test case INCOMPLETE]]></system-err>
+      </testcase>
+      <system-out><![CDATA[07-12-2026T16:15:03 - [TEST_SUITE][INCOMPLETE] - 01_Basic Flow B01: null]]></system-out>
+      <system-err><![CDATA[07-12-2026T16:15:03 - [TEST_SUITE][INCOMPLETE] - 01_Basic Flow B01: null]]></system-err>
+   </testsuite>
+</testsuites>

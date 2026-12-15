@@ -1,0 +1,93 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+02_Alternatif Flow B02,Chrome 158.0.8127.89,,,02-12-2026 14:57:07,02-12-2026 14:59:41,2m - 33.639s,FAILED
+,,,,,,,
+Test Cases/TS-B02-009,Chrome 158.0.8127.89,,,02-12-2026 14:57:07,02-12-2026 14:57:28,20.330s,FAILED
+openBrowser(null),Chrome 158.0.8127.89,,,02-12-2026 14:57:08,02-12-2026 14:57:11,3.072s,PASSED
+"navigateToUrl(""https://pisd-b.vercel.app/dashboard/login"")",Chrome 158.0.8127.89,,,02-12-2026 14:57:11,02-12-2026 14:57:15,4.127s,PASSED
+"setText(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.89,,,02-12-2026 14:57:15,02-12-2026 14:57:16,1.193s,PASSED
+"setText(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/input_""), ""louisaw1234!1"")",Chrome 158.0.8127.89,,,02-12-2026 14:57:16,02-12-2026 14:57:17,0.780s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/button_MASUK""))",Chrome 158.0.8127.89,,,02-12-2026 14:57:17,02-12-2026 14:57:18,0.367s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/div_Masuk Modul""))",Chrome 158.0.8127.89,,,02-12-2026 14:57:18,02-12-2026 14:57:28,10.255s,FAILED
+,,,,,,,
+Test Cases/TS-B02-016,Chrome 158.0.8127.89,,,02-12-2026 14:57:28,02-12-2026 14:57:44,16.504s,PASSED
+openBrowser(null),Chrome 158.0.8127.89,,,02-12-2026 14:57:28,02-12-2026 14:57:30,1.968s,PASSED
+"navigateToUrl(""https://pisd-b.vercel.app/dashboard/login"")",Chrome 158.0.8127.89,,,02-12-2026 14:57:30,02-12-2026 14:57:31,0.912s,PASSED
+"setText(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.89,,,02-12-2026 14:57:31,02-12-2026 14:57:32,1.360s,PASSED
+"setText(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/input_""), ""louisaw1234!1"")",Chrome 158.0.8127.89,,,02-12-2026 14:57:32,02-12-2026 14:57:33,0.727s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/button_MASUK""))",Chrome 158.0.8127.89,,,02-12-2026 14:57:33,02-12-2026 14:57:33,0.339s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/h3_Management Information Dashboard""))",Chrome 158.0.8127.89,,,02-12-2026 14:57:33,02-12-2026 14:57:37,4.088s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/span_Kinerja Penjualan""))",Chrome 158.0.8127.89,,,02-12-2026 14:57:37,02-12-2026 14:57:42,4.275s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/button_Lihat tabel outstanding""))",Chrome 158.0.8127.89,,,02-12-2026 14:57:42,02-12-2026 14:57:42,0.853s,PASSED
+"setText(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo""), ""BIOB/2608/2747"")",Chrome 158.0.8127.89,,,02-12-2026 14:57:42,02-12-2026 14:57:44,1.901s,PASSED
+,,,,,,,
+Test Cases/TS-B02-017,Chrome 158.0.8127.89,,,02-12-2026 14:57:44,02-12-2026 14:58:00,16.019s,FAILED
+openBrowser(null),Chrome 158.0.8127.89,,,02-12-2026 14:57:44,02-12-2026 14:57:47,2.655s,PASSED
+"navigateToUrl(""https://pisd-b.vercel.app/dashboard/login"")",Chrome 158.0.8127.89,,,02-12-2026 14:57:47,02-12-2026 14:57:48,0.547s,PASSED
+"setText(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/input_""), ""louisaw1234!1"")",Chrome 158.0.8127.89,,,02-12-2026 14:57:48,02-12-2026 14:57:49,1.094s,PASSED
+"setText(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.89,,,02-12-2026 14:57:49,02-12-2026 14:57:49,0.777s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/button_MASUK""))",Chrome 158.0.8127.89,,,02-12-2026 14:57:49,02-12-2026 14:57:50,0.360s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/p_Analisis performa bisnis menyeluruh, profit pe""))",Chrome 158.0.8127.89,,,02-12-2026 14:57:50,02-12-2026 14:58:00,10.512s,FAILED
+,,,,,,,
+Test Cases/TS-B02-018,Chrome 158.0.8127.89,,,02-12-2026 14:58:00,02-12-2026 14:58:15,14.503s,PASSED
+openBrowser(null),Chrome 158.0.8127.89,,,02-12-2026 14:58:00,02-12-2026 14:58:02,1.827s,PASSED
+"navigateToUrl(""https://pisd-b.vercel.app/dashboard/login"")",Chrome 158.0.8127.89,,,02-12-2026 14:58:02,02-12-2026 14:58:03,0.497s,PASSED
+"setText(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.89,,,02-12-2026 14:58:03,02-12-2026 14:58:04,1.136s,PASSED
+"setText(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/input_""), ""louisaw1234!1"")",Chrome 158.0.8127.89,,,02-12-2026 14:58:04,02-12-2026 14:58:05,0.712s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/button_MASUK""))",Chrome 158.0.8127.89,,,02-12-2026 14:58:05,02-12-2026 14:58:05,0.357s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/div_MIDManagement Information DashboardAnalisis""))",Chrome 158.0.8127.89,,,02-12-2026 14:58:05,02-12-2026 14:58:09,4.157s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/a_Kinerja Penjualan""))",Chrome 158.0.8127.89,,,02-12-2026 14:58:09,02-12-2026 14:58:13,4.053s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/button_Lihat tabel outstanding""))",Chrome 158.0.8127.89,,,02-12-2026 14:58:13,02-12-2026 14:58:14,0.779s,PASSED
+"setText(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo""), """")",Chrome 158.0.8127.89,,,02-12-2026 14:58:14,02-12-2026 14:58:15,0.905s,PASSED
+,,,,,,,
+Test Cases/Search Bar 2,Chrome 158.0.8127.89,,,02-12-2026 14:58:15,02-12-2026 14:58:40,25.223s,FAILED
+openBrowser(null),Chrome 158.0.8127.89,,,02-12-2026 14:58:15,02-12-2026 14:58:17,2.020s,PASSED
+"navigateToUrl(""https://pisd-b.vercel.app/dashboard/login"")",Chrome 158.0.8127.89,,,02-12-2026 14:58:17,02-12-2026 14:58:18,0.565s,PASSED
+"setText(findTestObject(""Page_Andima MID/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.89,,,02-12-2026 14:58:18,02-12-2026 14:58:19,1.065s,PASSED
+"setEncryptedText(findTestObject(""Page_Andima MID/input_""), ""3yh95Wqd+N/Npeq2i/Z4bA=="")",Chrome 158.0.8127.89,,,02-12-2026 14:58:19,02-12-2026 14:58:19,0.377s,PASSED
+"click(findTestObject(""Page_Andima MID/button_MASUK""))",Chrome 158.0.8127.89,,,02-12-2026 14:58:19,02-12-2026 14:58:19,0.319s,PASSED
+"click(findTestObject(""Page_Andima MID/div_MIDManagement Information DashboardAnalisis""))",Chrome 158.0.8127.89,,,02-12-2026 14:58:19,02-12-2026 14:58:23,3.946s,PASSED
+"click(findTestObject(""Page_Andima MID/span_Kinerja Penjualan""))",Chrome 158.0.8127.89,,,02-12-2026 14:58:23,02-12-2026 14:58:26,3.155s,PASSED
+"click(findTestObject(""Page_Andima MID/button_Lihat tabel outstanding""))",Chrome 158.0.8127.89,,,02-12-2026 14:58:26,02-12-2026 14:58:28,1.215s,PASSED
+"setText(findTestObject(""Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo""), ""biob"")",Chrome 158.0.8127.89,,,02-12-2026 14:58:28,02-12-2026 14:58:29,1.181s,PASSED
+"click(findTestObject(""Page_Andima MID/path_path""))",Chrome 158.0.8127.89,,,02-12-2026 14:58:29,02-12-2026 14:58:40,11.291s,FAILED
+,,,,,,,
+Test Cases/TS-B02-023 IIII,Chrome 158.0.8127.89,,,02-12-2026 14:58:40,02-12-2026 14:59:13,32.940s,FAILED
+openBrowser(null),Chrome 158.0.8127.89,,,02-12-2026 14:58:40,02-12-2026 14:58:42,2.326s,PASSED
+"navigateToUrl(""https://pisd-b.vercel.app/dashboard/login"")",Chrome 158.0.8127.89,,,02-12-2026 14:58:42,02-12-2026 14:58:44,1.255s,PASSED
+"setText(findTestObject(""Page_Andima MID/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.89,,,02-12-2026 14:58:44,02-12-2026 14:58:45,1.161s,PASSED
+"setText(findTestObject(""Page_Andima MID/input_""), ""louisaw1234!1"")",Chrome 158.0.8127.89,,,02-12-2026 14:58:45,02-12-2026 14:58:46,0.675s,PASSED
+"click(findTestObject(""Page_Andima MID/button_MASUK""))",Chrome 158.0.8127.89,,,02-12-2026 14:58:46,02-12-2026 14:58:46,0.329s,PASSED
+"click(findTestObject(""Page_Andima MID/h3_Management Information Dashboard""))",Chrome 158.0.8127.89,,,02-12-2026 14:58:46,02-12-2026 14:58:51,4.727s,PASSED
+"click(findTestObject(""Page_Andima MID/span_Kinerja Penjualan""))",Chrome 158.0.8127.89,,,02-12-2026 14:58:51,02-12-2026 14:58:54,3.350s,PASSED
+"click(findTestObject(""Page_Andima MID/button_Lihat tabel outstanding""))",Chrome 158.0.8127.89,,,02-12-2026 14:58:54,02-12-2026 14:58:55,0.788s,PASSED
+"click(findTestObject(""Page_Andima MID/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri""))",Chrome 158.0.8127.89,,,02-12-2026 14:58:55,02-12-2026 14:58:55,0.607s,PASSED
+"click(findTestObject(""Page_Andima MID/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0""))",Chrome 158.0.8127.89,,,02-12-2026 14:58:55,02-12-2026 14:58:56,0.567s,PASSED
+"click(findTestObject(""Page_Andima MID/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-""))",Chrome 158.0.8127.89,,,02-12-2026 14:58:56,02-12-2026 14:58:57,0.598s,PASSED
+"click(findTestObject(""Page_Andima MID/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri""))",Chrome 158.0.8127.89,,,02-12-2026 14:58:57,02-12-2026 14:58:57,0.578s,PASSED
+"click(findTestObject(""Page_Andima MID/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0""))",Chrome 158.0.8127.89,,,02-12-2026 14:58:57,02-12-2026 14:58:58,0.576s,PASSED
+"click(findTestObject(""Page_Andima MID/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-""))",Chrome 158.0.8127.89,,,02-12-2026 14:58:58,02-12-2026 14:58:58,0.552s,PASSED
+"click(findTestObject(""Page_Andima MID/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri""))",Chrome 158.0.8127.89,,,02-12-2026 14:58:58,02-12-2026 14:58:59,0.576s,PASSED
+"click(findTestObject(""Page_Andima MID/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0""))",Chrome 158.0.8127.89,,,02-12-2026 14:58:59,02-12-2026 14:58:59,0.559s,PASSED
+"click(findTestObject(""Page_Andima MID/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-""))",Chrome 158.0.8127.89,,,02-12-2026 14:58:59,02-12-2026 14:59:00,0.553s,PASSED
+"click(findTestObject(""Page_Andima MID/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri""))",Chrome 158.0.8127.89,,,02-12-2026 14:59:00,02-12-2026 14:59:01,0.566s,PASSED
+"click(findTestObject(""Page_Andima MID/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0""))",Chrome 158.0.8127.89,,,02-12-2026 14:59:01,02-12-2026 14:59:01,0.587s,PASSED
+"click(findTestObject(""Page_Andima MID/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-""))",Chrome 158.0.8127.89,,,02-12-2026 14:59:01,02-12-2026 14:59:02,0.545s,PASSED
+"click(findTestObject(""Page_Andima MID/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri""))",Chrome 158.0.8127.89,,,02-12-2026 14:59:02,02-12-2026 14:59:02,0.553s,PASSED
+"click(findTestObject(""Page_Andima MID/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri_1""))",Chrome 158.0.8127.89,,,02-12-2026 14:59:02,02-12-2026 14:59:03,0.585s,PASSED
+"click(findTestObject(""Page_Andima MID/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri_2""))",Chrome 158.0.8127.89,,,02-12-2026 14:59:03,02-12-2026 14:59:13,10.230s,FAILED
+,,,,,,,
+Test Cases/TS-B02-026,Chrome 158.0.8127.89,,,02-12-2026 14:59:13,02-12-2026 14:59:40,27.293s,FAILED
+openBrowser(null),Chrome 158.0.8127.89,,,02-12-2026 14:59:13,02-12-2026 14:59:15,1.793s,PASSED
+"navigateToUrl(""https://pisd-b.vercel.app/dashboard/login"")",Chrome 158.0.8127.89,,,02-12-2026 14:59:15,02-12-2026 14:59:15,0.552s,PASSED
+"setText(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/input_nameandima.co.id""), ""louisawedaring@andima.co.id"")",Chrome 158.0.8127.89,,,02-12-2026 14:59:15,02-12-2026 14:59:17,1.336s,PASSED
+"setText(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/input_""), ""louisaw1234!1"")",Chrome 158.0.8127.89,,,02-12-2026 14:59:17,02-12-2026 14:59:17,0.669s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/button_MASUK""))",Chrome 158.0.8127.89,,,02-12-2026 14:59:17,02-12-2026 14:59:18,0.337s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/p_Analisis performa bisnis menyeluruh, profit pe""))",Chrome 158.0.8127.89,,,02-12-2026 14:59:18,02-12-2026 14:59:22,4.266s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/a_Kinerja Penjualan""))",Chrome 158.0.8127.89,,,02-12-2026 14:59:22,02-12-2026 14:59:26,3.506s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/button_Lihat tabel outstanding""))",Chrome 158.0.8127.89,,,02-12-2026 14:59:26,02-12-2026 14:59:26,0.790s,PASSED
+"setText(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo""), """")",Chrome 158.0.8127.89,,,02-12-2026 14:59:26,02-12-2026 14:59:27,0.884s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/div_Informasi Tagihan Belum LunasKategoriPelangg""))",Chrome 158.0.8127.89,,,02-12-2026 14:59:27,02-12-2026 14:59:28,0.348s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/div_KategoriPelangganNomor PekerjaanNominalJatuh""))",Chrome 158.0.8127.89,,,02-12-2026 14:59:28,02-12-2026 14:59:28,0.365s,PASSED
+"setText(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo""), ""PT CEVA"")",Chrome 158.0.8127.89,,,02-12-2026 14:59:28,02-12-2026 14:59:29,1.110s,PASSED
+"setText(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo""), """")",Chrome 158.0.8127.89,,,02-12-2026 14:59:29,02-12-2026 14:59:30,0.876s,PASSED
+"click(findTestObject(""B02_Outstanding Payment/02_Alternatif_Flow/Page_Andima MID/td_Rp697.607""))",Chrome 158.0.8127.89,,,02-12-2026 14:59:30,02-12-2026 14:59:40,10.342s,FAILED

@@ -1,0 +1,6 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+01_Basic Flow B01,,,,07-12-2026 16:15:03,07-12-2026 16:15:03,0.000s,INCOMPLETE
+,,,,,,,
+Test Cases/TS-B01-001,,"Line chart tampil, sumbu X dan Y benar, Description tampil",,07-12-2026 16:15:03,07-12-2026 16:15:03,0.000s,INCOMPLETE
+,,,,,,,
+Test Cases/TS-B01-013,,,,07-12-2026 16:15:03,07-12-2026 16:15:03,0.000s,INCOMPLETE

@@ -1,0 +1,524 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="01_TS_B02" time="177.763" tests="8" passed="8" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="01_TS_B02" tests="8" passed="8" failures="0" errors="0" incompleted="0" skipped="0" time="177.763" timestamp="2026-12-09T07:51:31.746Z" hostname="LENOVO LEGION - Pradipa" id="Test Suites/01_TS_B02" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261209_145125\\01_TS_B02\\20261209_145125"/>
+         <property name="logFiles" value="C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261209_145125\\01_TS_B02\\20261209_145125\\console0.log, C:\\Users\\LENOVO LEGION\\Katalon Studio\\TC_B01_B02\\Reports\\20261209_145125\\01_TS_B02\\20261209_145125\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="LENOVO LEGION - Pradipa"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.5.0"/>
+         <property name="browser" value="Chrome 158.0.8127.108"/>
+         <property name="userFullName" value="Hendra Pradipas"/>
+         <property name="hostAddress" value="172.24.118.247"/>
+         <property name="sessionId" value="810eefc61a1b1bfee7d63068b0cc3cb2"/>
+         <property name="projectName" value="TC_B01_B02"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/B02_TS001_TC01_TampilTabelAlertOverdue" time="21.454" classname="Test Cases/B02_TS001_TC01_TampilTabelAlertOverdue" status="PASSED">
+         <system-out><![CDATA[09-12-2026T14:51:32 - [TEST_CASE][PASSED] - Test Cases/B02_TS001_TC01_TampilTabelAlertOverdue: Test Cases/B02_TS001_TC01_TampilTabelAlertOverdue
+
+09-12-2026T14:51:32 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+09-12-2026T14:51:33 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+09-12-2026T14:51:33 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+09-12-2026T14:51:35 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+09-12-2026T14:51:35 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-b.vercel.app/dashboard/login"): Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:51:36 - [MESSAGE][PASSED] - Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:51:36 - [TEST_STEP][PASSED] - setText(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:51:37 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:51:37 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/input_"), "3yh95Wqd+N/Npeq2i/Z4bA=="): Text ****** has been set on object 'Object Repository/B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/input_'
+
+09-12-2026T14:51:38 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/input_'
+
+09-12-2026T14:51:38 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/button_MASUK")): Object: 'Object Repository/B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:51:38 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:51:38 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4")): Object: 'Object Repository/B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+09-12-2026T14:51:43 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+09-12-2026T14:51:43 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/span_Kinerja Penjualan")): Object: 'Object Repository/B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/span_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:51:45 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/span_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:51:45 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/button_Lihat tabel outstanding")): Object: 'Object Repository/B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/button_Lihat tabel outstanding' is clicked on
+
+09-12-2026T14:51:50 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/01_Basic_flow/Page_Andima MID/button_Lihat tabel outstanding' is clicked on
+
+09-12-2026T14:51:50 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+09-12-2026T14:51:53 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/B02_TS009_TC09_BerpindahHalaman" time="27.459" classname="Test Cases/B02_TS009_TC09_BerpindahHalaman" status="PASSED">
+         <system-out><![CDATA[09-12-2026T14:51:53 - [TEST_CASE][PASSED] - Test Cases/B02_TS009_TC09_BerpindahHalaman: Test Cases/B02_TS009_TC09_BerpindahHalaman
+
+09-12-2026T14:51:53 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+09-12-2026T14:51:53 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+09-12-2026T14:51:54 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+09-12-2026T14:51:54 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+09-12-2026T14:51:55 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+09-12-2026T14:51:55 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-b.vercel.app/dashboard/login"): Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:51:56 - [MESSAGE][PASSED] - Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:51:56 - [TEST_STEP][PASSED] - setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:51:57 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:51:57 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_"), "3yh95Wqd+N/Npeq2i/Z4bA=="): Text ****** has been set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_'
+
+09-12-2026T14:51:58 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_'
+
+09-12-2026T14:51:58 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_MASUK")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:51:58 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:51:58 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/div_flex h-8 w-8 items-center justify-center rou")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/div_flex h-8 w-8 items-center justify-center rou' is clicked on
+
+09-12-2026T14:52:05 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/div_flex h-8 w-8 items-center justify-center rou' is clicked on
+
+09-12-2026T14:52:05 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:52:06 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:52:06 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding' is clicked on
+
+09-12-2026T14:52:11 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding' is clicked on
+
+09-12-2026T14:52:11 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_2")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_2' is clicked on
+
+09-12-2026T14:52:12 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_2' is clicked on
+
+09-12-2026T14:52:12 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_3")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_3' is clicked on
+
+09-12-2026T14:52:12 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_3' is clicked on
+
+09-12-2026T14:52:12 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_4")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_4' is clicked on
+
+09-12-2026T14:52:13 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_4' is clicked on
+
+09-12-2026T14:52:13 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_5")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_5' is clicked on
+
+09-12-2026T14:52:13 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_5' is clicked on
+
+09-12-2026T14:52:13 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Jump to page (131)")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Jump to page (131)' is clicked on
+
+09-12-2026T14:52:14 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Jump to page (131)' is clicked on
+
+09-12-2026T14:52:14 - [TEST_STEP][PASSED] - setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_131"), "30"): Text '30' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_131'
+
+09-12-2026T14:52:15 - [MESSAGE][PASSED] - Text '30' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_131'
+
+09-12-2026T14:52:15 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Go to page")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Go to page' is clicked on
+
+09-12-2026T14:52:15 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Go to page' is clicked on
+
+09-12-2026T14:52:15 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-chevron-down text-slate-400 tr")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-chevron-down text-slate-400 tr' is clicked on
+
+09-12-2026T14:52:16 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-chevron-down text-slate-400 tr' is clicked on
+
+09-12-2026T14:52:16 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_20")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_20' is clicked on
+
+09-12-2026T14:52:16 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_20' is clicked on
+
+09-12-2026T14:52:16 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_2")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_2' is clicked on
+
+09-12-2026T14:52:17 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_2' is clicked on
+
+09-12-2026T14:52:17 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_1")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_1' is clicked on
+
+09-12-2026T14:52:18 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_1' is clicked on
+
+09-12-2026T14:52:18 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+09-12-2026T14:52:21 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/B02_TS010_FilterDataTampil" time="19.588" classname="Test Cases/B02_TS010_FilterDataTampil" status="PASSED">
+         <system-out><![CDATA[09-12-2026T14:52:21 - [TEST_CASE][PASSED] - Test Cases/B02_TS010_FilterDataTampil: Test Cases/B02_TS010_FilterDataTampil
+
+09-12-2026T14:52:21 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+09-12-2026T14:52:21 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+09-12-2026T14:52:21 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+09-12-2026T14:52:21 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+09-12-2026T14:52:22 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+09-12-2026T14:52:22 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-b.vercel.app/dashboard/login"): Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:52:23 - [MESSAGE][PASSED] - Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:52:23 - [TEST_STEP][PASSED] - setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:52:24 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:52:24 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_"), "3yh95Wqd+N/Npeq2i/Z4bA=="): Text ****** has been set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_'
+
+09-12-2026T14:52:24 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_'
+
+09-12-2026T14:52:24 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_MASUK")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:52:25 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:52:25 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+09-12-2026T14:52:30 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+09-12-2026T14:52:30 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:52:32 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:52:32 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding' is clicked on
+
+09-12-2026T14:52:35 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding' is clicked on
+
+09-12-2026T14:52:35 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-chevron-down text-slate-400 tr")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-chevron-down text-slate-400 tr' is clicked on
+
+09-12-2026T14:52:35 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-chevron-down text-slate-400 tr' is clicked on
+
+09-12-2026T14:52:35 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_50")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_50' is clicked on
+
+09-12-2026T14:52:36 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_50' is clicked on
+
+09-12-2026T14:52:36 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-chevron-down text-slate-400 tr")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-chevron-down text-slate-400 tr' is clicked on
+
+09-12-2026T14:52:37 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-chevron-down text-slate-400 tr' is clicked on
+
+09-12-2026T14:52:37 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_100")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_100' is clicked on
+
+09-12-2026T14:52:37 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_100' is clicked on
+
+09-12-2026T14:52:37 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+09-12-2026T14:52:40 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/B02_TS017_TC17_CariTanpaHasil" time="21.413" classname="Test Cases/B02_TS017_TC17_CariTanpaHasil" status="PASSED">
+         <system-out><![CDATA[09-12-2026T14:52:40 - [TEST_CASE][PASSED] - Test Cases/B02_TS017_TC17_CariTanpaHasil: Test Cases/B02_TS017_TC17_CariTanpaHasil
+
+09-12-2026T14:52:40 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+09-12-2026T14:52:40 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+09-12-2026T14:52:41 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+09-12-2026T14:52:41 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+09-12-2026T14:52:43 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+09-12-2026T14:52:43 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-b.vercel.app/dashboard/login"): Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:52:43 - [MESSAGE][PASSED] - Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:52:43 - [TEST_STEP][PASSED] - setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:52:44 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:52:44 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_"), "3yh95Wqd+N/Npeq2i/Z4bA=="): Text ****** has been set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_'
+
+09-12-2026T14:52:45 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_'
+
+09-12-2026T14:52:45 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_MASUK")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:52:45 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:52:45 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+09-12-2026T14:52:50 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+09-12-2026T14:52:50 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:52:52 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:52:52 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding' is clicked on
+
+09-12-2026T14:52:57 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding' is clicked on
+
+09-12-2026T14:52:57 - [TEST_STEP][PASSED] - setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo"), "PT CEVA"): Text 'PT CEVA' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo'
+
+09-12-2026T14:52:58 - [MESSAGE][PASSED] - Text 'PT CEVA' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo'
+
+09-12-2026T14:52:58 - [TEST_STEP][PASSED] - sendKeys(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo"), Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo'
+
+09-12-2026T14:52:59 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo'
+
+09-12-2026T14:52:59 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+09-12-2026T14:53:02 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/B02_TS018_TC18_HapusKataKunci" time="21.528" classname="Test Cases/B02_TS018_TC18_HapusKataKunci" status="PASSED">
+         <system-out><![CDATA[09-12-2026T14:53:02 - [TEST_CASE][PASSED] - Test Cases/B02_TS018_TC18_HapusKataKunci: Test Cases/B02_TS018_TC18_HapusKataKunci
+
+09-12-2026T14:53:02 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+09-12-2026T14:53:02 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+09-12-2026T14:53:03 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+09-12-2026T14:53:03 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+09-12-2026T14:53:04 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+09-12-2026T14:53:04 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-b.vercel.app/login"): Navigate to 'https://pisd-b.vercel.app/login' successfully
+
+09-12-2026T14:53:05 - [MESSAGE][PASSED] - Navigate to 'https://pisd-b.vercel.app/login' successfully
+
+09-12-2026T14:53:05 - [TEST_STEP][PASSED] - setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:53:06 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:53:06 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_"), "3yh95Wqd+N/Npeq2i/Z4bA=="): Text ****** has been set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_'
+
+09-12-2026T14:53:06 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_'
+
+09-12-2026T14:53:06 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_MASUK")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:53:06 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:53:06 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+09-12-2026T14:53:11 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+09-12-2026T14:53:11 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:53:13 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:53:13 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding' is clicked on
+
+09-12-2026T14:53:18 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding' is clicked on
+
+09-12-2026T14:53:18 - [TEST_STEP][PASSED] - setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo"), "BIOB"): Text 'BIOB' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo'
+
+09-12-2026T14:53:19 - [MESSAGE][PASSED] - Text 'BIOB' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo'
+
+09-12-2026T14:53:19 - [TEST_STEP][PASSED] - sendKeys(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo"), Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo'
+
+09-12-2026T14:53:19 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo'
+
+09-12-2026T14:53:19 - [TEST_STEP][PASSED] - setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo"), ""): Text '' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo'
+
+09-12-2026T14:53:20 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo'
+
+09-12-2026T14:53:20 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+09-12-2026T14:53:23 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/B02_TS020_TC20_SortCustomerKlik1AscDescDefault" time="23.321" classname="Test Cases/B02_TS020_TC20_SortCustomerKlik1AscDescDefault" status="PASSED">
+         <system-out><![CDATA[09-12-2026T14:53:23 - [TEST_CASE][PASSED] - Test Cases/B02_TS020_TC20_SortCustomerKlik1AscDescDefault: Test Cases/B02_TS020_TC20_SortCustomerKlik1AscDescDefault
+
+09-12-2026T14:53:23 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+09-12-2026T14:53:23 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+09-12-2026T14:53:24 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+09-12-2026T14:53:24 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+09-12-2026T14:53:25 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+09-12-2026T14:53:25 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-b.vercel.app/dashboard/login"): Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:53:26 - [MESSAGE][PASSED] - Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:53:26 - [TEST_STEP][PASSED] - setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:53:27 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:53:27 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_"), "3yh95Wqd+N/Npeq2i/Z4bA=="): Text ****** has been set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_'
+
+09-12-2026T14:53:27 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_'
+
+09-12-2026T14:53:27 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_MASUK")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:53:28 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:53:28 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+09-12-2026T14:53:33 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+09-12-2026T14:53:33 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:53:35 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:53:35 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding' is clicked on
+
+09-12-2026T14:53:40 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding' is clicked on
+
+09-12-2026T14:53:40 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri' is clicked on
+
+09-12-2026T14:53:40 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri' is clicked on
+
+09-12-2026T14:53:40 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0' is clicked on
+
+09-12-2026T14:53:41 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0' is clicked on
+
+09-12-2026T14:53:41 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-' is clicked on
+
+09-12-2026T14:53:42 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-' is clicked on
+
+09-12-2026T14:53:42 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri_1")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri_1' is clicked on
+
+09-12-2026T14:53:42 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri_1' is clicked on
+
+09-12-2026T14:53:42 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0' is clicked on
+
+09-12-2026T14:53:43 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0' is clicked on
+
+09-12-2026T14:53:43 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-' is clicked on
+
+09-12-2026T14:53:43 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-' is clicked on
+
+09-12-2026T14:53:43 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+09-12-2026T14:53:46 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/B02_TS026_TC26_KombinasiCariDanSort" time="20.533" classname="Test Cases/B02_TS026_TC26_KombinasiCariDanSort" status="PASSED">
+         <system-out><![CDATA[09-12-2026T14:53:46 - [TEST_CASE][PASSED] - Test Cases/B02_TS026_TC26_KombinasiCariDanSort: Test Cases/B02_TS026_TC26_KombinasiCariDanSort
+
+09-12-2026T14:53:47 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+09-12-2026T14:53:47 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+09-12-2026T14:53:48 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+09-12-2026T14:53:48 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+09-12-2026T14:53:49 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+09-12-2026T14:53:49 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-b.vercel.app/dashboard/login"): Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:53:49 - [MESSAGE][PASSED] - Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:53:49 - [TEST_STEP][PASSED] - setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:53:51 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:53:51 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_"), "3yh95Wqd+N/Npeq2i/Z4bA=="): Text ****** has been set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_'
+
+09-12-2026T14:53:51 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_'
+
+09-12-2026T14:53:51 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_MASUK")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:53:51 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:53:51 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+09-12-2026T14:53:56 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+09-12-2026T14:53:56 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:53:58 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:53:58 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding' is clicked on
+
+09-12-2026T14:54:01 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding' is clicked on
+
+09-12-2026T14:54:01 - [TEST_STEP][PASSED] - setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo"), "BIOB"): Text 'BIOB' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo'
+
+09-12-2026T14:54:02 - [MESSAGE][PASSED] - Text 'BIOB' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo'
+
+09-12-2026T14:54:02 - [TEST_STEP][PASSED] - sendKeys(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo"), Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo'
+
+09-12-2026T14:54:02 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo'
+
+09-12-2026T14:54:02 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri' is clicked on
+
+09-12-2026T14:54:03 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down-up h-3.5 w-3.5 shri' is clicked on
+
+09-12-2026T14:54:03 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0' is clicked on
+
+09-12-2026T14:54:03 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-up h-3.5 w-3.5 shrink-0' is clicked on
+
+09-12-2026T14:54:03 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-' is clicked on
+
+09-12-2026T14:54:04 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-down h-3.5 w-3.5 shrink-' is clicked on
+
+09-12-2026T14:54:04 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+09-12-2026T14:54:07 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/B02_TS016_TC16_CariDenganKataKunci" time="22.078" classname="Test Cases/B02_TS016_TC16_CariDenganKataKunci" status="PASSED">
+         <system-out><![CDATA[09-12-2026T14:54:07 - [TEST_CASE][PASSED] - Test Cases/B02_TS016_TC16_CariDenganKataKunci: Test Cases/B02_TS016_TC16_CariDenganKataKunci
+
+09-12-2026T14:54:07 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+09-12-2026T14:54:07 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+09-12-2026T14:54:08 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+09-12-2026T14:54:08 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+09-12-2026T14:54:09 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+09-12-2026T14:54:09 - [TEST_STEP][PASSED] - navigateToUrl("https://pisd-b.vercel.app/dashboard/login"): Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:54:10 - [MESSAGE][PASSED] - Navigate to 'https://pisd-b.vercel.app/dashboard/login' successfully
+
+09-12-2026T14:54:10 - [TEST_STEP][PASSED] - setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id"), "louisawedaring@andima.co.id"): Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:54:11 - [MESSAGE][PASSED] - Text 'louisawedaring@andima.co.id' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_nameandima.co.id'
+
+09-12-2026T14:54:11 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_"), "3yh95Wqd+N/Npeq2i/Z4bA=="): Text ****** has been set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_'
+
+09-12-2026T14:54:12 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_'
+
+09-12-2026T14:54:12 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_MASUK")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:54:12 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_MASUK' is clicked on
+
+09-12-2026T14:54:12 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+09-12-2026T14:54:17 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/svg_lucide lucide-arrow-right h-4 w-4' is clicked on
+
+09-12-2026T14:54:17 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:54:19 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/span_Kinerja Penjualan' is clicked on
+
+09-12-2026T14:54:19 - [TEST_STEP][PASSED] - click(findTestObject("B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding")): Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding' is clicked on
+
+09-12-2026T14:54:24 - [MESSAGE][PASSED] - Object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/button_Lihat tabel outstanding' is clicked on
+
+09-12-2026T14:54:24 - [TEST_STEP][PASSED] - setText(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo"), "BIOB/2608/2768"): Text 'BIOB/2608/2768' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo'
+
+09-12-2026T14:54:26 - [MESSAGE][PASSED] - Text 'BIOB/2608/2768' is set on object 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo'
+
+09-12-2026T14:54:26 - [TEST_STEP][PASSED] - sendKeys(findTestObject("B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo"), Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo'
+
+09-12-2026T14:54:26 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/B02_Outstanding Payment/Page_Andima MID/input_Cari nomor pekerjaan _ jatuh tempo'
+
+09-12-2026T14:54:26 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+09-12-2026T14:54:29 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[09-12-2026T14:51:31 - [TEST_SUITE][PASSED] - 01_TS_B02: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>
