@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC24 Menghapus Seluruh Kriteria Pencarian dan Filter</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>59b6e4b0-2b58-446a-ab45-a03c387e70b4</testCaseGuid>
+</TestCaseEntity>

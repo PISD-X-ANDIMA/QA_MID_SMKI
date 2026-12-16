@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC08 Memperbarui Hasil Pencarian setelah Kata Kunci Diubah</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2967a0d9-e2e7-424e-a331-69de36544b3d</testCaseGuid>
+</TestCaseEntity>

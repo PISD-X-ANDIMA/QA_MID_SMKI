@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Teknologi Informasi</name>
+   <tag></tag>
+   <elementGuidId>32ef9712-294f-4c7f-aec9-28fdba9ccc51</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' whitespace-nowrap ') and contains(concat(' ', normalize-space(@class), ' '), ' border-b ') and contains(concat(' ', normalize-space(@class), ' '), ' block ') and contains(concat(' ', normalize-space(@class), ' '), ' text-inherit ') and contains(concat(' ', normalize-space(@class), ' '), ' outline-none ') and contains(concat(' ', normalize-space(@class), ' '), ' font-medium ') and (@role = 'option') and (position() = 3)]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.whitespace-nowrap.border-b.block.text-inherit.outline-none.font-medium[role=&quot;option&quot;]:nth-child(3)</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>811cc395-b7de-4d59-b856-e1455be51f8c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>2d43a50f-4b74-49aa-b746-4e3b06f8afa5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>option</value>
+      <webElementGuid>e41c0572-13b1-4971-af93-e6aca954bf00</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-selected</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>07da3ee1-db4d-4c9c-9261-d351ccb4cbb7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>block w-full cursor-pointer whitespace-nowrap border-b border-slate-100 px-3.5 py-2 text-left text-inherit outline-none transition-colors last:border-b-0 hover:bg-[#D9E2EC] focus:bg-[#D9E2EC] active:bg-[#D9E2EC] font-medium text-slate-700</value>
+      <webElementGuid>bfe15067-3429-44c5-9c17-6643046eb1e4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Teknologi Informasi</value>
+      <webElementGuid>b91c459b-2e68-4560-81b1-a9b4946b5d74</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-bfc116170ab55a65650ebf4500061df6</value>
+      <webElementGuid>a4c79c1a-af76-4c0e-924b-1df091ff86f9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' whitespace-nowrap ') and contains(concat(' ', normalize-space(@class), ' '), ' border-b ') and contains(concat(' ', normalize-space(@class), ' '), ' block ') and contains(concat(' ', normalize-space(@class), ' '), ' text-inherit ') and contains(concat(' ', normalize-space(@class), ' '), ' outline-none ') and contains(concat(' ', normalize-space(@class), ' '), ' font-medium ') and (@role = 'option') and (position() = 3)]</value>
+      <webElementGuid>86085b8c-2c11-461f-9122-12ef11f24a35</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' whitespace-nowrap ') and contains(concat(' ', normalize-space(@class), ' '), ' border-b ') and contains(concat(' ', normalize-space(@class), ' '), ' block ') and contains(concat(' ', normalize-space(@class), ' '), ' text-inherit ') and contains(concat(' ', normalize-space(@class), ' '), ' outline-none ') and contains(concat(' ', normalize-space(@class), ' '), ' font-medium ') and (@role = 'option') and (position() = 3)]</value>
+      <webElementGuid>74cf9378-a90b-4544-b9ca-58b99a658119</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'Teknologi Informasi' or . = 'Teknologi Informasi')]</value>
+      <webElementGuid>e2efd6f7-0879-4d24-a6c5-ec578e767595</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

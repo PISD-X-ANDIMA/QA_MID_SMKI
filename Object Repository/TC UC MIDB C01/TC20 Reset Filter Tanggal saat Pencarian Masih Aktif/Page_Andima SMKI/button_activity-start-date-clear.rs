@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_activity-start-date-clear</name>
+   <tag></tag>
+   <elementGuidId>46dad583-113f-46f3-bb11-19d58d9b0b2b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'activity-start-date-clear']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#activity-start-date-clear</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>d8bf40fc-67c8-40e4-b737-ce6392897103</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>activity-start-date-clear</value>
+      <webElementGuid>3f8af063-389b-4dca-b1bc-5aad8f22d70c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>e9848b88-2ebb-4541-b94c-68937a1d9b41</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mt-2 rounded px-2 py-1 text-xs hover:bg-slate-100</value>
+      <webElementGuid>28c7d0e8-abb1-4fd6-9e53-5e621d317ee6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Hapus tanggal</value>
+      <webElementGuid>3a31c77b-53cc-4ed5-96b6-7e06619934b8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-ba1081ce170aacc3b0a32e1d105c2a5a</value>
+      <webElementGuid>62cb47df-b0e1-4a9f-9886-11eb904d7b87</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'activity-start-date-clear']</value>
+      <webElementGuid>18b815f2-faf9-48a8-9a37-7796b9cb3aa9</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'activity-start-date-clear']</value>
+      <webElementGuid>2b23f722-2aa4-46ac-b787-3ddc934bde14</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@id = 'activity-start-date-clear' and @type = 'button' and (text() = 'Hapus tanggal' or . = 'Hapus tanggal')]</value>
+      <webElementGuid>8771df74-995f-4540-90fe-8f9d327d34ed</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

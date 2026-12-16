@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_landing-module-it</name>
+   <tag></tag>
+   <elementGuidId>6fbddaca-b26f-448e-b8e3-2518a08a849a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'landing-module-it']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#landing-module-it</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>be834fe0-94ea-4e58-acab-372471fb724a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>e77549de-f34f-448d-86a6-152c678c0d29</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>landing-module-it</value>
+      <webElementGuid>e2e0e914-8ea8-4fe4-b1ed-60e063c19ec0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>group relative flex flex-col justify-between rounded-2xl border p-6 text-left shadow-xl transition-all duration-300 hover:-translate-y-1.5 hover:shadow-2xl cursor-pointer overflow-hidden</value>
+      <webElementGuid>503ffd06-af33-4081-87e3-255fa38f3fab</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>ITInformation Security ManagementManajemen keamanan informasi, audit log aktivitas, dan keaktifan akun sistem.Masuk Modul</value>
+      <webElementGuid>29410106-1057-48da-b877-2e8338405348</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-0e470c96ca77000b13423bc0f2b42154</value>
+      <webElementGuid>e13d3081-359c-400a-b669-934f08093e3f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'landing-module-it']</value>
+      <webElementGuid>17bd3b3f-b6d6-43db-8bcb-885114a78dab</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'landing-module-it']</value>
+      <webElementGuid>fda27ea6-6c21-491d-aaca-c0b503cb483e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @id = 'landing-module-it' and (text() = 'ITInformation Security ManagementManajemen keamanan informasi, audit log aktivitas, dan keaktifan akun sistem.Masuk Modul' or . = 'ITInformation Security ManagementManajemen keamanan informasi, audit log aktivitas, dan keaktifan akun sistem.Masuk Modul')]</value>
+      <webElementGuid>8b38e59f-6f4e-4b6d-b4a8-a7b384550950</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

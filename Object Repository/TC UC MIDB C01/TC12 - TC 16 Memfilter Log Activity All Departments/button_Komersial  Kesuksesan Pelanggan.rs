@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Komersial  Kesuksesan Pelanggan</name>
+   <tag></tag>
+   <elementGuidId>ccf3708c-5aec-425f-abdb-6af78282e898</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' whitespace-nowrap ') and contains(concat(' ', normalize-space(@class), ' '), ' border-b ') and contains(concat(' ', normalize-space(@class), ' '), ' block ') and contains(concat(' ', normalize-space(@class), ' '), ' text-inherit ') and contains(concat(' ', normalize-space(@class), ' '), ' outline-none ') and contains(concat(' ', normalize-space(@class), ' '), ' font-medium ') and (@role = 'option') and (position() = 5)]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.whitespace-nowrap.border-b.block.text-inherit.outline-none.font-medium[role=&quot;option&quot;]:nth-child(5)</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>2080adb4-66de-4900-b666-11acd1f216b9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>d65e3ee2-b90e-4ca1-b4ad-142cd75dfeab</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>option</value>
+      <webElementGuid>3c68b676-bf65-46d2-a65d-3ff7a2c980ef</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-selected</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>19ce9790-7acb-45b0-98b9-8438646e477b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>block w-full cursor-pointer whitespace-nowrap border-b border-slate-100 px-3.5 py-2 text-left text-inherit outline-none transition-colors last:border-b-0 hover:bg-[#D9E2EC] focus:bg-[#D9E2EC] active:bg-[#D9E2EC] font-medium text-slate-700</value>
+      <webElementGuid>19eea9de-efd3-4be7-a4d3-79fef8375df5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Komersial &amp; Kesuksesan Pelanggan</value>
+      <webElementGuid>e724de78-4c76-4f0c-9c5e-f1938bffa1f9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-02b4123cbe4b6cc57073daff3412696b</value>
+      <webElementGuid>86bcda89-cc82-4fa4-8830-7ece5ae23e4e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' whitespace-nowrap ') and contains(concat(' ', normalize-space(@class), ' '), ' border-b ') and contains(concat(' ', normalize-space(@class), ' '), ' block ') and contains(concat(' ', normalize-space(@class), ' '), ' text-inherit ') and contains(concat(' ', normalize-space(@class), ' '), ' outline-none ') and contains(concat(' ', normalize-space(@class), ' '), ' font-medium ') and (@role = 'option') and (position() = 5)]</value>
+      <webElementGuid>6d6ef49d-bbed-48c1-abdb-eb2d1ff30c64</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' whitespace-nowrap ') and contains(concat(' ', normalize-space(@class), ' '), ' border-b ') and contains(concat(' ', normalize-space(@class), ' '), ' block ') and contains(concat(' ', normalize-space(@class), ' '), ' text-inherit ') and contains(concat(' ', normalize-space(@class), ' '), ' outline-none ') and contains(concat(' ', normalize-space(@class), ' '), ' font-medium ') and (@role = 'option') and (position() = 5)]</value>
+      <webElementGuid>b72dd450-f6a9-4998-899d-2ee550fc5541</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'Komersial &amp; Kesuksesan Pelanggan' or . = 'Komersial &amp; Kesuksesan Pelanggan')]</value>
+      <webElementGuid>b7f96a36-d6ce-4f3d-8b3d-bafb4f61e935</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

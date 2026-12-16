@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Sumber Daya Manusia  Budaya</name>
+   <tag></tag>
+   <elementGuidId>d61aea00-c135-4452-b7a8-9826383622d4</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'button' and (text() = 'Sumber Daya Manusia &amp; Budaya' or . = 'Sumber Daya Manusia &amp; Budaya')]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' whitespace-nowrap ') and contains(concat(' ', normalize-space(@class), ' '), ' border-b ') and contains(concat(' ', normalize-space(@class), ' '), ' block ') and contains(concat(' ', normalize-space(@class), ' '), ' text-inherit ') and contains(concat(' ', normalize-space(@class), ' '), ' outline-none ') and contains(concat(' ', normalize-space(@class), ' '), ' text-left ') and contains(concat(' ', normalize-space(@class), ' '), ' font-medium ') and (@role = 'option') and (position() = 2)]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.whitespace-nowrap.border-b.block.text-inherit.outline-none.text-left.font-medium[role=&quot;option&quot;]:nth-child(2)</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>6163d3fd-edc3-4a94-995f-6e9a5dc7fe96</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>c070e460-fb25-4af6-85f9-1f54f4ffda0e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>option</value>
+      <webElementGuid>290405e3-d6ea-4a00-b13d-352c0539601c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-selected</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>d3449bb0-96a8-4988-971c-0c625ec7310f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>block w-full cursor-pointer whitespace-nowrap border-b border-slate-100 px-3.5 py-2 text-left text-inherit outline-none transition-colors last:border-b-0 hover:bg-[#D9E2EC] focus:bg-[#D9E2EC] active:bg-[#D9E2EC] font-medium text-slate-700</value>
+      <webElementGuid>11227b0a-5c01-4866-be9a-5ca86738d038</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Sumber Daya Manusia &amp; Budaya</value>
+      <webElementGuid>357a1f97-e153-48e2-b743-a883a09c9c17</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-2ca8ecf253dc414120d334ea904bf583</value>
+      <webElementGuid>f4bdc3a6-bfbb-4eae-ac81-963689e97032</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' whitespace-nowrap ') and contains(concat(' ', normalize-space(@class), ' '), ' border-b ') and contains(concat(' ', normalize-space(@class), ' '), ' block ') and contains(concat(' ', normalize-space(@class), ' '), ' text-inherit ') and contains(concat(' ', normalize-space(@class), ' '), ' outline-none ') and contains(concat(' ', normalize-space(@class), ' '), ' text-left ') and contains(concat(' ', normalize-space(@class), ' '), ' font-medium ') and (@role = 'option') and (position() = 2)]</value>
+      <webElementGuid>f1952d2c-48c7-40b3-abd3-72a8d0d59cb2</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' whitespace-nowrap ') and contains(concat(' ', normalize-space(@class), ' '), ' border-b ') and contains(concat(' ', normalize-space(@class), ' '), ' block ') and contains(concat(' ', normalize-space(@class), ' '), ' text-inherit ') and contains(concat(' ', normalize-space(@class), ' '), ' outline-none ') and contains(concat(' ', normalize-space(@class), ' '), ' text-left ') and contains(concat(' ', normalize-space(@class), ' '), ' font-medium ') and (@role = 'option') and (position() = 2)]</value>
+      <webElementGuid>335344db-6d34-4ad4-8f4d-441e9eb2658e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'Sumber Daya Manusia &amp; Budaya' or . = 'Sumber Daya Manusia &amp; Budaya')]</value>
+      <webElementGuid>5ee4ce8d-0a13-483c-b8d5-189e16a50fd0</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

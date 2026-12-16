@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC10 Menghapus Kata Kunci saat Filter Department Masih Aktif</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ad04865d-2457-46d2-9aee-de05cee55629</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC20 Reset Filter Tanggal saat Pencarian Masih Aktiff</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0c48039c-fb7a-4c40-801a-31c10f8eb17e</testCaseGuid>
+</TestCaseEntity>

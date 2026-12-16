@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC23 Menggunakan Pencarian, Department, dan Rentang Tanggal Bersamaan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7b7ddbb1-d703-4d89-9d5c-c286aec88cf8</testCaseGuid>
+</TestCaseEntity>

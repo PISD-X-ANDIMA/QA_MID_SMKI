@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC25 Menolak Akses Log Activity melalui Menu oleh Non-Tim IT</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>77c2669b-494a-4ba8-a9d0-d4a338499e53</testCaseGuid>
+</TestCaseEntity>

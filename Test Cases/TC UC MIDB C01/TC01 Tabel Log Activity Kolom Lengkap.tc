@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC01 Tabel Log Activity Kolom Lengkap</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>95e1eae0-1fce-48c5-aaf7-492e507a8aee</testCaseGuid>
+</TestCaseEntity>

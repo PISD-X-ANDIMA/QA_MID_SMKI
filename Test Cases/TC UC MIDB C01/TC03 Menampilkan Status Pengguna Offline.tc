@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC03 Menampilkan Status Pengguna Offline</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>31767803-fb8d-4a50-aea6-4f611473731a</testCaseGuid>
+</TestCaseEntity>

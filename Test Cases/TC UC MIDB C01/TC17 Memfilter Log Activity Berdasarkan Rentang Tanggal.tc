@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC17 Memfilter Log Activity Berdasarkan Rentang Tanggal</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e5f5193a-c4c6-4a1f-962f-0c946ff86d2b</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>svg_h-3.5 w-3.5 shrink-0 fill-none stroke-curren</name>
+   <tag></tag>
+   <elementGuidId>fbcda779-2cc3-4c11-9207-9a32c52283bc</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@aria-label = 'Filter departemen']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' fill-none ') and contains(concat(' ', normalize-space(@class), ' '), ' stroke-current ') and contains(concat(' ', normalize-space(@class), ' '), ' transition-transform ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[aria-label=&quot;Filter\ departemen&quot;] .fill-none.stroke-current.transition-transform</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>svg</value>
+      <webElementGuid>e75805e1-10be-417c-86e6-2bdf07ec9981</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-hidden</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>792c8735-7309-48d0-8078-b87f87a3c7c6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>viewBox</name>
+      <type>Main</type>
+      <value>0 0 24 24</value>
+      <webElementGuid>c3be509b-56db-4cd7-bd6c-bceb997c272a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>h-3.5 w-3.5 shrink-0 fill-none stroke-current stroke-2 transition-transform </value>
+      <webElementGuid>490d7783-ec63-447c-a322-c75c9a42c36e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>stroke-linecap</name>
+      <type>Main</type>
+      <value>round</value>
+      <webElementGuid>435f7216-995f-47e3-a35e-43753122a039</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>stroke-linejoin</name>
+      <type>Main</type>
+      <value>round</value>
+      <webElementGuid>7ad6e4d2-be7b-4a3f-a0f6-0a56ff79ba49</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-daab4f5e554104a1978362682ca24e39</value>
+      <webElementGuid>897e78a9-7a8f-4004-8bad-736de27348a2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@aria-label = 'Filter departemen']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' fill-none ') and contains(concat(' ', normalize-space(@class), ' '), ' stroke-current ') and contains(concat(' ', normalize-space(@class), ' '), ' transition-transform ')]</value>
+      <webElementGuid>e6a53d7d-4194-4c8d-9281-463d2bc8dcfc</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@aria-label = 'Filter departemen']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' fill-none ') and contains(concat(' ', normalize-space(@class), ' '), ' stroke-current ') and contains(concat(' ', normalize-space(@class), ' '), ' transition-transform ')]</value>
+      <webElementGuid>e64f2295-13b9-4641-8263-1b13f190b1a3</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC07 Mencari Log Activity dengan Kata Kunci yang Sesuai</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ebdf98f1-501d-4310-9bda-ff9ff516111b</testCaseGuid>
+</TestCaseEntity>

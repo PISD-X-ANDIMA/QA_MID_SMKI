@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC19 Reset Filter Tanggal tanpa Kriteria Lain</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3dbc360a-2cb1-499f-9ef0-c30088ce5fb3</testCaseGuid>
+</TestCaseEntity>

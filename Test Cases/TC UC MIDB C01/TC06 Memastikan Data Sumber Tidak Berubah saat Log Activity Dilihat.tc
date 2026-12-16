@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC06 Memastikan Data Sumber Tidak Berubah saat Log Activity Dilihat</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b88dab68-b714-45ea-a938-2863bd08ea3c</testCaseGuid>
+</TestCaseEntity>

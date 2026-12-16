@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC09 Menghapus Kata Kunci tanpa Filter Aktif</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f6229b68-d8c9-4546-9968-c7f8a133792e</testCaseGuid>
+</TestCaseEntity>

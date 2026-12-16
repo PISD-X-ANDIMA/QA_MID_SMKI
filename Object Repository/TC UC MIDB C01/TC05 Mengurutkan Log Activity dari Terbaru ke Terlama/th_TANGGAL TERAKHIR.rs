@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>th_TANGGAL TERAKHIR</name>
+   <tag></tag>
+   <elementGuidId>58fda2f2-2ea1-4963-99de-d3335ff6b70c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@aria-sort = 'descending']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[aria-sort=&quot;descending&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>th</value>
+      <webElementGuid>074bbe37-85e5-40f0-b46f-bf1303cd60c8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>scope</name>
+      <type>Main</type>
+      <value>col</value>
+      <webElementGuid>77a8ac3d-55fe-4e8f-bfc7-f3bb4cc9869c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-sort</name>
+      <type>Main</type>
+      <value>descending</value>
+      <webElementGuid>1009348a-49c7-4116-9d63-5b21cddefb3d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>TANGGAL TERAKHIR</value>
+      <webElementGuid>c2e77a75-2483-45cb-81d3-4004a86ffdc9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-9f47b7bd970d2f33c16fea6b549826cf</value>
+      <webElementGuid>683dbad2-8aed-4745-bc1e-489ee83b9942</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@aria-sort = 'descending']</value>
+      <webElementGuid>0830acf6-0ed0-4f53-935b-e98270545a02</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@aria-sort = 'descending']</value>
+      <webElementGuid>66641f5b-2f96-4bb7-be69-e7ac762cafe4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//th[(text() = 'TANGGAL TERAKHIR' or . = 'TANGGAL TERAKHIR')]</value>
+      <webElementGuid>9cc1c425-cb5a-469b-bdb2-5dd0c87a0d80</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

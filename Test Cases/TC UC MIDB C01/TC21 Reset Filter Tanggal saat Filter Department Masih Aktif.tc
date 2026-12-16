@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC21 Reset Filter Tanggal saat Filter Department Masih Aktif</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>95088a36-6bc7-4cff-b7b1-61c1432a0d32</testCaseGuid>
+</TestCaseEntity>

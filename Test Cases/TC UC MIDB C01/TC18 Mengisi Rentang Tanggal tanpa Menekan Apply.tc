@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC18 Mengisi Rentang Tanggal tanpa Menekan Apply</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>20e04f13-3dd0-4110-881c-a35b77bd8885</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC22 Reset Filter Tanggal saat Pencarian dan Department Masih Aktif</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>867547c3-05a9-4bb1-875f-8740e8528db5</testCaseGuid>
+</TestCaseEntity>
