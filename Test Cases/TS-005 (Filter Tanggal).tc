@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS-005 (Filter Tanggal)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1ebd8ab0-7143-42b0-b8f3-de5e5f1cb0a7</testCaseGuid>
+</TestCaseEntity>

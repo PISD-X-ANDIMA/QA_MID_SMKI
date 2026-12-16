@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>svg_Tertunda</name>
+   <tag></tag>
+   <elementGuidId>460fa172-0b96-4f5d-b4f2-804a7f4a966d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='Tertunda'])[2]/following::*[name()='svg'][1]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>svg</value>
+      <webElementGuid>c0441c47-f98b-42cb-b302-65a1e7fb5cd0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-hidden</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>13c1d9fd-1d05-42e6-877c-4134dee33b8c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>viewBox</name>
+      <type>Main</type>
+      <value>0 0 24 24</value>
+      <webElementGuid>6ed9b545-fde5-40ed-bee4-f18f6090a71a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>h-3.5 w-3.5 shrink-0 fill-none stroke-current stroke-2 transition-transform </value>
+      <webElementGuid>f65d2d72-4b44-4c99-9f63-02608f396d05</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>stroke-linecap</name>
+      <type>Main</type>
+      <value>round</value>
+      <webElementGuid>934143c2-c7f8-4da1-bf91-9af7600d7de9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>stroke-linejoin</name>
+      <type>Main</type>
+      <value>round</value>
+      <webElementGuid>26969489-9731-4396-bc1c-ea428b9e9956</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;poppins_d881fd50-module__9OsCwW__variable inter_1ec0685a-module__ODW2ua__variable&quot;]/body[@class=&quot;font-sans antialiased&quot;]/main[@class=&quot;relative flex h-dvh w-screen overflow-hidden bg-black m-0 p-0 box-border&quot;]/section[@class=&quot;flex h-dvh min-w-0 flex-1 flex-col overflow-hidden bg-white box-border&quot;]/main[@class=&quot;min-h-0 flex-1 bg-[#f1f3fc] box-border mid-viewport-main overflow-y-auto p-3&quot;]/div[@class=&quot;mid-viewport-page space-y-3&quot;]/div[@class=&quot;mid-issue-overview space-y-3&quot;]/section[@class=&quot;mid-issue-filters flex flex-wrap items-end gap-3 rounded-2xl border border-slate-200/80 bg-white p-3 shadow-xs&quot;]/div[@class=&quot;font-[family-name:var(--font-poppins)] text-xs font-semibold text-slate-500&quot;]/div[@class=&quot;relative min-w-0 mt-1.5 w-36 font-[family-name:var(--font-inter)] text-sm&quot;]/button[@class=&quot;flex cursor-pointer items-center justify-between gap-2 outline-none transition-colors hover:bg-[#D9E2EC] focus-visible:ring-2 focus-visible:ring-slate-300 h-10 cursor-pointer rounded-lg border border-slate-200 bg-white px-3 font-sans text-sm font-medium text-slate-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-400 w-full&quot;]/svg[@class=&quot;h-3.5 w-3.5 shrink-0 fill-none stroke-current stroke-2 transition-transform&quot;]</value>
+      <webElementGuid>ad06466d-1d74-4f70-a2e8-efe45232fc52</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tertunda'])[2]/following::*[name()='svg'][1]</value>
+      <webElementGuid>8801c673-3b63-497c-9ce8-63c545d16724</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Semua Prioritas'])[1]/preceding::*[name()='svg'][1]</value>
+      <webElementGuid>0ac87c5b-a061-4148-a0b7-190bbc720b15</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

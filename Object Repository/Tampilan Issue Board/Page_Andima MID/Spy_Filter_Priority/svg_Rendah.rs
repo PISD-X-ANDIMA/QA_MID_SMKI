@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>svg_Rendah</name>
+   <tag></tag>
+   <elementGuidId>bab237fb-7b23-4fe7-9356-e83e8f4030fc</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='Rendah'])[1]/following::*[name()='svg'][1]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>svg</value>
+      <webElementGuid>745db29e-dab3-44ac-8f82-4c32cd56cab4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-hidden</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>d3a13bdf-abd1-4e7c-bece-624605d5032c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>viewBox</name>
+      <type>Main</type>
+      <value>0 0 24 24</value>
+      <webElementGuid>beea65d6-2b6b-419d-be7b-dcf9cf4a8d54</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>h-3.5 w-3.5 shrink-0 fill-none stroke-current stroke-2 transition-transform </value>
+      <webElementGuid>2af9fe3b-9f9c-44a0-9c34-3ad69db0b89d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>stroke-linecap</name>
+      <type>Main</type>
+      <value>round</value>
+      <webElementGuid>53e21358-75bd-46cf-bcbe-21ea42ca6ba0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>stroke-linejoin</name>
+      <type>Main</type>
+      <value>round</value>
+      <webElementGuid>cb4c7adc-74de-4b0f-ac25-9fc013ba28fb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;poppins_d881fd50-module__9OsCwW__variable inter_1ec0685a-module__ODW2ua__variable&quot;]/body[@class=&quot;font-sans antialiased&quot;]/main[@class=&quot;relative flex h-dvh w-screen overflow-hidden bg-black m-0 p-0 box-border&quot;]/section[@class=&quot;flex h-dvh min-w-0 flex-1 flex-col overflow-hidden bg-white box-border&quot;]/main[@class=&quot;min-h-0 flex-1 bg-[#f1f3fc] box-border mid-viewport-main overflow-y-auto p-3&quot;]/div[@class=&quot;mid-viewport-page space-y-3&quot;]/div[@class=&quot;mid-issue-overview space-y-3&quot;]/section[@class=&quot;mid-issue-filters flex flex-wrap items-end gap-3 rounded-2xl border border-slate-200/80 bg-white p-3 shadow-xs&quot;]/div[@class=&quot;font-[family-name:var(--font-poppins)] text-xs font-semibold text-slate-500&quot;]/div[@class=&quot;relative min-w-0 mt-1.5 w-36 font-[family-name:var(--font-inter)] text-sm&quot;]/button[@class=&quot;flex cursor-pointer items-center justify-between gap-2 outline-none transition-colors hover:bg-[#D9E2EC] focus-visible:ring-2 focus-visible:ring-slate-300 h-10 cursor-pointer rounded-lg border border-slate-200 bg-white px-3 font-sans text-sm font-medium text-slate-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-400 w-full&quot;]/svg[@class=&quot;h-3.5 w-3.5 shrink-0 fill-none stroke-current stroke-2 transition-transform&quot;]</value>
+      <webElementGuid>f8938aa6-6147-487d-be66-58e673391d2c</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Rendah'])[1]/following::*[name()='svg'][1]</value>
+      <webElementGuid>9be0d58e-9337-4015-a04b-081cb521cc59</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Rentang tanggal (diterima)'])[1]/preceding::*[name()='svg'][1]</value>
+      <webElementGuid>9af745d8-7383-44e1-a31e-0b9f59d2e6fe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='sampai'])[1]/preceding::*[name()='svg'][2]</value>
+      <webElementGuid>5125c4aa-3741-4459-8bc0-dd933b09691d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

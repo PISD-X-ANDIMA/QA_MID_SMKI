@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_7</name>
+   <tag></tag>
+   <elementGuidId>d2d984b5-855f-4ca3-9d28-285d67ae1552</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' place-items-center ') and contains(concat(' ', normalize-space(@class), ' '), ' grid ') and contains(concat(' ', normalize-space(@class), ' '), ' rounded-full ') and contains(concat(' ', normalize-space(@class), ' '), ' transition-all ') and contains(concat(' ', normalize-space(@class), ' '), ' font-medium ') and (name() = 'button') and (position() = 7)]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>button.place-items-center.grid.rounded-full.transition-all.font-medium:nth-child(7)</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>073ced3b-33e7-4c5a-b414-4478c3c77643</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>a4744a54-5b8f-41d9-b435-0ab6b293e140</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>grid size-6 place-items-center rounded-full text-[12px] transition-all cursor-pointer text-slate-600 hover:text-[#1565d8] hover:bg-slate-50 font-medium</value>
+      <webElementGuid>34b15516-251a-4d29-bd00-e2202f457fcf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>7</value>
+      <webElementGuid>96ed89e7-af59-445f-b3b9-ef08154d49d6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-f1fcaa125141f2293cba67bf4800dc1f</value>
+      <webElementGuid>4f71cc58-6087-43d9-98ea-cbf0382350d2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' place-items-center ') and contains(concat(' ', normalize-space(@class), ' '), ' grid ') and contains(concat(' ', normalize-space(@class), ' '), ' rounded-full ') and contains(concat(' ', normalize-space(@class), ' '), ' transition-all ') and contains(concat(' ', normalize-space(@class), ' '), ' font-medium ') and (name() = 'button') and (position() = 7)]</value>
+      <webElementGuid>88b25b6d-2941-431a-91fc-2112d359851e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' place-items-center ') and contains(concat(' ', normalize-space(@class), ' '), ' grid ') and contains(concat(' ', normalize-space(@class), ' '), ' rounded-full ') and contains(concat(' ', normalize-space(@class), ' '), ' transition-all ') and contains(concat(' ', normalize-space(@class), ' '), ' font-medium ') and (name() = 'button') and (position() = 7)]</value>
+      <webElementGuid>8f3fcaa0-87f0-4167-b929-bd67fae7c144</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = '7' or . = '7')]</value>
+      <webElementGuid>e3c7b987-2303-48d3-b8aa-bab1173cc1b7</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

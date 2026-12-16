@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS-010 (Reset Filter)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b54ea6a7-2079-4de1-9e2a-6dcfd9ea764e</testCaseGuid>
+</TestCaseEntity>

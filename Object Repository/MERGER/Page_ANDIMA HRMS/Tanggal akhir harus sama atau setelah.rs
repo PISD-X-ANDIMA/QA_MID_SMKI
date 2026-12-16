@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Tanggal akhir harus sama atau setelah</name>
+   <tag></tag>
+   <elementGuidId>b1bd1d1b-8ac7-420c-aa2e-225ea6f50c07</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#issue-date-error</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//p[@id='issue-date-error']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>47546cc2-5653-4ac2-83e5-8aae2d1dbf05</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>issue-date-error</value>
+      <webElementGuid>d899b5d7-0116-4a60-b8eb-cbfa2f94bf25</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>alert</value>
+      <webElementGuid>e5284d5e-fbd2-424b-87ba-1acead552775</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full text-sm text-rose-600</value>
+      <webElementGuid>42649ce6-0c1b-4eb7-b8f0-c2159e1033f0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Tanggal akhir harus sama atau setelah tanggal mulai.</value>
+      <webElementGuid>8a341838-2d02-439f-834b-e634038d840c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;issue-date-error&quot;)</value>
+      <webElementGuid>8a9021f7-ddf0-4a9a-9853-38315303911b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//p[@id='issue-date-error']</value>
+      <webElementGuid>dfc586c3-43e8-4a70-8813-39a03e7ccac4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Atur ulang'])[1]/following::p[1]</value>
+      <webElementGuid>8885b4fc-d8a5-47f2-9dc5-23e4b29fc95a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='sampai'])[1]/following::p[1]</value>
+      <webElementGuid>c0cdf19e-ceea-4b1f-bfc2-795e64b197f8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Issue per Departemen'])[1]/preceding::p[1]</value>
+      <webElementGuid>4078897d-f876-4a02-acee-d56d7fe6c11f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Lihat tabel'])[1]/preceding::p[1]</value>
+      <webElementGuid>af4f040b-40d3-4a7e-96c3-99146915bf8f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Tanggal akhir harus sama atau setelah tanggal mulai.']/parent::*</value>
+      <webElementGuid>16d613db-9b69-49c1-9661-696dc69fabd4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//section[2]/p</value>
+      <webElementGuid>ded8703a-2bb6-426b-bac0-487f4a001ec3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[@id = 'issue-date-error' and (text() = 'Tanggal akhir harus sama atau setelah tanggal mulai.' or . = 'Tanggal akhir harus sama atau setelah tanggal mulai.')]</value>
+      <webElementGuid>350f300c-0cbb-42f6-9cc2-7de7c4ad4a01</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

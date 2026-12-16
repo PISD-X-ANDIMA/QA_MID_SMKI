@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS-006 Negatif (Eror filter tanggal akhir tidak diisi)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a7ed8044-b4bf-4bb7-ad5f-b60b421a4f8a</testCaseGuid>
+</TestCaseEntity>
