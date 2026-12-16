@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC001-Login - TC12-Auto-logout harian pukul 00-00-00 (QA_MID_B2 - Jiopany Aritonang 241713036)</description>
+   <name>TC11-Auto-logout harian pukul 00-00-00</name>
+   <tag>QA_MID_B2</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>660522b1-35a3-4b04-bb44-115ea25dd16b</testCaseGuid>
+</TestCaseEntity>

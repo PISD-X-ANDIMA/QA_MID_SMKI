@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description>Recorded/Verified TestObject for UC003</description>
+   <name>card_Departemen_CCR</name>
+   <tag>QA_MID_B2</tag>
+   <elementGuidId>b115fa3f-b9ad-4458-abb6-7e0c75f2d25c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[contains(text(),'CCR')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>5da5c4a9-d62d-4f21-bcd4-fe6e7cda7407</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[contains(text(),'CCR')]</value>
+      <webElementGuid>4269f456-d73d-4acc-af78-55bde6724080</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

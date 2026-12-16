@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<WebElementEntity>
+   <description></description>
+   <name>input_nameandima.co.id_1</name>
+   <tag></tag>
+   <elementGuidId>41153cc2-77f1-4acf-bbf8-e5ea756ca881</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>input[type="email"][placeholder="name@andima.co.id"]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@type='email' and @placeholder='name@andima.co.id']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>d1ff548d-b6d9-4df2-b6cc-ab2d9d016348</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>name@andima.co.id</value>
+      <webElementGuid>07feece0-1478-48d0-b2aa-c0506ea93256</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full px-4 py-3 sm:py-3.5 rounded-xl bg-white/70 backdrop-blur-md text-[#0D1B2A] placeholder-[#64748B] text-base sm:text-sm focus:outline-none transition-all disabled:opacity-50 border border-white/90 shadow-[inset_0_2px_4px_rgba(0,0,0,0.04)] focus:bg-white focus:border-[#3B6FF5] focus:ring-2 focus:ring-[#3B6FF5]/30 font-medium</value>
+      <webElementGuid>5e9773f1-c76b-42f8-84ed-25616389e038</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>email</value>
+      <webElementGuid>c727ddaa-ba42-4a0b-98b9-b159b4feae16</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-d1c9d4dda3c24ba2f87152451bc5c791</value>
+      <webElementGuid>43c9ad23-e3e0-4e53-ac06-b20b14f80565</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@type='email' and @placeholder='name@andima.co.id']</value>
+      <webElementGuid>9c278ac3-b921-4b0e-abd1-eb5393466d4c</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//input[@type='email' and @placeholder='name@andima.co.id']</value>
+      <webElementGuid>87018a50-ec94-4f77-aa71-9ccff525a60a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@placeholder = 'name@andima.co.id' and @type = 'email']</value>
+      <webElementGuid>e4428adc-4473-4df8-91c4-500778e4fae8</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC003-Pantau_Ringkas_Dept - TC1-Data valid tampil pada dashboard terintegrasi (QA_MID_B2 - Jiopany Aritonang 241713036)</description>
+   <name>TC1-Data valid tampil pada dashboard terintegrasi</name>
+   <tag>QA_MID_B2</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d80d3ca0-8b64-4c92-ba8d-ed42961ef1d4</testCaseGuid>
+</TestCaseEntity>

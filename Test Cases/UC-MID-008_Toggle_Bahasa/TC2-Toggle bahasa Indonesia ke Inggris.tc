@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC008-Toggle_Bahasa - TC2-Toggle bahasa Indonesia ke Inggris (QA_MID_B2 - Jiopany Aritonang 241713036)</description>
+   <name>TC2-Toggle bahasa Indonesia ke Inggris</name>
+   <tag>QA_MID_B2</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f5d3e203-f7de-4700-abd2-35c27dff0ecf</testCaseGuid>
+</TestCaseEntity>

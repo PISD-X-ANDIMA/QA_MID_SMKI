@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC003-Pantau_Ringkas_Dept - TC5-Filter chart berdasarkan rentang waktu (QA_MID_B2 - Jiopany Aritonang 241713036)</description>
+   <name>TC2-Filter chart berdasarkan rentang waktu</name>
+   <tag>QA_MID_B2</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e8034a4e-a582-4f57-bd7f-f1436bbfe44c</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC2-Nonaktif Akun</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>32125f9b-0453-4f8c-8d69-2ef959d3fa1f</testCaseGuid>
+</TestCaseEntity>

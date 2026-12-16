@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC001-Login - TC4-Email domain tidak valid (QA_MID_B2 - Jiopany Aritonang 241713036)</description>
+   <name>TC4-Email domain tidak valid</name>
+   <tag>QA_MID_B2</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>edfa2b70-e301-4678-88ee-50673943a968</testCaseGuid>
+</TestCaseEntity>

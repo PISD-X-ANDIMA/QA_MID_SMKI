@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC008-Toggle_Bahasa - TC1-Bahasa default saat akses pertama (QA_MID_B2 - Jiopany Aritonang 241713036)</description>
+   <name>TC1-Bahasa default saat akses pertama</name>
+   <tag>QA_MID_B2</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>51b8a1a0-59a9-49ad-8293-80f33495eb8c</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description>Recorded/Verified TestObject for UC008</description>
+   <name>btn_LangEN</name>
+   <tag>QA_MID_B2</tag>
+   <elementGuidId>c20a69ab-78ce-4ff8-9077-3bcd6e872fff</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[normalize-space()='EN']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>5cc165a0-7a75-4ebe-b476-7aabe1f399b1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//button[normalize-space()='EN']</value>
+      <webElementGuid>587dcb58-4545-4a08-b6cd-6a5d52acb6b6</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

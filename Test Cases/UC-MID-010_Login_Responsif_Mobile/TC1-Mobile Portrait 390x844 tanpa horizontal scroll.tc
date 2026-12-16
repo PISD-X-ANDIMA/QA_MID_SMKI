@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC010-Login_Responsif_Mobile - TC1-Mobile Portrait 390x844 tanpa horizontal scroll (QA_MID_B2 - Jiopany Aritonang 241713036)</description>
+   <name>TC1-Mobile Portrait 390x844 tanpa horizontal scroll</name>
+   <tag>QA_MID_B2</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>493793be-1ead-4583-a1fa-2c254fcf4092</testCaseGuid>
+</TestCaseEntity>

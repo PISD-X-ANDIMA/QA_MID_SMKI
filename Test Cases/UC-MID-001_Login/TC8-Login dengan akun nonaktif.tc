@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC001-Login - TC8-Login dengan akun nonaktif (QA_MID_B2 - Jiopany Aritonang 241713036)</description>
+   <name>TC8-Login dengan akun nonaktif</name>
+   <tag>QA_MID_B2</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cdac62b5-c799-4211-9b71-27c4ef5b674c</testCaseGuid>
+</TestCaseEntity>

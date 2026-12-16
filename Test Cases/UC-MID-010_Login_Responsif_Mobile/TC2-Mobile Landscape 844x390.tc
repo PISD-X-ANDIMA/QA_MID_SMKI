@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC010-Login_Responsif_Mobile - TC2-Mobile Landscape 844x390 (QA_MID_B2 - Jiopany Aritonang 241713036)</description>
+   <name>TC2-Mobile Landscape 844x390</name>
+   <tag>QA_MID_B2</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9bd21b70-50b1-4f8d-be1c-e1e89e4fbb10</testCaseGuid>
+</TestCaseEntity>

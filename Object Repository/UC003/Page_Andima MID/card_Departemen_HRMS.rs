@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description>Recorded/Verified TestObject for UC003</description>
+   <name>card_Departemen_HRMS</name>
+   <tag>QA_MID_B2</tag>
+   <elementGuidId>262ccc5c-34e9-4107-a418-6070545ba3ba</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[contains(text(),'HRMS')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>a2ff1224-7ae6-4805-a408-b6729f6cef3f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[contains(text(),'HRMS')]</value>
+      <webElementGuid>05a36784-986a-4d72-8404-e340d4128b4a</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

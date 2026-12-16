@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC001-Login - TC1-Login valid (QA_MID_B2 - Jiopany Aritonang 241713036)</description>
+   <name>TC1-Login valid</name>
+   <tag>QA_MID_B2</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8824ab4a-8744-4d08-bdc0-86d2e7ee9ccc</testCaseGuid>
+</TestCaseEntity>

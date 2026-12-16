@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC001-Login - TC11-Logout manual (QA_MID_B2 - Jiopany Aritonang 241713036)</description>
+   <name>TC10-Logout manual</name>
+   <tag>QA_MID_B2</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f02c94e1-1ac2-4958-b79b-c09132a507b4</testCaseGuid>
+</TestCaseEntity>
