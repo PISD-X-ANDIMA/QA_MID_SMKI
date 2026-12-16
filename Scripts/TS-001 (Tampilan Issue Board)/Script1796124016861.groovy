@@ -24,9 +24,9 @@ WebUI.maximizeWindow()
 
 WebUI.navigateToUrl(GlobalVariable.HalamanURL)
 
-WebUI.setText(findTestObject('Tampilan Issue Board/Page_Andima MID/input_nameandima.co.id'), GlobalVariable.Email)
+WebUI.setText(findTestObject('Tampilan Issue Board/Page_Andima MID/input_nameandima.co.id'), GlobalVariable.var_email)
 
-WebUI.setText(findTestObject('Tampilan Issue Board/Page_Andima MID/input_'), GlobalVariable.Password)
+WebUI.setText(findTestObject('Tampilan Issue Board/Page_Andima MID/input_'), GlobalVariable.var_password)
 
 WebUI.click(findTestObject('Tampilan Issue Board/Page_Andima MID/button_MASUK'))
 

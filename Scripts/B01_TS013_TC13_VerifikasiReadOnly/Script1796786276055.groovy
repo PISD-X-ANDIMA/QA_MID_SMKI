@@ -22,9 +22,9 @@ WebUI.openBrowser(null)
 
 WebUI.navigateToUrl('https://pisd-andima.vercel.app/login')
 
-WebUI.setText(findTestObject('Page_Login  ANDIMA HRMS/input_nameandima.co.id'), GlobalVariable.Email)
+WebUI.setText(findTestObject('Page_Login  ANDIMA HRMS/input_nameandima.co.id'), GlobalVariable.var_email)
 
-WebUI.setText(findTestObject('Page_Login  ANDIMA HRMS/input_'), GlobalVariable.password)
+WebUI.setText(findTestObject('Page_Login  ANDIMA HRMS/input_'), GlobalVariable.var_password)
 
 WebUI.click(findTestObject('Page_Login  ANDIMA HRMS/button_LOGIN'))
 

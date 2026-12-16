@@ -26,9 +26,9 @@ WebUI.navigateToUrl(GlobalVariable.HalamanURL)
 
 WebUI.click(findTestObject('Tampilan Issue Board/Page_Andima MID/Record_Tabel_Issue/div_PT. ANDIMATRANSPORTINDOSelamat Malam,Silakan'))
 
-WebUI.setText(findTestObject('Tampilan Issue Board/Page_Andima MID/Record_Tabel_Issue/input_nameandima.co.id'), GlobalVariable.Email)
+WebUI.setText(findTestObject('Tampilan Issue Board/Page_Andima MID/Record_Tabel_Issue/input_nameandima.co.id'), GlobalVariable.var_email)
 
-WebUI.setText(findTestObject('Tampilan Issue Board/Page_Andima MID/Record_Tabel_Issue/input_'), GlobalVariable.Password)
+WebUI.setText(findTestObject('Tampilan Issue Board/Page_Andima MID/Record_Tabel_Issue/input_'), GlobalVariable.var_password)
 
 WebUI.click(findTestObject('Tampilan Issue Board/Page_Andima MID/Record_Tabel_Issue/button_MASUK'))
 

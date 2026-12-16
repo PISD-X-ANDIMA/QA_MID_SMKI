@@ -24,9 +24,9 @@ WebUI.maximizeWindow()
 
 WebUI.navigateToUrl(GlobalVariable.HalamanURL)
 
-WebUI.setText(findTestObject('Penggunaan Filter/Page_Andima MID/input_nameandima.co.id'), GlobalVariable.Email)
+WebUI.setText(findTestObject('Penggunaan Filter/Page_Andima MID/input_nameandima.co.id'), GlobalVariable.var_email)
 
-WebUI.setText(findTestObject('Penggunaan Filter/Page_Andima MID/input_'), GlobalVariable.Password)
+WebUI.setText(findTestObject('Penggunaan Filter/Page_Andima MID/input_'), GlobalVariable.var_password)
 
 WebUI.click(findTestObject('Penggunaan Filter/Page_Andima MID/button_MASUK'))
 

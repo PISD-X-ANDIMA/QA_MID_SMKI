@@ -25,9 +25,9 @@ WebUI.navigateToUrl(GlobalVariable.HalamanURL)
 
 WebUI.waitForElementVisible(findTestObject('TANGGAL/Page_Andima MID/input_nameandima.co.id'), GlobalVariable.Wait10detik)
 
-WebUI.setText(findTestObject('TANGGAL/Page_Andima MID/input_nameandima.co.id'), GlobalVariable.Email)
+WebUI.setText(findTestObject('TANGGAL/Page_Andima MID/input_nameandima.co.id'), GlobalVariable.var_email)
 
-WebUI.setText(findTestObject('TANGGAL/Page_Andima MID/input_'), GlobalVariable.Password)
+WebUI.setText(findTestObject('TANGGAL/Page_Andima MID/input_'), GlobalVariable.var_password)
 
 WebUI.click(findTestObject('TANGGAL/Page_Andima MID/button_MASUK'))
 
